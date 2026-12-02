@@ -1,0 +1,705 @@
+Units,scenario,region,sector,subsector,technology,year,value
+Mt,GCAM,Africa_Eastern,cement,cement,cement,1975,1.41354
+Mt,GCAM,Africa_Eastern,cement,cement,cement,1990,2.20774
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2005,4.86341
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2010,8.65202
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2015,18.0697
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2021,22.409300000000002
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2025,25.7049
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2030,34.36897
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2035,45.55972
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2040,59.48471
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2045,78.22299
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2050,102.929583
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2055,133.419033
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2060,165.727241
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2065,197.306282
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2070,228.365926
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2075,258.180055
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2080,285.733827
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2085,310.543864
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2090,333.139681
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2095,353.362508
+Mt,GCAM,Africa_Eastern,cement,cement,cement,2100,371.650895
+Mt,GCAM,Africa_Northern,cement,cement,cement,1975,7.8708
+Mt,GCAM,Africa_Northern,cement,cement,cement,1990,32.7027
+Mt,GCAM,Africa_Northern,cement,cement,cement,2005,66.6668
+Mt,GCAM,Africa_Northern,cement,cement,cement,2010,97.67
+Mt,GCAM,Africa_Northern,cement,cement,cement,2015,102.817
+Mt,GCAM,Africa_Northern,cement,cement,cement,2021,103.262
+Mt,GCAM,Africa_Northern,cement,cement,cement,2025,105.97223
+Mt,GCAM,Africa_Northern,cement,cement,cement,2030,115.26815
+Mt,GCAM,Africa_Northern,cement,cement,cement,2035,124.65304999999998
+Mt,GCAM,Africa_Northern,cement,cement,cement,2040,133.43954
+Mt,GCAM,Africa_Northern,cement,cement,cement,2045,143.99851999999998
+Mt,GCAM,Africa_Northern,cement,cement,cement,2050,154.358811
+Mt,GCAM,Africa_Northern,cement,cement,cement,2055,163.620211
+Mt,GCAM,Africa_Northern,cement,cement,cement,2060,172.6384042
+Mt,GCAM,Africa_Northern,cement,cement,cement,2065,180.50267699999998
+Mt,GCAM,Africa_Northern,cement,cement,cement,2070,187.11322900000002
+Mt,GCAM,Africa_Northern,cement,cement,cement,2075,192.603554
+Mt,GCAM,Africa_Northern,cement,cement,cement,2080,197.085225
+Mt,GCAM,Africa_Northern,cement,cement,cement,2085,201.00987099999998
+Mt,GCAM,Africa_Northern,cement,cement,cement,2090,204.248337
+Mt,GCAM,Africa_Northern,cement,cement,cement,2095,206.706399
+Mt,GCAM,Africa_Northern,cement,cement,cement,2100,208.164999
+Mt,GCAM,Africa_Southern,cement,cement,cement,1975,2.41942
+Mt,GCAM,Africa_Southern,cement,cement,cement,1990,2.115
+Mt,GCAM,Africa_Southern,cement,cement,cement,2005,4.23877
+Mt,GCAM,Africa_Southern,cement,cement,cement,2010,6.93535
+Mt,GCAM,Africa_Southern,cement,cement,cement,2015,14.0811
+Mt,GCAM,Africa_Southern,cement,cement,cement,2021,17.6523
+Mt,GCAM,Africa_Southern,cement,cement,cement,2025,19.76509
+Mt,GCAM,Africa_Southern,cement,cement,cement,2030,26.17797
+Mt,GCAM,Africa_Southern,cement,cement,cement,2035,34.6515
+Mt,GCAM,Africa_Southern,cement,cement,cement,2040,44.9906
+Mt,GCAM,Africa_Southern,cement,cement,cement,2045,58.47681
+Mt,GCAM,Africa_Southern,cement,cement,cement,2050,74.80204499999999
+Mt,GCAM,Africa_Southern,cement,cement,cement,2055,92.132881
+Mt,GCAM,Africa_Southern,cement,cement,cement,2060,109.678436
+Mt,GCAM,Africa_Southern,cement,cement,cement,2065,127.5921889
+Mt,GCAM,Africa_Southern,cement,cement,cement,2070,145.43177500000002
+Mt,GCAM,Africa_Southern,cement,cement,cement,2075,162.587914
+Mt,GCAM,Africa_Southern,cement,cement,cement,2080,178.61753600000003
+Mt,GCAM,Africa_Southern,cement,cement,cement,2085,193.536195
+Mt,GCAM,Africa_Southern,cement,cement,cement,2090,207.04000399999998
+Mt,GCAM,Africa_Southern,cement,cement,cement,2095,219.104388
+Mt,GCAM,Africa_Southern,cement,cement,cement,2100,229.51628599999998
+Mt,GCAM,Africa_Western,cement,cement,cement,1975,2.7425
+Mt,GCAM,Africa_Western,cement,cement,cement,1990,6.37187
+Mt,GCAM,Africa_Western,cement,cement,cement,2005,9.35017
+Mt,GCAM,Africa_Western,cement,cement,cement,2010,18.5099
+Mt,GCAM,Africa_Western,cement,cement,cement,2015,33.5368
+Mt,GCAM,Africa_Western,cement,cement,cement,2021,53.1918
+Mt,GCAM,Africa_Western,cement,cement,cement,2025,58.79127
+Mt,GCAM,Africa_Western,cement,cement,cement,2030,73.25792
+Mt,GCAM,Africa_Western,cement,cement,cement,2035,94.67598
+Mt,GCAM,Africa_Western,cement,cement,cement,2040,121.55345
+Mt,GCAM,Africa_Western,cement,cement,cement,2045,157.53414
+Mt,GCAM,Africa_Western,cement,cement,cement,2050,204.35498
+Mt,GCAM,Africa_Western,cement,cement,cement,2055,257.067981
+Mt,GCAM,Africa_Western,cement,cement,cement,2060,314.0684373
+Mt,GCAM,Africa_Western,cement,cement,cement,2065,372.954567
+Mt,GCAM,Africa_Western,cement,cement,cement,2070,434.37185999999997
+Mt,GCAM,Africa_Western,cement,cement,cement,2075,496.322487
+Mt,GCAM,Africa_Western,cement,cement,cement,2080,556.475379
+Mt,GCAM,Africa_Western,cement,cement,cement,2085,614.508303
+Mt,GCAM,Africa_Western,cement,cement,cement,2090,670.1765839999999
+Mt,GCAM,Africa_Western,cement,cement,cement,2095,722.25161
+Mt,GCAM,Africa_Western,cement,cement,cement,2100,769.69963
+Mt,GCAM,Argentina,cement,cement,cement,1975,5.46295
+Mt,GCAM,Argentina,cement,cement,cement,1990,3.61526
+Mt,GCAM,Argentina,cement,cement,cement,2005,7.59451
+Mt,GCAM,Argentina,cement,cement,cement,2010,10.4231
+Mt,GCAM,Argentina,cement,cement,cement,2015,12.1926
+Mt,GCAM,Argentina,cement,cement,cement,2021,12.1169
+Mt,GCAM,Argentina,cement,cement,cement,2025,12.501532
+Mt,GCAM,Argentina,cement,cement,cement,2030,13.758368
+Mt,GCAM,Argentina,cement,cement,cement,2035,14.927679000000001
+Mt,GCAM,Argentina,cement,cement,cement,2040,15.964973
+Mt,GCAM,Argentina,cement,cement,cement,2045,17.026147
+Mt,GCAM,Argentina,cement,cement,cement,2050,18.016368399999998
+Mt,GCAM,Argentina,cement,cement,cement,2055,18.9250278
+Mt,GCAM,Argentina,cement,cement,cement,2060,19.83630996
+Mt,GCAM,Argentina,cement,cement,cement,2065,20.7096369
+Mt,GCAM,Argentina,cement,cement,cement,2070,21.4628807
+Mt,GCAM,Argentina,cement,cement,cement,2075,22.0834259
+Mt,GCAM,Argentina,cement,cement,cement,2080,22.5588494
+Mt,GCAM,Argentina,cement,cement,cement,2085,22.991969
+Mt,GCAM,Argentina,cement,cement,cement,2090,23.3941952
+Mt,GCAM,Argentina,cement,cement,cement,2095,23.70523
+Mt,GCAM,Argentina,cement,cement,cement,2100,23.905166200000004
+Mt,GCAM,Australia_NZ,cement,cement,cement,1975,6.09883
+Mt,GCAM,Australia_NZ,cement,cement,cement,1990,7.9412
+Mt,GCAM,Australia_NZ,cement,cement,cement,2005,9.59453
+Mt,GCAM,Australia_NZ,cement,cement,cement,2010,9.4
+Mt,GCAM,Australia_NZ,cement,cement,cement,2015,10.7052
+Mt,GCAM,Australia_NZ,cement,cement,cement,2021,10.572
+Mt,GCAM,Australia_NZ,cement,cement,cement,2025,10.667506
+Mt,GCAM,Australia_NZ,cement,cement,cement,2030,11.668296
+Mt,GCAM,Australia_NZ,cement,cement,cement,2035,12.504064999999999
+Mt,GCAM,Australia_NZ,cement,cement,cement,2040,13.249424000000001
+Mt,GCAM,Australia_NZ,cement,cement,cement,2045,14.0578026
+Mt,GCAM,Australia_NZ,cement,cement,cement,2050,14.864505999999999
+Mt,GCAM,Australia_NZ,cement,cement,cement,2055,15.661251889999999
+Mt,GCAM,Australia_NZ,cement,cement,cement,2060,16.43892109
+Mt,GCAM,Australia_NZ,cement,cement,cement,2065,17.1831289
+Mt,GCAM,Australia_NZ,cement,cement,cement,2070,17.8738996
+Mt,GCAM,Australia_NZ,cement,cement,cement,2075,18.4932411
+Mt,GCAM,Australia_NZ,cement,cement,cement,2080,19.0555903
+Mt,GCAM,Australia_NZ,cement,cement,cement,2085,19.5237995
+Mt,GCAM,Australia_NZ,cement,cement,cement,2090,19.917595
+Mt,GCAM,Australia_NZ,cement,cement,cement,2095,20.2395977
+Mt,GCAM,Australia_NZ,cement,cement,cement,2100,20.493461600000003
+Mt,GCAM,Brazil,cement,cement,cement,1975,16.7375
+Mt,GCAM,Brazil,cement,cement,cement,1990,25.8484
+Mt,GCAM,Brazil,cement,cement,cement,2005,38.705
+Mt,GCAM,Brazil,cement,cement,cement,2010,59.117
+Mt,GCAM,Brazil,cement,cement,cement,2015,66.4886
+Mt,GCAM,Brazil,cement,cement,cement,2021,65.8835
+Mt,GCAM,Brazil,cement,cement,cement,2025,61.7854
+Mt,GCAM,Brazil,cement,cement,cement,2030,66.31682
+Mt,GCAM,Brazil,cement,cement,cement,2035,70.43884
+Mt,GCAM,Brazil,cement,cement,cement,2040,74.07002
+Mt,GCAM,Brazil,cement,cement,cement,2045,77.72509000000001
+Mt,GCAM,Brazil,cement,cement,cement,2050,81.19951
+Mt,GCAM,Brazil,cement,cement,cement,2055,84.367064
+Mt,GCAM,Brazil,cement,cement,cement,2060,87.26788400000001
+Mt,GCAM,Brazil,cement,cement,cement,2065,89.5426612
+Mt,GCAM,Brazil,cement,cement,cement,2070,91.114513
+Mt,GCAM,Brazil,cement,cement,cement,2075,92.041883
+Mt,GCAM,Brazil,cement,cement,cement,2080,92.20621799999999
+Mt,GCAM,Brazil,cement,cement,cement,2085,91.82438899999998
+Mt,GCAM,Brazil,cement,cement,cement,2090,91.063083
+Mt,GCAM,Brazil,cement,cement,cement,2095,90.08603399999998
+Mt,GCAM,Brazil,cement,cement,cement,2100,88.99839099999998
+Mt,GCAM,Canada,cement,cement,cement,1975,9.96281
+Mt,GCAM,Canada,cement,cement,cement,1990,11.7
+Mt,GCAM,Canada,cement,cement,cement,2005,14.7833
+Mt,GCAM,Canada,cement,cement,cement,2010,12.431
+Mt,GCAM,Canada,cement,cement,cement,2015,12.167
+Mt,GCAM,Canada,cement,cement,cement,2021,14.3271
+Mt,GCAM,Canada,cement,cement,cement,2025,14.754631999999999
+Mt,GCAM,Canada,cement,cement,cement,2030,15.713083000000001
+Mt,GCAM,Canada,cement,cement,cement,2035,16.65764
+Mt,GCAM,Canada,cement,cement,cement,2040,17.490589
+Mt,GCAM,Canada,cement,cement,cement,2045,18.247125
+Mt,GCAM,Canada,cement,cement,cement,2050,18.9192569
+Mt,GCAM,Canada,cement,cement,cement,2055,19.553532
+Mt,GCAM,Canada,cement,cement,cement,2060,20.24891281
+Mt,GCAM,Canada,cement,cement,cement,2065,20.9574768
+Mt,GCAM,Canada,cement,cement,cement,2070,21.6080568
+Mt,GCAM,Canada,cement,cement,cement,2075,22.193890999999997
+Mt,GCAM,Canada,cement,cement,cement,2080,22.744771800000002
+Mt,GCAM,Canada,cement,cement,cement,2085,23.2095009
+Mt,GCAM,Canada,cement,cement,cement,2090,23.598797100000002
+Mt,GCAM,Canada,cement,cement,cement,2095,23.899460299999998
+Mt,GCAM,Canada,cement,cement,cement,2100,24.111854800000003
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,1975,5.66848
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,1990,9.4524
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2005,15.1314
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2010,17.0005
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2015,19.381
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2021,18.2297
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2025,20.440849999999998
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2030,23.949430000000003
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2035,27.21407
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2040,30.21002
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2045,33.143640000000005
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2050,35.852486
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2055,38.240753
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2060,40.4655099
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2065,42.52304
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2070,44.3269906
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2075,45.889325
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2080,47.168927
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2085,48.1791539
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2090,48.953906700000005
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2095,49.52515700000001
+Mt,GCAM,Central America and Caribbean,cement,cement,cement,2100,49.914418
+Mt,GCAM,Central Asia,cement,cement,cement,1975,21.3804
+Mt,GCAM,Central Asia,cement,cement,cement,1990,18.5711
+Mt,GCAM,Central Asia,cement,cement,cement,2005,10.8893
+Mt,GCAM,Central Asia,cement,cement,cement,2010,15.4821
+Mt,GCAM,Central Asia,cement,cement,cement,2015,28.6123
+Mt,GCAM,Central Asia,cement,cement,cement,2021,43.0221
+Mt,GCAM,Central Asia,cement,cement,cement,2025,43.155587000000004
+Mt,GCAM,Central Asia,cement,cement,cement,2030,47.006952
+Mt,GCAM,Central Asia,cement,cement,cement,2035,50.607054
+Mt,GCAM,Central Asia,cement,cement,cement,2040,53.873324
+Mt,GCAM,Central Asia,cement,cement,cement,2045,57.645438999999996
+Mt,GCAM,Central Asia,cement,cement,cement,2050,61.3062464
+Mt,GCAM,Central Asia,cement,cement,cement,2055,64.2678535
+Mt,GCAM,Central Asia,cement,cement,cement,2060,66.67812037
+Mt,GCAM,Central Asia,cement,cement,cement,2065,68.6397865
+Mt,GCAM,Central Asia,cement,cement,cement,2070,70.4299599
+Mt,GCAM,Central Asia,cement,cement,cement,2075,72.101603
+Mt,GCAM,Central Asia,cement,cement,cement,2080,73.487213
+Mt,GCAM,Central Asia,cement,cement,cement,2085,74.60122999999999
+Mt,GCAM,Central Asia,cement,cement,cement,2090,75.498008
+Mt,GCAM,Central Asia,cement,cement,cement,2095,76.201198
+Mt,GCAM,Central Asia,cement,cement,cement,2100,76.758358
+Mt,GCAM,China,cement,cement,cement,1975,46.8337
+Mt,GCAM,China,cement,cement,cement,1990,211.52
+Mt,GCAM,China,cement,cement,cement,2005,1068.85
+Mt,GCAM,China,cement,cement,cement,2010,1883.37
+Mt,GCAM,China,cement,cement,cement,2015,2333.2
+Mt,GCAM,China,cement,cement,cement,2021,2378.74
+Mt,GCAM,China,cement,cement,cement,2025,2157.1
+Mt,GCAM,China,cement,cement,cement,2030,2077.18
+Mt,GCAM,China,cement,cement,cement,2035,2009.16
+Mt,GCAM,China,cement,cement,cement,2040,1936.393
+Mt,GCAM,China,cement,cement,cement,2045,1856.938
+Mt,GCAM,China,cement,cement,cement,2050,1766.7420000000002
+Mt,GCAM,China,cement,cement,cement,2055,1665.3149999999998
+Mt,GCAM,China,cement,cement,cement,2060,1559.7910000000002
+Mt,GCAM,China,cement,cement,cement,2065,1458.096
+Mt,GCAM,China,cement,cement,cement,2070,1365.7592
+Mt,GCAM,China,cement,cement,cement,2075,1282.324
+Mt,GCAM,China,cement,cement,cement,2080,1202.69219
+Mt,GCAM,China,cement,cement,cement,2085,1124.794
+Mt,GCAM,China,cement,cement,cement,2090,1054.4358
+Mt,GCAM,China,cement,cement,cement,2095,991.15722
+Mt,GCAM,China,cement,cement,cement,2100,931.6789600000001
+Mt,GCAM,Colombia,cement,cement,cement,1975,3.08807
+Mt,GCAM,Colombia,cement,cement,cement,1990,6.25
+Mt,GCAM,Colombia,cement,cement,cement,2005,9.95922
+Mt,GCAM,Colombia,cement,cement,cement,2010,9.50478
+Mt,GCAM,Colombia,cement,cement,cement,2015,13.0467
+Mt,GCAM,Colombia,cement,cement,cement,2021,13.7971
+Mt,GCAM,Colombia,cement,cement,cement,2025,14.70682
+Mt,GCAM,Colombia,cement,cement,cement,2030,16.320014999999998
+Mt,GCAM,Colombia,cement,cement,cement,2035,17.919151000000003
+Mt,GCAM,Colombia,cement,cement,cement,2040,19.330140999999998
+Mt,GCAM,Colombia,cement,cement,cement,2045,20.713377
+Mt,GCAM,Colombia,cement,cement,cement,2050,22.050083
+Mt,GCAM,Colombia,cement,cement,cement,2055,23.196642399999998
+Mt,GCAM,Colombia,cement,cement,cement,2060,24.1960808
+Mt,GCAM,Colombia,cement,cement,cement,2065,25.0162801
+Mt,GCAM,Colombia,cement,cement,cement,2070,25.6551466
+Mt,GCAM,Colombia,cement,cement,cement,2075,26.1092464
+Mt,GCAM,Colombia,cement,cement,cement,2080,26.3699744
+Mt,GCAM,Colombia,cement,cement,cement,2085,26.440891599999997
+Mt,GCAM,Colombia,cement,cement,cement,2090,26.3779536
+Mt,GCAM,Colombia,cement,cement,cement,2095,26.241818199999997
+Mt,GCAM,Colombia,cement,cement,cement,2100,26.0666956
+Mt,GCAM,EU-12,cement,cement,cement,1975,52.5308
+Mt,GCAM,EU-12,cement,cement,cement,1990,49.2105
+Mt,GCAM,EU-12,cement,cement,cement,2005,38.9768
+Mt,GCAM,EU-12,cement,cement,cement,2010,36.946
+Mt,GCAM,EU-12,cement,cement,cement,2015,39.2296
+Mt,GCAM,EU-12,cement,cement,cement,2021,48.6574
+Mt,GCAM,EU-12,cement,cement,cement,2025,48.2473
+Mt,GCAM,EU-12,cement,cement,cement,2030,48.78653
+Mt,GCAM,EU-12,cement,cement,cement,2035,49.22328999999999
+Mt,GCAM,EU-12,cement,cement,cement,2040,49.15724
+Mt,GCAM,EU-12,cement,cement,cement,2045,48.942350000000005
+Mt,GCAM,EU-12,cement,cement,cement,2050,48.688475000000004
+Mt,GCAM,EU-12,cement,cement,cement,2055,48.128747000000004
+Mt,GCAM,EU-12,cement,cement,cement,2060,47.555881799999995
+Mt,GCAM,EU-12,cement,cement,cement,2065,46.8978052
+Mt,GCAM,EU-12,cement,cement,cement,2070,46.0965714
+Mt,GCAM,EU-12,cement,cement,cement,2075,45.285469000000006
+Mt,GCAM,EU-12,cement,cement,cement,2080,44.477221
+Mt,GCAM,EU-12,cement,cement,cement,2085,43.66655
+Mt,GCAM,EU-12,cement,cement,cement,2090,42.9730067
+Mt,GCAM,EU-12,cement,cement,cement,2095,42.369879999999995
+Mt,GCAM,EU-12,cement,cement,cement,2100,41.803079
+Mt,GCAM,EU-15,cement,cement,cement,1975,185.933
+Mt,GCAM,EU-15,cement,cement,cement,1990,202.356
+Mt,GCAM,EU-15,cement,cement,cement,2005,204.173
+Mt,GCAM,EU-15,cement,cement,cement,2010,151.505
+Mt,GCAM,EU-15,cement,cement,cement,2015,130.499
+Mt,GCAM,EU-15,cement,cement,cement,2021,133.558
+Mt,GCAM,EU-15,cement,cement,cement,2025,131.996
+Mt,GCAM,EU-15,cement,cement,cement,2030,138.85660000000001
+Mt,GCAM,EU-15,cement,cement,cement,2035,144.42734000000002
+Mt,GCAM,EU-15,cement,cement,cement,2040,149.36392
+Mt,GCAM,EU-15,cement,cement,cement,2045,154.99136
+Mt,GCAM,EU-15,cement,cement,cement,2050,160.47002
+Mt,GCAM,EU-15,cement,cement,cement,2055,165.02015
+Mt,GCAM,EU-15,cement,cement,cement,2060,169.383819
+Mt,GCAM,EU-15,cement,cement,cement,2065,173.523259
+Mt,GCAM,EU-15,cement,cement,cement,2070,177.337409
+Mt,GCAM,EU-15,cement,cement,cement,2075,181.200757
+Mt,GCAM,EU-15,cement,cement,cement,2080,184.74214999999998
+Mt,GCAM,EU-15,cement,cement,cement,2085,187.44165900000002
+Mt,GCAM,EU-15,cement,cement,cement,2090,189.84725099999997
+Mt,GCAM,EU-15,cement,cement,cement,2095,192.053853
+Mt,GCAM,EU-15,cement,cement,cement,2100,193.92877399999998
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,1975,21.2242
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,1990,36.4973
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2005,54.421
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2010,75.7429
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2015,84.5751
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2021,102.257
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2025,98.0795
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2030,98.027
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2035,98.38090000000001
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2040,98.6362
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2045,99.2157
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2050,99.70586999999999
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2055,99.57191
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2060,99.05332
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2065,98.261871
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2070,97.16045499999998
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2075,95.966998
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2080,94.59064099999999
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2085,93.033347
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2090,91.41431499999999
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2095,89.742806
+Mt,GCAM,Europe_Non_EU,cement,cement,cement,2100,88.046085
+Mt,GCAM,European Free Trade Association,cement,cement,cement,1975,6.63936
+Mt,GCAM,European Free Trade Association,cement,cement,cement,1990,6.584
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2005,5.76744
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2010,6.02372
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2015,6.03
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2021,5.7
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2025,5.64553
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2030,6.066662
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2035,6.323328
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2040,6.58331
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2045,6.843484999999999
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2050,7.099416000000001
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2055,7.3198479
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2060,7.5270501
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2065,7.722458329999999
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2070,7.912033180000001
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2075,8.0944647
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2080,8.256379599999999
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2085,8.3896841
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2090,8.5043124
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2095,8.5986514
+Mt,GCAM,European Free Trade Association,cement,cement,cement,2100,8.6767595
+Mt,GCAM,India,cement,cement,cement,1975,16.2347
+Mt,GCAM,India,cement,cement,cement,1990,49
+Mt,GCAM,India,cement,cement,cement,2005,142.086
+Mt,GCAM,India,cement,cement,cement,2010,213.19
+Mt,GCAM,India,cement,cement,cement,2015,275.154
+Mt,GCAM,India,cement,cement,cement,2021,351.59
+Mt,GCAM,India,cement,cement,cement,2025,375.14959999999996
+Mt,GCAM,India,cement,cement,cement,2030,436.9375
+Mt,GCAM,India,cement,cement,cement,2035,492.9383
+Mt,GCAM,India,cement,cement,cement,2040,539.7609
+Mt,GCAM,India,cement,cement,cement,2045,581.4534
+Mt,GCAM,India,cement,cement,cement,2050,616.8821599999999
+Mt,GCAM,India,cement,cement,cement,2055,644.09008
+Mt,GCAM,India,cement,cement,cement,2060,666.6814979999999
+Mt,GCAM,India,cement,cement,cement,2065,684.4575850000001
+Mt,GCAM,India,cement,cement,cement,2070,696.4406
+Mt,GCAM,India,cement,cement,cement,2075,702.95684
+Mt,GCAM,India,cement,cement,cement,2080,704.5162499999999
+Mt,GCAM,India,cement,cement,cement,2085,701.54885
+Mt,GCAM,India,cement,cement,cement,2090,696.2890199999999
+Mt,GCAM,India,cement,cement,cement,2095,689.02595
+Mt,GCAM,India,cement,cement,cement,2100,680.0521200000001
+Mt,GCAM,Indonesia,cement,cement,cement,1975,1.07347
+Mt,GCAM,Indonesia,cement,cement,cement,1990,14.8105
+Mt,GCAM,Indonesia,cement,cement,cement,2005,35.473
+Mt,GCAM,Indonesia,cement,cement,cement,2010,39.48
+Mt,GCAM,Indonesia,cement,cement,cement,2015,59.85
+Mt,GCAM,Indonesia,cement,cement,cement,2021,65
+Mt,GCAM,Indonesia,cement,cement,cement,2025,70.80403
+Mt,GCAM,Indonesia,cement,cement,cement,2030,80.82453
+Mt,GCAM,Indonesia,cement,cement,cement,2035,90.19808
+Mt,GCAM,Indonesia,cement,cement,cement,2040,98.01194
+Mt,GCAM,Indonesia,cement,cement,cement,2045,104.78531000000001
+Mt,GCAM,Indonesia,cement,cement,cement,2050,110.58915000000002
+Mt,GCAM,Indonesia,cement,cement,cement,2055,115.43213
+Mt,GCAM,Indonesia,cement,cement,cement,2060,119.4754497
+Mt,GCAM,Indonesia,cement,cement,cement,2065,122.716351
+Mt,GCAM,Indonesia,cement,cement,cement,2070,125.243057
+Mt,GCAM,Indonesia,cement,cement,cement,2075,127.154538
+Mt,GCAM,Indonesia,cement,cement,cement,2080,128.378117
+Mt,GCAM,Indonesia,cement,cement,cement,2085,128.9624
+Mt,GCAM,Indonesia,cement,cement,cement,2090,129.016387
+Mt,GCAM,Indonesia,cement,cement,cement,2095,128.615262
+Mt,GCAM,Indonesia,cement,cement,cement,2100,127.769766
+Mt,GCAM,Japan,cement,cement,cement,1975,65.5116
+Mt,GCAM,Japan,cement,cement,cement,1990,84.446
+Mt,GCAM,Japan,cement,cement,cement,2005,69.629
+Mt,GCAM,Japan,cement,cement,cement,2010,51.526
+Mt,GCAM,Japan,cement,cement,cement,2015,54.8269
+Mt,GCAM,Japan,cement,cement,cement,2021,50.0833
+Mt,GCAM,Japan,cement,cement,cement,2025,46.1456
+Mt,GCAM,Japan,cement,cement,cement,2030,46.5596
+Mt,GCAM,Japan,cement,cement,cement,2035,46.70917
+Mt,GCAM,Japan,cement,cement,cement,2040,46.39472000000001
+Mt,GCAM,Japan,cement,cement,cement,2045,46.11492
+Mt,GCAM,Japan,cement,cement,cement,2050,45.907869999999996
+Mt,GCAM,Japan,cement,cement,cement,2055,45.428334
+Mt,GCAM,Japan,cement,cement,cement,2060,44.890508000000004
+Mt,GCAM,Japan,cement,cement,cement,2065,44.240687
+Mt,GCAM,Japan,cement,cement,cement,2070,43.486783800000005
+Mt,GCAM,Japan,cement,cement,cement,2075,42.65957699999999
+Mt,GCAM,Japan,cement,cement,cement,2080,41.899489
+Mt,GCAM,Japan,cement,cement,cement,2085,41.156328
+Mt,GCAM,Japan,cement,cement,cement,2090,40.441464999999994
+Mt,GCAM,Japan,cement,cement,cement,2095,39.714791899999994
+Mt,GCAM,Japan,cement,cement,cement,2100,38.933445999999996
+Mt,GCAM,Mexico,cement,cement,cement,1975,11.6099
+Mt,GCAM,Mexico,cement,cement,cement,1990,24.289
+Mt,GCAM,Mexico,cement,cement,cement,2005,37.4516
+Mt,GCAM,Mexico,cement,cement,cement,2010,39.0647
+Mt,GCAM,Mexico,cement,cement,cement,2015,44.381100000000004
+Mt,GCAM,Mexico,cement,cement,cement,2021,48.6358
+Mt,GCAM,Mexico,cement,cement,cement,2025,47.878
+Mt,GCAM,Mexico,cement,cement,cement,2030,51.685460000000006
+Mt,GCAM,Mexico,cement,cement,cement,2035,55.23071999999999
+Mt,GCAM,Mexico,cement,cement,cement,2040,58.01823
+Mt,GCAM,Mexico,cement,cement,cement,2045,60.74368
+Mt,GCAM,Mexico,cement,cement,cement,2050,63.359970000000004
+Mt,GCAM,Mexico,cement,cement,cement,2055,65.820588
+Mt,GCAM,Mexico,cement,cement,cement,2060,68.283863
+Mt,GCAM,Mexico,cement,cement,cement,2065,70.2788768
+Mt,GCAM,Mexico,cement,cement,cement,2070,71.4457836
+Mt,GCAM,Mexico,cement,cement,cement,2075,72.747022
+Mt,GCAM,Mexico,cement,cement,cement,2080,73.77695299999999
+Mt,GCAM,Mexico,cement,cement,cement,2085,74.542089
+Mt,GCAM,Mexico,cement,cement,cement,2090,75.274422
+Mt,GCAM,Mexico,cement,cement,cement,2095,75.830374
+Mt,GCAM,Mexico,cement,cement,cement,2100,76.13380699999999
+Mt,GCAM,Middle East,cement,cement,cement,1975,14.7929
+Mt,GCAM,Middle East,cement,cement,cement,1990,51.4905
+Mt,GCAM,Middle East,cement,cement,cement,2005,98.6782
+Mt,GCAM,Middle East,cement,cement,cement,2010,162.746
+Mt,GCAM,Middle East,cement,cement,cement,2015,190.244
+Mt,GCAM,Middle East,cement,cement,cement,2021,203.957
+Mt,GCAM,Middle East,cement,cement,cement,2025,205.37745999999999
+Mt,GCAM,Middle East,cement,cement,cement,2030,222.73714
+Mt,GCAM,Middle East,cement,cement,cement,2035,238.02106999999998
+Mt,GCAM,Middle East,cement,cement,cement,2040,251.3286
+Mt,GCAM,Middle East,cement,cement,cement,2045,264.11904000000004
+Mt,GCAM,Middle East,cement,cement,cement,2050,275.728008
+Mt,GCAM,Middle East,cement,cement,cement,2055,285.03923799999995
+Mt,GCAM,Middle East,cement,cement,cement,2060,293.333937
+Mt,GCAM,Middle East,cement,cement,cement,2065,299.950473
+Mt,GCAM,Middle East,cement,cement,cement,2070,304.704715
+Mt,GCAM,Middle East,cement,cement,cement,2075,307.99903
+Mt,GCAM,Middle East,cement,cement,cement,2080,310.005376
+Mt,GCAM,Middle East,cement,cement,cement,2085,311.078084
+Mt,GCAM,Middle East,cement,cement,cement,2090,311.577174
+Mt,GCAM,Middle East,cement,cement,cement,2095,311.456168
+Mt,GCAM,Middle East,cement,cement,cement,2100,310.265861
+Mt,GCAM,Pakistan,cement,cement,cement,1975,3.11748
+Mt,GCAM,Pakistan,cement,cement,cement,1990,7.49
+Mt,GCAM,Pakistan,cement,cement,cement,2005,16.837
+Mt,GCAM,Pakistan,cement,cement,cement,2010,29.38
+Mt,GCAM,Pakistan,cement,cement,cement,2015,33.29
+Mt,GCAM,Pakistan,cement,cement,cement,2021,48.795
+Mt,GCAM,Pakistan,cement,cement,cement,2025,52.05681
+Mt,GCAM,Pakistan,cement,cement,cement,2030,61.24847
+Mt,GCAM,Pakistan,cement,cement,cement,2035,72.18029
+Mt,GCAM,Pakistan,cement,cement,cement,2040,84.01244
+Mt,GCAM,Pakistan,cement,cement,cement,2045,99.16889
+Mt,GCAM,Pakistan,cement,cement,cement,2050,117.406
+Mt,GCAM,Pakistan,cement,cement,cement,2055,137.266885
+Mt,GCAM,Pakistan,cement,cement,cement,2060,157.80974559999999
+Mt,GCAM,Pakistan,cement,cement,cement,2065,177.50768699999998
+Mt,GCAM,Pakistan,cement,cement,cement,2070,195.640557
+Mt,GCAM,Pakistan,cement,cement,cement,2075,211.481228
+Mt,GCAM,Pakistan,cement,cement,cement,2080,224.620848
+Mt,GCAM,Pakistan,cement,cement,cement,2085,235.45357199999998
+Mt,GCAM,Pakistan,cement,cement,cement,2090,244.61271999999997
+Mt,GCAM,Pakistan,cement,cement,cement,2095,252.482464
+Mt,GCAM,Pakistan,cement,cement,cement,2100,259.04189199999996
+Mt,GCAM,Russia,cement,cement,cement,1975,114.633
+Mt,GCAM,Russia,cement,cement,cement,1990,114.237
+Mt,GCAM,Russia,cement,cement,cement,2005,48.5341
+Mt,GCAM,Russia,cement,cement,cement,2010,50.3923
+Mt,GCAM,Russia,cement,cement,cement,2015,62.1026
+Mt,GCAM,Russia,cement,cement,cement,2021,59.8221
+Mt,GCAM,Russia,cement,cement,cement,2025,57.178
+Mt,GCAM,Russia,cement,cement,cement,2030,58.319309000000004
+Mt,GCAM,Russia,cement,cement,cement,2035,59.337617
+Mt,GCAM,Russia,cement,cement,cement,2040,59.896136
+Mt,GCAM,Russia,cement,cement,cement,2045,61.231457000000006
+Mt,GCAM,Russia,cement,cement,cement,2050,62.62610299999999
+Mt,GCAM,Russia,cement,cement,cement,2055,63.83893499999999
+Mt,GCAM,Russia,cement,cement,cement,2060,64.95500820000001
+Mt,GCAM,Russia,cement,cement,cement,2065,65.72645313
+Mt,GCAM,Russia,cement,cement,cement,2070,66.067615
+Mt,GCAM,Russia,cement,cement,cement,2075,66.507613
+Mt,GCAM,Russia,cement,cement,cement,2080,66.70723899999999
+Mt,GCAM,Russia,cement,cement,cement,2085,66.84271
+Mt,GCAM,Russia,cement,cement,cement,2090,66.897916
+Mt,GCAM,Russia,cement,cement,cement,2095,66.829714
+Mt,GCAM,Russia,cement,cement,cement,2100,66.664738
+Mt,GCAM,South Africa,cement,cement,cement,1975,7.17595
+Mt,GCAM,South Africa,cement,cement,cement,1990,7.81
+Mt,GCAM,South Africa,cement,cement,cement,2005,11.4635
+Mt,GCAM,South Africa,cement,cement,cement,2010,10.87
+Mt,GCAM,South Africa,cement,cement,cement,2015,12.992
+Mt,GCAM,South Africa,cement,cement,cement,2021,12.5
+Mt,GCAM,South Africa,cement,cement,cement,2025,12.617058
+Mt,GCAM,South Africa,cement,cement,cement,2030,13.526266
+Mt,GCAM,South Africa,cement,cement,cement,2035,14.966899
+Mt,GCAM,South Africa,cement,cement,cement,2040,16.411405
+Mt,GCAM,South Africa,cement,cement,cement,2045,18.106634
+Mt,GCAM,South Africa,cement,cement,cement,2050,19.9790156
+Mt,GCAM,South Africa,cement,cement,cement,2055,21.68316662
+Mt,GCAM,South Africa,cement,cement,cement,2060,23.248282760000002
+Mt,GCAM,South Africa,cement,cement,cement,2065,24.6395737
+Mt,GCAM,South Africa,cement,cement,cement,2070,25.8281609
+Mt,GCAM,South Africa,cement,cement,cement,2075,26.7852374
+Mt,GCAM,South Africa,cement,cement,cement,2080,27.476331000000002
+Mt,GCAM,South Africa,cement,cement,cement,2085,27.986595100000002
+Mt,GCAM,South Africa,cement,cement,cement,2090,28.3069005
+Mt,GCAM,South Africa,cement,cement,cement,2095,28.477531
+Mt,GCAM,South Africa,cement,cement,cement,2100,28.4825238
+Mt,GCAM,South America_Northern,cement,cement,cement,1975,3.52923
+Mt,GCAM,South America_Northern,cement,cement,cement,1990,5.28
+Mt,GCAM,South America_Northern,cement,cement,cement,2005,5.865
+Mt,GCAM,South America_Northern,cement,cement,cement,2010,7.165
+Mt,GCAM,South America_Northern,cement,cement,cement,2015,8.28
+Mt,GCAM,South America_Northern,cement,cement,cement,2021,2.55
+Mt,GCAM,South America_Northern,cement,cement,cement,2025,3.6575
+Mt,GCAM,South America_Northern,cement,cement,cement,2030,4.88769
+Mt,GCAM,South America_Northern,cement,cement,cement,2035,6.03285
+Mt,GCAM,South America_Northern,cement,cement,cement,2040,7.0550239999999995
+Mt,GCAM,South America_Northern,cement,cement,cement,2045,8.001605999999999
+Mt,GCAM,South America_Northern,cement,cement,cement,2050,8.765903
+Mt,GCAM,South America_Northern,cement,cement,cement,2055,9.3149753
+Mt,GCAM,South America_Northern,cement,cement,cement,2060,9.7938747
+Mt,GCAM,South America_Northern,cement,cement,cement,2065,10.200488700000001
+Mt,GCAM,South America_Northern,cement,cement,cement,2070,10.5440079
+Mt,GCAM,South America_Northern,cement,cement,cement,2075,10.8455201
+Mt,GCAM,South America_Northern,cement,cement,cement,2080,11.109020899999999
+Mt,GCAM,South America_Northern,cement,cement,cement,2085,11.3354369
+Mt,GCAM,South America_Northern,cement,cement,cement,2090,11.5341168
+Mt,GCAM,South America_Northern,cement,cement,cement,2095,11.715748900000001
+Mt,GCAM,South America_Northern,cement,cement,cement,2100,11.868624999999998
+Mt,GCAM,South America_Southern,cement,cement,cement,1975,4.55818
+Mt,GCAM,South America_Southern,cement,cement,cement,1990,7.946
+Mt,GCAM,South America_Southern,cement,cement,cement,2005,15.2096
+Mt,GCAM,South America_Southern,cement,cement,cement,2010,21.0339
+Mt,GCAM,South America_Southern,cement,cement,cement,2015,25.1862
+Mt,GCAM,South America_Southern,cement,cement,cement,2021,26.8781
+Mt,GCAM,South America_Southern,cement,cement,cement,2025,27.76367
+Mt,GCAM,South America_Southern,cement,cement,cement,2030,30.370140000000003
+Mt,GCAM,South America_Southern,cement,cement,cement,2035,33.05772
+Mt,GCAM,South America_Southern,cement,cement,cement,2040,35.490225
+Mt,GCAM,South America_Southern,cement,cement,cement,2045,37.900581
+Mt,GCAM,South America_Southern,cement,cement,cement,2050,40.16304100000001
+Mt,GCAM,South America_Southern,cement,cement,cement,2055,42.29420149999999
+Mt,GCAM,South America_Southern,cement,cement,cement,2060,44.3111649
+Mt,GCAM,South America_Southern,cement,cement,cement,2065,46.1285896
+Mt,GCAM,South America_Southern,cement,cement,cement,2070,47.71482880000001
+Mt,GCAM,South America_Southern,cement,cement,cement,2075,49.050065000000004
+Mt,GCAM,South America_Southern,cement,cement,cement,2080,50.118883999999994
+Mt,GCAM,South America_Southern,cement,cement,cement,2085,50.915667
+Mt,GCAM,South America_Southern,cement,cement,cement,2090,51.4709132
+Mt,GCAM,South America_Southern,cement,cement,cement,2095,51.830618
+Mt,GCAM,South America_Southern,cement,cement,cement,2100,52.015102
+Mt,GCAM,South Asia,cement,cement,cement,1975,0.712945
+Mt,GCAM,South Asia,cement,cement,cement,1990,1.06418
+Mt,GCAM,South Asia,cement,cement,cement,2005,4.45269
+Mt,GCAM,South Asia,cement,cement,cement,2010,5.57706
+Mt,GCAM,South Asia,cement,cement,cement,2015,10.5941
+Mt,GCAM,South Asia,cement,cement,cement,2021,19.0949
+Mt,GCAM,South Asia,cement,cement,cement,2025,22.14478
+Mt,GCAM,South Asia,cement,cement,cement,2030,31.01589
+Mt,GCAM,South Asia,cement,cement,cement,2035,41.81903
+Mt,GCAM,South Asia,cement,cement,cement,2040,53.77744
+Mt,GCAM,South Asia,cement,cement,cement,2045,67.01838000000001
+Mt,GCAM,South Asia,cement,cement,cement,2050,79.62481299999999
+Mt,GCAM,South Asia,cement,cement,cement,2055,90.83653899999999
+Mt,GCAM,South Asia,cement,cement,cement,2060,100.84729870000001
+Mt,GCAM,South Asia,cement,cement,cement,2065,109.994073
+Mt,GCAM,South Asia,cement,cement,cement,2070,117.98205100000001
+Mt,GCAM,South Asia,cement,cement,cement,2075,124.83210899999999
+Mt,GCAM,South Asia,cement,cement,cement,2080,130.41071300000002
+Mt,GCAM,South Asia,cement,cement,cement,2085,134.90918900000003
+Mt,GCAM,South Asia,cement,cement,cement,2090,138.543718
+Mt,GCAM,South Asia,cement,cement,cement,2095,141.462174
+Mt,GCAM,South Asia,cement,cement,cement,2100,143.720808
+Mt,GCAM,South Korea,cement,cement,cement,1975,10.1318
+Mt,GCAM,South Korea,cement,cement,cement,1990,33.6
+Mt,GCAM,South Korea,cement,cement,cement,2005,47.197
+Mt,GCAM,South Korea,cement,cement,cement,2010,47.4201
+Mt,GCAM,South Korea,cement,cement,cement,2015,52.0437
+Mt,GCAM,South Korea,cement,cement,cement,2021,50.4499
+Mt,GCAM,South Korea,cement,cement,cement,2025,47.5629
+Mt,GCAM,South Korea,cement,cement,cement,2030,46.3949
+Mt,GCAM,South Korea,cement,cement,cement,2035,45.35089
+Mt,GCAM,South Korea,cement,cement,cement,2040,43.66134
+Mt,GCAM,South Korea,cement,cement,cement,2045,42.20648
+Mt,GCAM,South Korea,cement,cement,cement,2050,40.644960000000005
+Mt,GCAM,South Korea,cement,cement,cement,2055,38.582955999999996
+Mt,GCAM,South Korea,cement,cement,cement,2060,36.420249999999996
+Mt,GCAM,South Korea,cement,cement,cement,2065,34.2149637
+Mt,GCAM,South Korea,cement,cement,cement,2070,32.184105
+Mt,GCAM,South Korea,cement,cement,cement,2075,30.359555999999998
+Mt,GCAM,South Korea,cement,cement,cement,2080,28.627793999999998
+Mt,GCAM,South Korea,cement,cement,cement,2085,26.996877599999998
+Mt,GCAM,South Korea,cement,cement,cement,2090,25.4607666
+Mt,GCAM,South Korea,cement,cement,cement,2095,23.9892038
+Mt,GCAM,South Korea,cement,cement,cement,2100,22.6227632
+Mt,GCAM,Southeast Asia,cement,cement,cement,1975,17.6898
+Mt,GCAM,Southeast Asia,cement,cement,cement,1990,39.9047
+Mt,GCAM,Southeast Asia,cement,cement,cement,2005,110.302
+Mt,GCAM,Southeast Asia,cement,cement,cement,2010,136.325
+Mt,GCAM,Southeast Asia,cement,cement,cement,2015,165.51
+Mt,GCAM,Southeast Asia,cement,cement,cement,2021,249.11
+Mt,GCAM,Southeast Asia,cement,cement,cement,2025,226.046
+Mt,GCAM,Southeast Asia,cement,cement,cement,2030,236.517
+Mt,GCAM,Southeast Asia,cement,cement,cement,2035,247.45250000000001
+Mt,GCAM,Southeast Asia,cement,cement,cement,2040,256.7128
+Mt,GCAM,Southeast Asia,cement,cement,cement,2045,265.1272
+Mt,GCAM,Southeast Asia,cement,cement,cement,2050,272.0267
+Mt,GCAM,Southeast Asia,cement,cement,cement,2055,276.13496
+Mt,GCAM,Southeast Asia,cement,cement,cement,2060,278.68284
+Mt,GCAM,Southeast Asia,cement,cement,cement,2065,279.99096000000003
+Mt,GCAM,Southeast Asia,cement,cement,cement,2070,280.318713
+Mt,GCAM,Southeast Asia,cement,cement,cement,2075,279.676444
+Mt,GCAM,Southeast Asia,cement,cement,cement,2080,278.18966
+Mt,GCAM,Southeast Asia,cement,cement,cement,2085,275.62710999999996
+Mt,GCAM,Southeast Asia,cement,cement,cement,2090,272.42046899999997
+Mt,GCAM,Southeast Asia,cement,cement,cement,2095,268.79100200000005
+Mt,GCAM,Southeast Asia,cement,cement,cement,2100,264.825003
+Mt,GCAM,Taiwan,cement,cement,cement,1975,6.79376
+Mt,GCAM,Taiwan,cement,cement,cement,1990,18.4584
+Mt,GCAM,Taiwan,cement,cement,cement,2005,19.891
+Mt,GCAM,Taiwan,cement,cement,cement,2010,16.301
+Mt,GCAM,Taiwan,cement,cement,cement,2015,13.4451
+Mt,GCAM,Taiwan,cement,cement,cement,2021,11.9703
+Mt,GCAM,Taiwan,cement,cement,cement,2025,11.855
+Mt,GCAM,Taiwan,cement,cement,cement,2030,12.066376
+Mt,GCAM,Taiwan,cement,cement,cement,2035,12.096684
+Mt,GCAM,Taiwan,cement,cement,cement,2040,11.867072
+Mt,GCAM,Taiwan,cement,cement,cement,2045,11.532046
+Mt,GCAM,Taiwan,cement,cement,cement,2050,11.166585
+Mt,GCAM,Taiwan,cement,cement,cement,2055,10.714217399999999
+Mt,GCAM,Taiwan,cement,cement,cement,2060,10.249998099999999
+Mt,GCAM,Taiwan,cement,cement,cement,2065,9.80014324
+Mt,GCAM,Taiwan,cement,cement,cement,2070,9.3620579
+Mt,GCAM,Taiwan,cement,cement,cement,2075,8.9392713
+Mt,GCAM,Taiwan,cement,cement,cement,2080,8.536441799999999
+Mt,GCAM,Taiwan,cement,cement,cement,2085,8.1611346
+Mt,GCAM,Taiwan,cement,cement,cement,2090,7.8337462
+Mt,GCAM,Taiwan,cement,cement,cement,2095,7.5537507999999995
+Mt,GCAM,Taiwan,cement,cement,cement,2100,7.3060943
+Mt,GCAM,USA,cement,cement,cement,1975,61.815
+Mt,GCAM,USA,cement,cement,cement,1990,71.4
+Mt,GCAM,USA,cement,cement,cement,2005,100.903
+Mt,GCAM,USA,cement,cement,cement,2010,67.202
+Mt,GCAM,USA,cement,cement,cement,2015,84.94
+Mt,GCAM,USA,cement,cement,cement,2021,91.3
+Mt,GCAM,USA,cement,cement,cement,2025,95.54753
+Mt,GCAM,USA,cement,cement,cement,2030,104.22241
+Mt,GCAM,USA,cement,cement,cement,2035,111.56808
+Mt,GCAM,USA,cement,cement,cement,2040,117.51801
+Mt,GCAM,USA,cement,cement,cement,2045,122.76160000000002
+Mt,GCAM,USA,cement,cement,cement,2050,127.52922099999999
+Mt,GCAM,USA,cement,cement,cement,2055,132.401062
+Mt,GCAM,USA,cement,cement,cement,2060,137.6015638
+Mt,GCAM,USA,cement,cement,cement,2065,142.885668
+Mt,GCAM,USA,cement,cement,cement,2070,147.854124
+Mt,GCAM,USA,cement,cement,cement,2075,152.455271
+Mt,GCAM,USA,cement,cement,cement,2080,156.75794
+Mt,GCAM,USA,cement,cement,cement,2085,160.782163
+Mt,GCAM,USA,cement,cement,cement,2090,164.437106
+Mt,GCAM,USA,cement,cement,cement,2095,167.62997499999997
+Mt,GCAM,USA,cement,cement,cement,2100,170.287086
+Mt,GCAM,Ukraine,cement,cement,cement,1975,20.0843
+Mt,GCAM,Ukraine,cement,cement,cement,1990,22.7291
+Mt,GCAM,Ukraine,cement,cement,cement,2005,12.183
+Mt,GCAM,Ukraine,cement,cement,cement,2010,9.457
+Mt,GCAM,Ukraine,cement,cement,cement,2015,8.511
+Mt,GCAM,Ukraine,cement,cement,cement,2021,10.7805
+Mt,GCAM,Ukraine,cement,cement,cement,2025,6.76002
+Mt,GCAM,Ukraine,cement,cement,cement,2030,8.20197
+Mt,GCAM,Ukraine,cement,cement,cement,2035,9.14247
+Mt,GCAM,Ukraine,cement,cement,cement,2040,9.59358
+Mt,GCAM,Ukraine,cement,cement,cement,2045,9.85737
+Mt,GCAM,Ukraine,cement,cement,cement,2050,10.026002
+Mt,GCAM,Ukraine,cement,cement,cement,2055,10.087326000000001
+Mt,GCAM,Ukraine,cement,cement,cement,2060,10.15234
+Mt,GCAM,Ukraine,cement,cement,cement,2065,10.255628
+Mt,GCAM,Ukraine,cement,cement,cement,2070,10.397337
+Mt,GCAM,Ukraine,cement,cement,cement,2075,10.5198929
+Mt,GCAM,Ukraine,cement,cement,cement,2080,10.610536399999999
+Mt,GCAM,Ukraine,cement,cement,cement,2085,10.6780064
+Mt,GCAM,Ukraine,cement,cement,cement,2090,10.741772
+Mt,GCAM,Ukraine,cement,cement,cement,2095,10.7890481
+Mt,GCAM,Ukraine,cement,cement,cement,2100,10.794313899999999

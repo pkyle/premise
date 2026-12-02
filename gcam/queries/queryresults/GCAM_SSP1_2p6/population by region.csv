@@ -1,0 +1,705 @@
+Units,scenario,region,year,value
+thous,GCAM_SSP1_2p6,Africa_Eastern,1975,98409
+thous,GCAM_SSP1_2p6,Africa_Eastern,1990,151062
+thous,GCAM_SSP1_2p6,Africa_Eastern,2005,230484
+thous,GCAM_SSP1_2p6,Africa_Eastern,2010,266642
+thous,GCAM_SSP1_2p6,Africa_Eastern,2015,304443
+thous,GCAM_SSP1_2p6,Africa_Eastern,2021,355355
+thous,GCAM_SSP1_2p6,Africa_Eastern,2025,391105
+thous,GCAM_SSP1_2p6,Africa_Eastern,2030,431746
+thous,GCAM_SSP1_2p6,Africa_Eastern,2035,468501
+thous,GCAM_SSP1_2p6,Africa_Eastern,2040,502403
+thous,GCAM_SSP1_2p6,Africa_Eastern,2045,535069
+thous,GCAM_SSP1_2p6,Africa_Eastern,2050,565682
+thous,GCAM_SSP1_2p6,Africa_Eastern,2055,592029
+thous,GCAM_SSP1_2p6,Africa_Eastern,2060,613476
+thous,GCAM_SSP1_2p6,Africa_Eastern,2065,630209
+thous,GCAM_SSP1_2p6,Africa_Eastern,2070,642629
+thous,GCAM_SSP1_2p6,Africa_Eastern,2075,650628
+thous,GCAM_SSP1_2p6,Africa_Eastern,2080,654445
+thous,GCAM_SSP1_2p6,Africa_Eastern,2085,654203
+thous,GCAM_SSP1_2p6,Africa_Eastern,2090,650141
+thous,GCAM_SSP1_2p6,Africa_Eastern,2095,642400
+thous,GCAM_SSP1_2p6,Africa_Eastern,2100,631315
+thous,GCAM_SSP1_2p6,Africa_Northern,1975,79953
+thous,GCAM_SSP1_2p6,Africa_Northern,1990,120159
+thous,GCAM_SSP1_2p6,Africa_Northern,2005,159029
+thous,GCAM_SSP1_2p6,Africa_Northern,2010,173374
+thous,GCAM_SSP1_2p6,Africa_Northern,2015,190189
+thous,GCAM_SSP1_2p6,Africa_Northern,2021,210081
+thous,GCAM_SSP1_2p6,Africa_Northern,2025,222994
+thous,GCAM_SSP1_2p6,Africa_Northern,2030,236511
+thous,GCAM_SSP1_2p6,Africa_Northern,2035,248359
+thous,GCAM_SSP1_2p6,Africa_Northern,2040,258867
+thous,GCAM_SSP1_2p6,Africa_Northern,2045,268490
+thous,GCAM_SSP1_2p6,Africa_Northern,2050,276571
+thous,GCAM_SSP1_2p6,Africa_Northern,2055,282564
+thous,GCAM_SSP1_2p6,Africa_Northern,2060,286369
+thous,GCAM_SSP1_2p6,Africa_Northern,2065,288175
+thous,GCAM_SSP1_2p6,Africa_Northern,2070,288305
+thous,GCAM_SSP1_2p6,Africa_Northern,2075,287166
+thous,GCAM_SSP1_2p6,Africa_Northern,2080,284986
+thous,GCAM_SSP1_2p6,Africa_Northern,2085,281894
+thous,GCAM_SSP1_2p6,Africa_Northern,2090,278078
+thous,GCAM_SSP1_2p6,Africa_Northern,2095,273499
+thous,GCAM_SSP1_2p6,Africa_Northern,2100,268054
+thous,GCAM_SSP1_2p6,Africa_Southern,1975,52620
+thous,GCAM_SSP1_2p6,Africa_Southern,1990,84042
+thous,GCAM_SSP1_2p6,Africa_Southern,2005,122552
+thous,GCAM_SSP1_2p6,Africa_Southern,2010,140212
+thous,GCAM_SSP1_2p6,Africa_Southern,2015,162696
+thous,GCAM_SSP1_2p6,Africa_Southern,2021,194118
+thous,GCAM_SSP1_2p6,Africa_Southern,2025,215690
+thous,GCAM_SSP1_2p6,Africa_Southern,2030,240971
+thous,GCAM_SSP1_2p6,Africa_Southern,2035,264441
+thous,GCAM_SSP1_2p6,Africa_Southern,2040,286700
+thous,GCAM_SSP1_2p6,Africa_Southern,2045,308523
+thous,GCAM_SSP1_2p6,Africa_Southern,2050,329333
+thous,GCAM_SSP1_2p6,Africa_Southern,2055,347544
+thous,GCAM_SSP1_2p6,Africa_Southern,2060,362863
+thous,GCAM_SSP1_2p6,Africa_Southern,2065,375455
+thous,GCAM_SSP1_2p6,Africa_Southern,2070,385346
+thous,GCAM_SSP1_2p6,Africa_Southern,2075,392697
+thous,GCAM_SSP1_2p6,Africa_Southern,2080,397373
+thous,GCAM_SSP1_2p6,Africa_Southern,2085,399251
+thous,GCAM_SSP1_2p6,Africa_Southern,2090,398409
+thous,GCAM_SSP1_2p6,Africa_Southern,2095,395125
+thous,GCAM_SSP1_2p6,Africa_Southern,2100,389563
+thous,GCAM_SSP1_2p6,Africa_Western,1975,160687
+thous,GCAM_SSP1_2p6,Africa_Western,1990,242847
+thous,GCAM_SSP1_2p6,Africa_Western,2005,366537
+thous,GCAM_SSP1_2p6,Africa_Western,2010,422911
+thous,GCAM_SSP1_2p6,Africa_Western,2015,487548
+thous,GCAM_SSP1_2p6,Africa_Western,2021,574303
+thous,GCAM_SSP1_2p6,Africa_Western,2025,637592
+thous,GCAM_SSP1_2p6,Africa_Western,2030,710628
+thous,GCAM_SSP1_2p6,Africa_Western,2035,780310
+thous,GCAM_SSP1_2p6,Africa_Western,2040,848357
+thous,GCAM_SSP1_2p6,Africa_Western,2045,917072
+thous,GCAM_SSP1_2p6,Africa_Western,2050,983297
+thous,GCAM_SSP1_2p6,Africa_Western,2055,1043080
+thous,GCAM_SSP1_2p6,Africa_Western,2060,1094860
+thous,GCAM_SSP1_2p6,Africa_Western,2065,1139690
+thous,GCAM_SSP1_2p6,Africa_Western,2070,1177510
+thous,GCAM_SSP1_2p6,Africa_Western,2075,1208340
+thous,GCAM_SSP1_2p6,Africa_Western,2080,1231640
+thous,GCAM_SSP1_2p6,Africa_Western,2085,1246820
+thous,GCAM_SSP1_2p6,Africa_Western,2090,1253450
+thous,GCAM_SSP1_2p6,Africa_Western,2095,1251330
+thous,GCAM_SSP1_2p6,Africa_Western,2100,1240980
+thous,GCAM_SSP1_2p6,Argentina,1975,25876
+thous,GCAM_SSP1_2p6,Argentina,1990,32638
+thous,GCAM_SSP1_2p6,Argentina,2005,39071
+thous,GCAM_SSP1_2p6,Argentina,2010,41100
+thous,GCAM_SSP1_2p6,Argentina,2015,43257
+thous,GCAM_SSP1_2p6,Argentina,2021,45277
+thous,GCAM_SSP1_2p6,Argentina,2025,46189
+thous,GCAM_SSP1_2p6,Argentina,2030,47171
+thous,GCAM_SSP1_2p6,Argentina,2035,47940
+thous,GCAM_SSP1_2p6,Argentina,2040,48508
+thous,GCAM_SSP1_2p6,Argentina,2045,48929
+thous,GCAM_SSP1_2p6,Argentina,2050,49159
+thous,GCAM_SSP1_2p6,Argentina,2055,49182
+thous,GCAM_SSP1_2p6,Argentina,2060,48947
+thous,GCAM_SSP1_2p6,Argentina,2065,48494
+thous,GCAM_SSP1_2p6,Argentina,2070,47847
+thous,GCAM_SSP1_2p6,Argentina,2075,47029
+thous,GCAM_SSP1_2p6,Argentina,2080,46050
+thous,GCAM_SSP1_2p6,Argentina,2085,44926
+thous,GCAM_SSP1_2p6,Argentina,2090,43661
+thous,GCAM_SSP1_2p6,Argentina,2095,42251
+thous,GCAM_SSP1_2p6,Argentina,2100,40671
+thous,GCAM_SSP1_2p6,Australia_NZ,1975,16982
+thous,GCAM_SSP1_2p6,Australia_NZ,1990,20445
+thous,GCAM_SSP1_2p6,Australia_NZ,2005,24305
+thous,GCAM_SSP1_2p6,Australia_NZ,2010,26366
+thous,GCAM_SSP1_2p6,Australia_NZ,2015,28411
+thous,GCAM_SSP1_2p6,Australia_NZ,2021,31051
+thous,GCAM_SSP1_2p6,Australia_NZ,2025,31992
+thous,GCAM_SSP1_2p6,Australia_NZ,2030,33132
+thous,GCAM_SSP1_2p6,Australia_NZ,2035,34187
+thous,GCAM_SSP1_2p6,Australia_NZ,2040,35171
+thous,GCAM_SSP1_2p6,Australia_NZ,2045,36142
+thous,GCAM_SSP1_2p6,Australia_NZ,2050,37110
+thous,GCAM_SSP1_2p6,Australia_NZ,2055,37979
+thous,GCAM_SSP1_2p6,Australia_NZ,2060,38732
+thous,GCAM_SSP1_2p6,Australia_NZ,2065,39331
+thous,GCAM_SSP1_2p6,Australia_NZ,2070,39795
+thous,GCAM_SSP1_2p6,Australia_NZ,2075,40122
+thous,GCAM_SSP1_2p6,Australia_NZ,2080,40282
+thous,GCAM_SSP1_2p6,Australia_NZ,2085,40160
+thous,GCAM_SSP1_2p6,Australia_NZ,2090,39666
+thous,GCAM_SSP1_2p6,Australia_NZ,2095,38833
+thous,GCAM_SSP1_2p6,Australia_NZ,2100,37811
+thous,GCAM_SSP1_2p6,Brazil,1975,108701
+thous,GCAM_SSP1_2p6,Brazil,1990,150706
+thous,GCAM_SSP1_2p6,Brazil,2005,186797
+thous,GCAM_SSP1_2p6,Brazil,2010,196353
+thous,GCAM_SSP1_2p6,Brazil,2015,205188
+thous,GCAM_SSP1_2p6,Brazil,2021,214326
+thous,GCAM_SSP1_2p6,Brazil,2025,218326
+thous,GCAM_SSP1_2p6,Brazil,2030,222229
+thous,GCAM_SSP1_2p6,Brazil,2035,224569
+thous,GCAM_SSP1_2p6,Brazil,2040,225405
+thous,GCAM_SSP1_2p6,Brazil,2045,225056
+thous,GCAM_SSP1_2p6,Brazil,2050,223562
+thous,GCAM_SSP1_2p6,Brazil,2055,220917
+thous,GCAM_SSP1_2p6,Brazil,2060,217140
+thous,GCAM_SSP1_2p6,Brazil,2065,212358
+thous,GCAM_SSP1_2p6,Brazil,2070,206685
+thous,GCAM_SSP1_2p6,Brazil,2075,200322
+thous,GCAM_SSP1_2p6,Brazil,2080,193459
+thous,GCAM_SSP1_2p6,Brazil,2085,186275
+thous,GCAM_SSP1_2p6,Brazil,2090,178911
+thous,GCAM_SSP1_2p6,Brazil,2095,171277
+thous,GCAM_SSP1_2p6,Brazil,2100,163099
+thous,GCAM_SSP1_2p6,Canada,1975,23136
+thous,GCAM_SSP1_2p6,Canada,1990,27657
+thous,GCAM_SSP1_2p6,Canada,2005,32216
+thous,GCAM_SSP1_2p6,Canada,2010,33963
+thous,GCAM_SSP1_2p6,Canada,2015,35732
+thous,GCAM_SSP1_2p6,Canada,2021,38155
+thous,GCAM_SSP1_2p6,Canada,2025,38861
+thous,GCAM_SSP1_2p6,Canada,2030,39700
+thous,GCAM_SSP1_2p6,Canada,2035,40491
+thous,GCAM_SSP1_2p6,Canada,2040,41218
+thous,GCAM_SSP1_2p6,Canada,2045,41923
+thous,GCAM_SSP1_2p6,Canada,2050,42637
+thous,GCAM_SSP1_2p6,Canada,2055,43216
+thous,GCAM_SSP1_2p6,Canada,2060,43687
+thous,GCAM_SSP1_2p6,Canada,2065,44053
+thous,GCAM_SSP1_2p6,Canada,2070,44360
+thous,GCAM_SSP1_2p6,Canada,2075,44583
+thous,GCAM_SSP1_2p6,Canada,2080,44646
+thous,GCAM_SSP1_2p6,Canada,2085,44444
+thous,GCAM_SSP1_2p6,Canada,2090,43821
+thous,GCAM_SSP1_2p6,Canada,2095,42789
+thous,GCAM_SSP1_2p6,Canada,2100,41442
+thous,GCAM_SSP1_2p6,Central America and Caribbean,1975,45072
+thous,GCAM_SSP1_2p6,Central America and Caribbean,1990,60084
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2005,76123
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2010,81118
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2015,86189
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2021,91771
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2025,95378
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2030,99018
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2035,101728
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2040,103620
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2045,104937
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2050,105596
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2055,105571
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2060,104881
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2065,103715
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2070,102131
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2075,100195
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2080,97938
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2085,95375
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2090,92508
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2095,89361
+thous,GCAM_SSP1_2p6,Central America and Caribbean,2100,85969
+thous,GCAM_SSP1_2p6,Central Asia,1975,51627
+thous,GCAM_SSP1_2p6,Central Asia,1990,69516
+thous,GCAM_SSP1_2p6,Central Asia,2005,77462
+thous,GCAM_SSP1_2p6,Central Asia,2010,82338
+thous,GCAM_SSP1_2p6,Central Asia,2015,88469
+thous,GCAM_SSP1_2p6,Central Asia,2021,96107
+thous,GCAM_SSP1_2p6,Central Asia,2025,100962
+thous,GCAM_SSP1_2p6,Central Asia,2030,105727
+thous,GCAM_SSP1_2p6,Central Asia,2035,109688
+thous,GCAM_SSP1_2p6,Central Asia,2040,113082
+thous,GCAM_SSP1_2p6,Central Asia,2045,116139
+thous,GCAM_SSP1_2p6,Central Asia,2050,118501
+thous,GCAM_SSP1_2p6,Central Asia,2055,119864
+thous,GCAM_SSP1_2p6,Central Asia,2060,120219
+thous,GCAM_SSP1_2p6,Central Asia,2065,119911
+thous,GCAM_SSP1_2p6,Central Asia,2070,119144
+thous,GCAM_SSP1_2p6,Central Asia,2075,117984
+thous,GCAM_SSP1_2p6,Central Asia,2080,116439
+thous,GCAM_SSP1_2p6,Central Asia,2085,114569
+thous,GCAM_SSP1_2p6,Central Asia,2090,112472
+thous,GCAM_SSP1_2p6,Central Asia,2095,110254
+thous,GCAM_SSP1_2p6,Central Asia,2100,107888
+thous,GCAM_SSP1_2p6,China,1975,919823
+thous,GCAM_SSP1_2p6,China,1990,1159890
+thous,GCAM_SSP1_2p6,China,2005,1312310
+thous,GCAM_SSP1_2p6,China,2010,1355880
+thous,GCAM_SSP1_2p6,China,2015,1401730
+thous,GCAM_SSP1_2p6,China,2021,1434080
+thous,GCAM_SSP1_2p6,China,2025,1436020
+thous,GCAM_SSP1_2p6,China,2030,1427600
+thous,GCAM_SSP1_2p6,China,2035,1412300
+thous,GCAM_SSP1_2p6,China,2040,1392120
+thous,GCAM_SSP1_2p6,China,2045,1366380
+thous,GCAM_SSP1_2p6,China,2050,1332640
+thous,GCAM_SSP1_2p6,China,2055,1290130
+thous,GCAM_SSP1_2p6,China,2060,1240900
+thous,GCAM_SSP1_2p6,China,2065,1187770
+thous,GCAM_SSP1_2p6,China,2070,1133380
+thous,GCAM_SSP1_2p6,China,2075,1079780
+thous,GCAM_SSP1_2p6,China,2080,1026950
+thous,GCAM_SSP1_2p6,China,2085,973366
+thous,GCAM_SSP1_2p6,China,2090,920056
+thous,GCAM_SSP1_2p6,China,2095,869896
+thous,GCAM_SSP1_2p6,China,2100,823538
+thous,GCAM_SSP1_2p6,Colombia,1975,23404
+thous,GCAM_SSP1_2p6,Colombia,1990,32601
+thous,GCAM_SSP1_2p6,Colombia,2005,42221
+thous,GCAM_SSP1_2p6,Colombia,2010,44816
+thous,GCAM_SSP1_2p6,Colombia,2015,47120
+thous,GCAM_SSP1_2p6,Colombia,2021,51517
+thous,GCAM_SSP1_2p6,Colombia,2025,52973
+thous,GCAM_SSP1_2p6,Colombia,2030,54516
+thous,GCAM_SSP1_2p6,Colombia,2035,55581
+thous,GCAM_SSP1_2p6,Colombia,2040,56204
+thous,GCAM_SSP1_2p6,Colombia,2045,56485
+thous,GCAM_SSP1_2p6,Colombia,2050,56436
+thous,GCAM_SSP1_2p6,Colombia,2055,56083
+thous,GCAM_SSP1_2p6,Colombia,2060,55420
+thous,GCAM_SSP1_2p6,Colombia,2065,54510
+thous,GCAM_SSP1_2p6,Colombia,2070,53384
+thous,GCAM_SSP1_2p6,Colombia,2075,52062
+thous,GCAM_SSP1_2p6,Colombia,2080,50555
+thous,GCAM_SSP1_2p6,Colombia,2085,48873
+thous,GCAM_SSP1_2p6,Colombia,2090,47031
+thous,GCAM_SSP1_2p6,Colombia,2095,45047
+thous,GCAM_SSP1_2p6,Colombia,2100,42956
+thous,GCAM_SSP1_2p6,EU-12,1975,99278
+thous,GCAM_SSP1_2p6,EU-12,1990,106793
+thous,GCAM_SSP1_2p6,EU-12,2005,103627
+thous,GCAM_SSP1_2p6,EU-12,2010,102551
+thous,GCAM_SSP1_2p6,EU-12,2015,101556
+thous,GCAM_SSP1_2p6,EU-12,2021,100070
+thous,GCAM_SSP1_2p6,EU-12,2025,99798
+thous,GCAM_SSP1_2p6,EU-12,2030,97774
+thous,GCAM_SSP1_2p6,EU-12,2035,95685
+thous,GCAM_SSP1_2p6,EU-12,2040,93663
+thous,GCAM_SSP1_2p6,EU-12,2045,91781
+thous,GCAM_SSP1_2p6,EU-12,2050,90022
+thous,GCAM_SSP1_2p6,EU-12,2055,88197
+thous,GCAM_SSP1_2p6,EU-12,2060,86217
+thous,GCAM_SSP1_2p6,EU-12,2065,84044
+thous,GCAM_SSP1_2p6,EU-12,2070,81704
+thous,GCAM_SSP1_2p6,EU-12,2075,79276
+thous,GCAM_SSP1_2p6,EU-12,2080,76847
+thous,GCAM_SSP1_2p6,EU-12,2085,74465
+thous,GCAM_SSP1_2p6,EU-12,2090,72145
+thous,GCAM_SSP1_2p6,EU-12,2095,69897
+thous,GCAM_SSP1_2p6,EU-12,2100,67701
+thous,GCAM_SSP1_2p6,EU-15,1975,349021
+thous,GCAM_SSP1_2p6,EU-15,1990,364582
+thous,GCAM_SSP1_2p6,EU-15,2005,385538
+thous,GCAM_SSP1_2p6,EU-15,2010,396331
+thous,GCAM_SSP1_2p6,EU-15,2015,402736
+thous,GCAM_SSP1_2p6,EU-15,2021,408854
+thous,GCAM_SSP1_2p6,EU-15,2025,410617
+thous,GCAM_SSP1_2p6,EU-15,2030,412214
+thous,GCAM_SSP1_2p6,EU-15,2035,414018
+thous,GCAM_SSP1_2p6,EU-15,2040,416055
+thous,GCAM_SSP1_2p6,EU-15,2045,418431
+thous,GCAM_SSP1_2p6,EU-15,2050,420890
+thous,GCAM_SSP1_2p6,EU-15,2055,422075
+thous,GCAM_SSP1_2p6,EU-15,2060,421836
+thous,GCAM_SSP1_2p6,EU-15,2065,420288
+thous,GCAM_SSP1_2p6,EU-15,2070,418122
+thous,GCAM_SSP1_2p6,EU-15,2075,415618
+thous,GCAM_SSP1_2p6,EU-15,2080,412332
+thous,GCAM_SSP1_2p6,EU-15,2085,407159
+thous,GCAM_SSP1_2p6,EU-15,2090,399500
+thous,GCAM_SSP1_2p6,EU-15,2095,389453
+thous,GCAM_SSP1_2p6,EU-15,2100,377595
+thous,GCAM_SSP1_2p6,Europe_Non_EU,1975,75560
+thous,GCAM_SSP1_2p6,Europe_Non_EU,1990,94514
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2005,106565
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2010,109869
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2015,115306
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2021,119291
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2025,121216
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2030,123347
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2035,124837
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2040,125852
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2045,126466
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2050,126573
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2055,126107
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2060,124978
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2065,123322
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2070,121255
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2075,118846
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2080,116162
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2085,113254
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2090,110175
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2095,106968
+thous,GCAM_SSP1_2p6,Europe_Non_EU,2100,103655
+thous,GCAM_SSP1_2p6,European Free Trade Association,1975,10587
+thous,GCAM_SSP1_2p6,European Free Trade Association,1990,11237
+thous,GCAM_SSP1_2p6,European Free Trade Association,2005,12384
+thous,GCAM_SSP1_2p6,European Free Trade Association,2010,13066
+thous,GCAM_SSP1_2p6,European Free Trade Association,2015,13841
+thous,GCAM_SSP1_2p6,European Free Trade Association,2021,14504
+thous,GCAM_SSP1_2p6,European Free Trade Association,2025,14817
+thous,GCAM_SSP1_2p6,European Free Trade Association,2030,15132
+thous,GCAM_SSP1_2p6,European Free Trade Association,2035,15431
+thous,GCAM_SSP1_2p6,European Free Trade Association,2040,15722
+thous,GCAM_SSP1_2p6,European Free Trade Association,2045,16027
+thous,GCAM_SSP1_2p6,European Free Trade Association,2050,16355
+thous,GCAM_SSP1_2p6,European Free Trade Association,2055,16639
+thous,GCAM_SSP1_2p6,European Free Trade Association,2060,16863
+thous,GCAM_SSP1_2p6,European Free Trade Association,2065,17016
+thous,GCAM_SSP1_2p6,European Free Trade Association,2070,17118
+thous,GCAM_SSP1_2p6,European Free Trade Association,2075,17180
+thous,GCAM_SSP1_2p6,European Free Trade Association,2080,17145
+thous,GCAM_SSP1_2p6,European Free Trade Association,2085,16967
+thous,GCAM_SSP1_2p6,European Free Trade Association,2090,16636
+thous,GCAM_SSP1_2p6,European Free Trade Association,2095,16213
+thous,GCAM_SSP1_2p6,European Free Trade Association,2100,15754
+thous,GCAM_SSP1_2p6,India,1975,623524
+thous,GCAM_SSP1_2p6,India,1990,870452
+thous,GCAM_SSP1_2p6,India,2005,1154640
+thous,GCAM_SSP1_2p6,India,2010,1240610
+thous,GCAM_SSP1_2p6,India,2015,1322870
+thous,GCAM_SSP1_2p6,India,2021,1407560
+thous,GCAM_SSP1_2p6,India,2025,1452180
+thous,GCAM_SSP1_2p6,India,2030,1499480
+thous,GCAM_SSP1_2p6,India,2035,1532530
+thous,GCAM_SSP1_2p6,India,2040,1552270
+thous,GCAM_SSP1_2p6,India,2045,1562140
+thous,GCAM_SSP1_2p6,India,2050,1562000
+thous,GCAM_SSP1_2p6,India,2055,1553060
+thous,GCAM_SSP1_2p6,India,2060,1534860
+thous,GCAM_SSP1_2p6,India,2065,1508140
+thous,GCAM_SSP1_2p6,India,2070,1474430
+thous,GCAM_SSP1_2p6,India,2075,1434030
+thous,GCAM_SSP1_2p6,India,2080,1387410
+thous,GCAM_SSP1_2p6,India,2085,1335380
+thous,GCAM_SSP1_2p6,India,2090,1279120
+thous,GCAM_SSP1_2p6,India,2095,1219590
+thous,GCAM_SSP1_2p6,India,2100,1157970
+thous,GCAM_SSP1_2p6,Indonesia,1975,131213
+thous,GCAM_SSP1_2p6,Indonesia,1990,182160
+thous,GCAM_SSP1_2p6,Indonesia,2005,228805
+thous,GCAM_SSP1_2p6,Indonesia,2010,244016
+thous,GCAM_SSP1_2p6,Indonesia,2015,259092
+thous,GCAM_SSP1_2p6,Indonesia,2021,273753
+thous,GCAM_SSP1_2p6,Indonesia,2025,281678
+thous,GCAM_SSP1_2p6,Indonesia,2030,290164
+thous,GCAM_SSP1_2p6,Indonesia,2035,296168
+thous,GCAM_SSP1_2p6,Indonesia,2040,299697
+thous,GCAM_SSP1_2p6,Indonesia,2045,301419
+thous,GCAM_SSP1_2p6,Indonesia,2050,301272
+thous,GCAM_SSP1_2p6,Indonesia,2055,299448
+thous,GCAM_SSP1_2p6,Indonesia,2060,295831
+thous,GCAM_SSP1_2p6,Indonesia,2065,290615
+thous,GCAM_SSP1_2p6,Indonesia,2070,284149
+thous,GCAM_SSP1_2p6,Indonesia,2075,276770
+thous,GCAM_SSP1_2p6,Indonesia,2080,268737
+thous,GCAM_SSP1_2p6,Indonesia,2085,260226
+thous,GCAM_SSP1_2p6,Indonesia,2090,251220
+thous,GCAM_SSP1_2p6,Indonesia,2095,241677
+thous,GCAM_SSP1_2p6,Indonesia,2100,231589
+thous,GCAM_SSP1_2p6,Japan,1975,112412
+thous,GCAM_SSP1_2p6,Japan,1990,123686
+thous,GCAM_SSP1_2p6,Japan,2005,127798
+thous,GCAM_SSP1_2p6,Japan,2010,128105
+thous,GCAM_SSP1_2p6,Japan,2015,127251
+thous,GCAM_SSP1_2p6,Japan,2021,124613
+thous,GCAM_SSP1_2p6,Japan,2025,122165
+thous,GCAM_SSP1_2p6,Japan,2030,119435
+thous,GCAM_SSP1_2p6,Japan,2035,116586
+thous,GCAM_SSP1_2p6,Japan,2040,113596
+thous,GCAM_SSP1_2p6,Japan,2045,110573
+thous,GCAM_SSP1_2p6,Japan,2050,107636
+thous,GCAM_SSP1_2p6,Japan,2055,104832
+thous,GCAM_SSP1_2p6,Japan,2060,102037
+thous,GCAM_SSP1_2p6,Japan,2065,99054
+thous,GCAM_SSP1_2p6,Japan,2070,95741
+thous,GCAM_SSP1_2p6,Japan,2075,92058
+thous,GCAM_SSP1_2p6,Japan,2080,88137
+thous,GCAM_SSP1_2p6,Japan,2085,84179
+thous,GCAM_SSP1_2p6,Japan,2090,80301
+thous,GCAM_SSP1_2p6,Japan,2095,76441
+thous,GCAM_SSP1_2p6,Japan,2100,72292
+thous,GCAM_SSP1_2p6,Mexico,1975,58692
+thous,GCAM_SSP1_2p6,Mexico,1990,81720
+thous,GCAM_SSP1_2p6,Mexico,2005,105442
+thous,GCAM_SSP1_2p6,Mexico,2010,112532
+thous,GCAM_SSP1_2p6,Mexico,2015,120150
+thous,GCAM_SSP1_2p6,Mexico,2021,126705
+thous,GCAM_SSP1_2p6,Mexico,2025,130552
+thous,GCAM_SSP1_2p6,Mexico,2030,134929
+thous,GCAM_SSP1_2p6,Mexico,2035,138298
+thous,GCAM_SSP1_2p6,Mexico,2040,140711
+thous,GCAM_SSP1_2p6,Mexico,2045,142430
+thous,GCAM_SSP1_2p6,Mexico,2050,143345
+thous,GCAM_SSP1_2p6,Mexico,2055,143480
+thous,GCAM_SSP1_2p6,Mexico,2060,142797
+thous,GCAM_SSP1_2p6,Mexico,2065,141504
+thous,GCAM_SSP1_2p6,Mexico,2070,139727
+thous,GCAM_SSP1_2p6,Mexico,2075,137554
+thous,GCAM_SSP1_2p6,Mexico,2080,135035
+thous,GCAM_SSP1_2p6,Mexico,2085,132173
+thous,GCAM_SSP1_2p6,Mexico,2090,128921
+thous,GCAM_SSP1_2p6,Mexico,2095,125222
+thous,GCAM_SSP1_2p6,Mexico,2100,120830
+thous,GCAM_SSP1_2p6,Middle East,1975,79862
+thous,GCAM_SSP1_2p6,Middle East,1990,135582
+thous,GCAM_SSP1_2p6,Middle East,2005,194542
+thous,GCAM_SSP1_2p6,Middle East,2010,223614
+thous,GCAM_SSP1_2p6,Middle East,2015,249200
+thous,GCAM_SSP1_2p6,Middle East,2021,274775
+thous,GCAM_SSP1_2p6,Middle East,2025,291878
+thous,GCAM_SSP1_2p6,Middle East,2030,310757
+thous,GCAM_SSP1_2p6,Middle East,2035,327340
+thous,GCAM_SSP1_2p6,Middle East,2040,341881
+thous,GCAM_SSP1_2p6,Middle East,2045,354943
+thous,GCAM_SSP1_2p6,Middle East,2050,365909
+thous,GCAM_SSP1_2p6,Middle East,2055,374404
+thous,GCAM_SSP1_2p6,Middle East,2060,380060
+thous,GCAM_SSP1_2p6,Middle East,2065,382926
+thous,GCAM_SSP1_2p6,Middle East,2070,383256
+thous,GCAM_SSP1_2p6,Middle East,2075,381442
+thous,GCAM_SSP1_2p6,Middle East,2080,377825
+thous,GCAM_SSP1_2p6,Middle East,2085,372667
+thous,GCAM_SSP1_2p6,Middle East,2090,366227
+thous,GCAM_SSP1_2p6,Middle East,2095,358699
+thous,GCAM_SSP1_2p6,Middle East,2100,349728
+thous,GCAM_SSP1_2p6,Pakistan,1975,68127
+thous,GCAM_SSP1_2p6,Pakistan,1990,115414
+thous,GCAM_SSP1_2p6,Pakistan,2005,174372
+thous,GCAM_SSP1_2p6,Pakistan,2010,194454
+thous,GCAM_SSP1_2p6,Pakistan,2015,210969
+thous,GCAM_SSP1_2p6,Pakistan,2021,231402
+thous,GCAM_SSP1_2p6,Pakistan,2025,250419
+thous,GCAM_SSP1_2p6,Pakistan,2030,272224
+thous,GCAM_SSP1_2p6,Pakistan,2035,292309
+thous,GCAM_SSP1_2p6,Pakistan,2040,310243
+thous,GCAM_SSP1_2p6,Pakistan,2045,327019
+thous,GCAM_SSP1_2p6,Pakistan,2050,342353
+thous,GCAM_SSP1_2p6,Pakistan,2055,355215
+thous,GCAM_SSP1_2p6,Pakistan,2060,365311
+thous,GCAM_SSP1_2p6,Pakistan,2065,372815
+thous,GCAM_SSP1_2p6,Pakistan,2070,378030
+thous,GCAM_SSP1_2p6,Pakistan,2075,381044
+thous,GCAM_SSP1_2p6,Pakistan,2080,381883
+thous,GCAM_SSP1_2p6,Pakistan,2085,380807
+thous,GCAM_SSP1_2p6,Pakistan,2090,378054
+thous,GCAM_SSP1_2p6,Pakistan,2095,373771
+thous,GCAM_SSP1_2p6,Pakistan,2100,368188
+thous,GCAM_SSP1_2p6,Russia,1975,133842
+thous,GCAM_SSP1_2p6,Russia,1990,148006
+thous,GCAM_SSP1_2p6,Russia,2005,143800
+thous,GCAM_SSP1_2p6,Russia,2010,143243
+thous,GCAM_SSP1_2p6,Russia,2015,144668
+thous,GCAM_SSP1_2p6,Russia,2021,145103
+thous,GCAM_SSP1_2p6,Russia,2025,144810
+thous,GCAM_SSP1_2p6,Russia,2030,143179
+thous,GCAM_SSP1_2p6,Russia,2035,141704
+thous,GCAM_SSP1_2p6,Russia,2040,140603
+thous,GCAM_SSP1_2p6,Russia,2045,139949
+thous,GCAM_SSP1_2p6,Russia,2050,139481
+thous,GCAM_SSP1_2p6,Russia,2055,138716
+thous,GCAM_SSP1_2p6,Russia,2060,137556
+thous,GCAM_SSP1_2p6,Russia,2065,135982
+thous,GCAM_SSP1_2p6,Russia,2070,134094
+thous,GCAM_SSP1_2p6,Russia,2075,131974
+thous,GCAM_SSP1_2p6,Russia,2080,129667
+thous,GCAM_SSP1_2p6,Russia,2085,127208
+thous,GCAM_SSP1_2p6,Russia,2090,124692
+thous,GCAM_SSP1_2p6,Russia,2095,122205
+thous,GCAM_SSP1_2p6,Russia,2100,119655
+thous,GCAM_SSP1_2p6,South Africa,1975,25778
+thous,GCAM_SSP1_2p6,South Africa,1990,39878
+thous,GCAM_SSP1_2p6,South Africa,2005,49017
+thous,GCAM_SSP1_2p6,South Africa,2010,51785
+thous,GCAM_SSP1_2p6,South Africa,2015,55877
+thous,GCAM_SSP1_2p6,South Africa,2021,59392
+thous,GCAM_SSP1_2p6,South Africa,2025,61301
+thous,GCAM_SSP1_2p6,South Africa,2030,63867
+thous,GCAM_SSP1_2p6,South Africa,2035,65857
+thous,GCAM_SSP1_2p6,South Africa,2040,67305
+thous,GCAM_SSP1_2p6,South Africa,2045,68388
+thous,GCAM_SSP1_2p6,South Africa,2050,69169
+thous,GCAM_SSP1_2p6,South Africa,2055,69418
+thous,GCAM_SSP1_2p6,South Africa,2060,69142
+thous,GCAM_SSP1_2p6,South Africa,2065,68434
+thous,GCAM_SSP1_2p6,South Africa,2070,67318
+thous,GCAM_SSP1_2p6,South Africa,2075,65837
+thous,GCAM_SSP1_2p6,South Africa,2080,63998
+thous,GCAM_SSP1_2p6,South Africa,2085,61876
+thous,GCAM_SSP1_2p6,South Africa,2090,59550
+thous,GCAM_SSP1_2p6,South Africa,2095,57095
+thous,GCAM_SSP1_2p6,South Africa,2100,54534
+thous,GCAM_SSP1_2p6,South America_Northern,1975,14368
+thous,GCAM_SSP1_2p6,South America_Northern,1990,21024
+thous,GCAM_SSP1_2p6,South America_Northern,2005,28146
+thous,GCAM_SSP1_2p6,South America_Northern,2010,30237
+thous,GCAM_SSP1_2p6,South America_Northern,2015,32117
+thous,GCAM_SSP1_2p6,South America_Northern,2021,29915
+thous,GCAM_SSP1_2p6,South America_Northern,2025,30884
+thous,GCAM_SSP1_2p6,South America_Northern,2030,31979
+thous,GCAM_SSP1_2p6,South America_Northern,2035,32862
+thous,GCAM_SSP1_2p6,South America_Northern,2040,33486
+thous,GCAM_SSP1_2p6,South America_Northern,2045,33914
+thous,GCAM_SSP1_2p6,South America_Northern,2050,34137
+thous,GCAM_SSP1_2p6,South America_Northern,2055,34180
+thous,GCAM_SSP1_2p6,South America_Northern,2060,34066
+thous,GCAM_SSP1_2p6,South America_Northern,2065,33825
+thous,GCAM_SSP1_2p6,South America_Northern,2070,33488
+thous,GCAM_SSP1_2p6,South America_Northern,2075,33074
+thous,GCAM_SSP1_2p6,South America_Northern,2080,32589
+thous,GCAM_SSP1_2p6,South America_Northern,2085,32039
+thous,GCAM_SSP1_2p6,South America_Northern,2090,31413
+thous,GCAM_SSP1_2p6,South America_Northern,2095,30683
+thous,GCAM_SSP1_2p6,South America_Northern,2100,29713
+thous,GCAM_SSP1_2p6,South America_Southern,1975,43901
+thous,GCAM_SSP1_2p6,South America_Southern,1990,60174
+thous,GCAM_SSP1_2p6,South America_Southern,2005,76265
+thous,GCAM_SSP1_2p6,South America_Southern,2010,80568
+thous,GCAM_SSP1_2p6,South America_Southern,2015,85449
+thous,GCAM_SSP1_2p6,South America_Southern,2021,93216
+thous,GCAM_SSP1_2p6,South America_Southern,2025,96385
+thous,GCAM_SSP1_2p6,South America_Southern,2030,99782
+thous,GCAM_SSP1_2p6,South America_Southern,2035,102341
+thous,GCAM_SSP1_2p6,South America_Southern,2040,104071
+thous,GCAM_SSP1_2p6,South America_Southern,2045,105254
+thous,GCAM_SSP1_2p6,South America_Southern,2050,105848
+thous,GCAM_SSP1_2p6,South America_Southern,2055,105814
+thous,GCAM_SSP1_2p6,South America_Southern,2060,105134
+thous,GCAM_SSP1_2p6,South America_Southern,2065,103934
+thous,GCAM_SSP1_2p6,South America_Southern,2070,102270
+thous,GCAM_SSP1_2p6,South America_Southern,2075,100211
+thous,GCAM_SSP1_2p6,South America_Southern,2080,97796
+thous,GCAM_SSP1_2p6,South America_Southern,2085,95058
+thous,GCAM_SSP1_2p6,South America_Southern,2090,92016
+thous,GCAM_SSP1_2p6,South America_Southern,2095,88693
+thous,GCAM_SSP1_2p6,South America_Southern,2100,85104
+thous,GCAM_SSP1_2p6,South Asia,1975,114942
+thous,GCAM_SSP1_2p6,South Asia,1990,155446
+thous,GCAM_SSP1_2p6,South Asia,2005,212253
+thous,GCAM_SSP1_2p6,South Asia,2010,225478
+thous,GCAM_SSP1_2p6,South Asia,2015,241709
+thous,GCAM_SSP1_2p6,South Asia,2021,262563
+thous,GCAM_SSP1_2p6,South Asia,2025,276436
+thous,GCAM_SSP1_2p6,South Asia,2030,290326
+thous,GCAM_SSP1_2p6,South Asia,2035,301297
+thous,GCAM_SSP1_2p6,South Asia,2040,309633
+thous,GCAM_SSP1_2p6,South Asia,2045,316243
+thous,GCAM_SSP1_2p6,South Asia,2050,320921
+thous,GCAM_SSP1_2p6,South Asia,2055,323450
+thous,GCAM_SSP1_2p6,South Asia,2060,323688
+thous,GCAM_SSP1_2p6,South Asia,2065,322151
+thous,GCAM_SSP1_2p6,South Asia,2070,318958
+thous,GCAM_SSP1_2p6,South Asia,2075,314215
+thous,GCAM_SSP1_2p6,South Asia,2080,307971
+thous,GCAM_SSP1_2p6,South Asia,2085,300338
+thous,GCAM_SSP1_2p6,South Asia,2090,291558
+thous,GCAM_SSP1_2p6,South Asia,2095,281814
+thous,GCAM_SSP1_2p6,South Asia,2100,271269
+thous,GCAM_SSP1_2p6,South Korea,1975,35931
+thous,GCAM_SSP1_2p6,South Korea,1990,44120
+thous,GCAM_SSP1_2p6,South Korea,2005,47890
+thous,GCAM_SSP1_2p6,South Korea,2010,48813
+thous,GCAM_SSP1_2p6,South Korea,2015,50994
+thous,GCAM_SSP1_2p6,South Korea,2021,51830
+thous,GCAM_SSP1_2p6,South Korea,2025,51554
+thous,GCAM_SSP1_2p6,South Korea,2030,51126
+thous,GCAM_SSP1_2p6,South Korea,2035,50532
+thous,GCAM_SSP1_2p6,South Korea,2040,49682
+thous,GCAM_SSP1_2p6,South Korea,2045,48621
+thous,GCAM_SSP1_2p6,South Korea,2050,47439
+thous,GCAM_SSP1_2p6,South Korea,2055,45899
+thous,GCAM_SSP1_2p6,South Korea,2060,43992
+thous,GCAM_SSP1_2p6,South Korea,2065,41902
+thous,GCAM_SSP1_2p6,South Korea,2070,39779
+thous,GCAM_SSP1_2p6,South Korea,2075,37681
+thous,GCAM_SSP1_2p6,South Korea,2080,35652
+thous,GCAM_SSP1_2p6,South Korea,2085,33689
+thous,GCAM_SSP1_2p6,South Korea,2090,31732
+thous,GCAM_SSP1_2p6,South Korea,2095,29735
+thous,GCAM_SSP1_2p6,South Korea,2100,27715
+thous,GCAM_SSP1_2p6,Southeast Asia,1975,206339
+thous,GCAM_SSP1_2p6,Southeast Asia,1990,285832
+thous,GCAM_SSP1_2p6,Southeast Asia,2005,367521
+thous,GCAM_SSP1_2p6,Southeast Asia,2010,391477
+thous,GCAM_SSP1_2p6,Southeast Asia,2015,415139
+thous,GCAM_SSP1_2p6,Southeast Asia,2021,441867
+thous,GCAM_SSP1_2p6,Southeast Asia,2025,457861
+thous,GCAM_SSP1_2p6,Southeast Asia,2030,472741
+thous,GCAM_SSP1_2p6,Southeast Asia,2035,483202
+thous,GCAM_SSP1_2p6,Southeast Asia,2040,489847
+thous,GCAM_SSP1_2p6,Southeast Asia,2045,493984
+thous,GCAM_SSP1_2p6,Southeast Asia,2050,495498
+thous,GCAM_SSP1_2p6,Southeast Asia,2055,494148
+thous,GCAM_SSP1_2p6,Southeast Asia,2060,489691
+thous,GCAM_SSP1_2p6,Southeast Asia,2065,482728
+thous,GCAM_SSP1_2p6,Southeast Asia,2070,473771
+thous,GCAM_SSP1_2p6,Southeast Asia,2075,463180
+thous,GCAM_SSP1_2p6,Southeast Asia,2080,451262
+thous,GCAM_SSP1_2p6,Southeast Asia,2085,438007
+thous,GCAM_SSP1_2p6,Southeast Asia,2090,423524
+thous,GCAM_SSP1_2p6,Southeast Asia,2095,407974
+thous,GCAM_SSP1_2p6,Southeast Asia,2100,391603
+thous,GCAM_SSP1_2p6,Taiwan,1975,16552
+thous,GCAM_SSP1_2p6,Taiwan,1990,20586
+thous,GCAM_SSP1_2p6,Taiwan,2005,22796
+thous,GCAM_SSP1_2p6,Taiwan,2010,23083
+thous,GCAM_SSP1_2p6,Taiwan,2015,23512
+thous,GCAM_SSP1_2p6,Taiwan,2021,23860
+thous,GCAM_SSP1_2p6,Taiwan,2025,23598
+thous,GCAM_SSP1_2p6,Taiwan,2030,23242
+thous,GCAM_SSP1_2p6,Taiwan,2035,22748
+thous,GCAM_SSP1_2p6,Taiwan,2040,22106
+thous,GCAM_SSP1_2p6,Taiwan,2045,21359
+thous,GCAM_SSP1_2p6,Taiwan,2050,20556
+thous,GCAM_SSP1_2p6,Taiwan,2055,19661
+thous,GCAM_SSP1_2p6,Taiwan,2060,18722
+thous,GCAM_SSP1_2p6,Taiwan,2065,17787
+thous,GCAM_SSP1_2p6,Taiwan,2070,16849
+thous,GCAM_SSP1_2p6,Taiwan,2075,15905
+thous,GCAM_SSP1_2p6,Taiwan,2080,14984
+thous,GCAM_SSP1_2p6,Taiwan,2085,14117
+thous,GCAM_SSP1_2p6,Taiwan,2090,13326
+thous,GCAM_SSP1_2p6,Taiwan,2095,12612
+thous,GCAM_SSP1_2p6,Taiwan,2100,11966
+thous,GCAM_SSP1_2p6,USA,1975,214328
+thous,GCAM_SSP1_2p6,USA,1990,251728
+thous,GCAM_SSP1_2p6,USA,2005,300755
+thous,GCAM_SSP1_2p6,USA,2010,315007
+thous,GCAM_SSP1_2p6,USA,2015,328208
+thous,GCAM_SSP1_2p6,USA,2021,340354
+thous,GCAM_SSP1_2p6,USA,2025,345484
+thous,GCAM_SSP1_2p6,USA,2030,353215
+thous,GCAM_SSP1_2p6,USA,2035,360619
+thous,GCAM_SSP1_2p6,USA,2040,367539
+thous,GCAM_SSP1_2p6,USA,2045,373920
+thous,GCAM_SSP1_2p6,USA,2050,379757
+thous,GCAM_SSP1_2p6,USA,2055,384313
+thous,GCAM_SSP1_2p6,USA,2060,388007
+thous,GCAM_SSP1_2p6,USA,2065,391049
+thous,GCAM_SSP1_2p6,USA,2070,393754
+thous,GCAM_SSP1_2p6,USA,2075,396015
+thous,GCAM_SSP1_2p6,USA,2080,397406
+thous,GCAM_SSP1_2p6,USA,2085,397413
+thous,GCAM_SSP1_2p6,USA,2090,395692
+thous,GCAM_SSP1_2p6,USA,2095,392160
+thous,GCAM_SSP1_2p6,USA,2100,386141
+thous,GCAM_SSP1_2p6,Ukraine,1975,48892
+thous,GCAM_SSP1_2p6,Ukraine,1990,51590
+thous,GCAM_SSP1_2p6,Ukraine,2005,46913
+thous,GCAM_SSP1_2p6,Ukraine,2010,45683
+thous,GCAM_SSP1_2p6,Ukraine,2015,44983
+thous,GCAM_SSP1_2p6,Ukraine,2021,43531
+thous,GCAM_SSP1_2p6,Ukraine,2025,37230
+thous,GCAM_SSP1_2p6,Ukraine,2030,37911
+thous,GCAM_SSP1_2p6,Ukraine,2035,38036
+thous,GCAM_SSP1_2p6,Ukraine,2040,37707
+thous,GCAM_SSP1_2p6,Ukraine,2045,37088
+thous,GCAM_SSP1_2p6,Ukraine,2050,36343
+thous,GCAM_SSP1_2p6,Ukraine,2055,35516
+thous,GCAM_SSP1_2p6,Ukraine,2060,34648
+thous,GCAM_SSP1_2p6,Ukraine,2065,33729
+thous,GCAM_SSP1_2p6,Ukraine,2070,32766
+thous,GCAM_SSP1_2p6,Ukraine,2075,31776
+thous,GCAM_SSP1_2p6,Ukraine,2080,30769
+thous,GCAM_SSP1_2p6,Ukraine,2085,29755
+thous,GCAM_SSP1_2p6,Ukraine,2090,28759
+thous,GCAM_SSP1_2p6,Ukraine,2095,27796
+thous,GCAM_SSP1_2p6,Ukraine,2100,26848

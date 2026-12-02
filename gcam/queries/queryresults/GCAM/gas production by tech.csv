@@ -1,0 +1,1870 @@
+Units,scenario,region,sector,subsector,technology,year,value
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2010,1.2828e-4
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2015,0.00146973
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2021,0.0016169000000000001
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2025,0.0234871
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2030,0.0125425
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2035,0.0172816
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2040,0.0269826
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2045,0.0422601
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2050,0.0657599
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2055,0.0980088
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2060,0.139307
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2065,0.18798
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2070,0.23936
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2075,0.288421
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2080,0.330805
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2085,0.360317
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2090,0.377028
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2095,0.36169
+EJ,GCAM,Africa_Eastern,gas processing,biomass gasification,biomass gasification,2100,0.00145139
+EJ,GCAM,Africa_Eastern,gas processing,coal gasification,coal gasification,2025,9.63343e-7
+EJ,GCAM,Africa_Eastern,gas processing,coal gasification,coal gasification,2030,1.019e-6
+EJ,GCAM,Africa_Eastern,gas processing,coal gasification,coal gasification,2035,2.26906e-6
+EJ,GCAM,Africa_Eastern,gas processing,coal gasification,coal gasification,2040,5.01688e-6
+EJ,GCAM,Africa_Eastern,gas processing,coal gasification,coal gasification,2045,1.07453e-5
+EJ,GCAM,Africa_Eastern,gas processing,coal gasification,coal gasification,2050,2.32671e-5
+EJ,GCAM,Africa_Eastern,gas processing,coal gasification,coal gasification,2055,5.008e-5
+EJ,GCAM,Africa_Eastern,gas processing,coal gasification,coal gasification,2060,1.0064e-4
+EJ,GCAM,Africa_Eastern,gas processing,coal gasification,coal gasification,2065,1.88297e-4
+EJ,GCAM,Africa_Eastern,gas processing,coal gasification,coal gasification,2070,3.34356e-4
+EJ,GCAM,Africa_Eastern,gas processing,coal gasification,coal gasification,2075,5.67874e-4
+EJ,GCAM,Africa_Eastern,gas processing,coal gasification,coal gasification,2080,9.51162e-4
+EJ,GCAM,Africa_Eastern,gas processing,coal gasification,coal gasification,2085,0.0015973
+EJ,GCAM,Africa_Eastern,gas processing,coal gasification,coal gasification,2090,0.00283925
+EJ,GCAM,Africa_Eastern,gas processing,coal gasification,coal gasification,2095,0.00606317
+EJ,GCAM,Africa_Eastern,gas processing,coal gasification,coal gasification,2100,0.0332624
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2010,1.01293e-4
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2015,2.22684e-4
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2021,0.00212591
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2025,0.00219798
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2030,7.4975e-4
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2035,0.00151158
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2040,0.00372411
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2045,0.00700971
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2050,0.0117034
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2055,0.0180789
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2060,0.025262
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2065,0.0333752
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2070,0.0414291
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2075,0.052042
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2080,0.0685497
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2085,0.0955978
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2090,0.15266
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2095,0.303114
+EJ,GCAM,Africa_Eastern,gas processing,natural gas,natural gas,2100,1.55701
+EJ,GCAM,Africa_Northern,gas processing,biomass gasification,biomass gasification,2010,3e-7
+EJ,GCAM,Africa_Northern,gas processing,biomass gasification,biomass gasification,2021,1e-7
+EJ,GCAM,Africa_Northern,gas processing,biomass gasification,biomass gasification,2025,2.02032e-5
+EJ,GCAM,Africa_Northern,gas processing,biomass gasification,biomass gasification,2030,4.68906e-5
+EJ,GCAM,Africa_Northern,gas processing,biomass gasification,biomass gasification,2035,8.03688e-5
+EJ,GCAM,Africa_Northern,gas processing,biomass gasification,biomass gasification,2040,1.34414e-4
+EJ,GCAM,Africa_Northern,gas processing,biomass gasification,biomass gasification,2045,2.0267e-4
+EJ,GCAM,Africa_Northern,gas processing,biomass gasification,biomass gasification,2050,3.29595e-4
+EJ,GCAM,Africa_Northern,gas processing,biomass gasification,biomass gasification,2055,5.43382e-4
+EJ,GCAM,Africa_Northern,gas processing,biomass gasification,biomass gasification,2060,8.22238e-4
+EJ,GCAM,Africa_Northern,gas processing,biomass gasification,biomass gasification,2065,0.00116597
+EJ,GCAM,Africa_Northern,gas processing,biomass gasification,biomass gasification,2070,0.00161161
+EJ,GCAM,Africa_Northern,gas processing,biomass gasification,biomass gasification,2075,0.00219436
+EJ,GCAM,Africa_Northern,gas processing,biomass gasification,biomass gasification,2080,0.00286618
+EJ,GCAM,Africa_Northern,gas processing,biomass gasification,biomass gasification,2085,0.00317633
+EJ,GCAM,Africa_Northern,gas processing,biomass gasification,biomass gasification,2090,0.00337731
+EJ,GCAM,Africa_Northern,gas processing,biomass gasification,biomass gasification,2095,0.0035069
+EJ,GCAM,Africa_Northern,gas processing,biomass gasification,biomass gasification,2100,0.00376936
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,1975,8.88931e-5
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,1990,3.15699e-4
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2005,5.05098e-4
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2010,3.473e-4
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2015,1.26299e-4
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2025,2.19926e-4
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2030,4.92044e-4
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2035,8.59659e-4
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2040,0.00144658
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2045,0.00224715
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2050,0.00390753
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2055,0.00717127
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2060,0.01197
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2065,0.0183552
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2070,0.0272749
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2075,0.039509
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2080,0.0548815
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2085,0.0649537
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2090,0.0730259
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2095,0.0790703
+EJ,GCAM,Africa_Northern,gas processing,coal gasification,coal gasification,2100,0.0875887
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,1975,0.100996
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,1990,0.931277
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2005,2.49208
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2010,2.96543
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2015,3.56583
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2021,4.41841
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2025,4.47149
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2030,4.88899
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2035,5.30429
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2040,5.8475
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2045,6.54366
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2050,7.30579
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2055,8.23822
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2060,9.24821
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2065,10.1069
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2070,10.8395
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2075,11.4809
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2080,11.9542
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2085,12.4447
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2090,12.8068
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2095,13.0594
+EJ,GCAM,Africa_Northern,gas processing,natural gas,natural gas,2100,13.2128
+EJ,GCAM,Africa_Southern,gas processing,biomass gasification,biomass gasification,2010,1.10004e-5
+EJ,GCAM,Africa_Southern,gas processing,biomass gasification,biomass gasification,2021,5.40005e-6
+EJ,GCAM,Africa_Southern,gas processing,biomass gasification,biomass gasification,2025,3.24666e-5
+EJ,GCAM,Africa_Southern,gas processing,biomass gasification,biomass gasification,2030,5.0359e-5
+EJ,GCAM,Africa_Southern,gas processing,biomass gasification,biomass gasification,2035,9.43663e-5
+EJ,GCAM,Africa_Southern,gas processing,biomass gasification,biomass gasification,2040,1.92787e-4
+EJ,GCAM,Africa_Southern,gas processing,biomass gasification,biomass gasification,2045,3.39118e-4
+EJ,GCAM,Africa_Southern,gas processing,biomass gasification,biomass gasification,2050,5.53853e-4
+EJ,GCAM,Africa_Southern,gas processing,biomass gasification,biomass gasification,2055,9.56569e-4
+EJ,GCAM,Africa_Southern,gas processing,biomass gasification,biomass gasification,2060,0.0014826
+EJ,GCAM,Africa_Southern,gas processing,biomass gasification,biomass gasification,2065,0.00210845
+EJ,GCAM,Africa_Southern,gas processing,biomass gasification,biomass gasification,2070,0.00277796
+EJ,GCAM,Africa_Southern,gas processing,biomass gasification,biomass gasification,2075,0.00357185
+EJ,GCAM,Africa_Southern,gas processing,biomass gasification,biomass gasification,2080,0.00440962
+EJ,GCAM,Africa_Southern,gas processing,biomass gasification,biomass gasification,2085,0.00498792
+EJ,GCAM,Africa_Southern,gas processing,biomass gasification,biomass gasification,2090,0.00540307
+EJ,GCAM,Africa_Southern,gas processing,biomass gasification,biomass gasification,2095,0.00568001
+EJ,GCAM,Africa_Southern,gas processing,biomass gasification,biomass gasification,2100,0.00612743
+EJ,GCAM,Africa_Southern,gas processing,coal gasification,coal gasification,2025,2.95932e-5
+EJ,GCAM,Africa_Southern,gas processing,coal gasification,coal gasification,2030,8.81193e-5
+EJ,GCAM,Africa_Southern,gas processing,coal gasification,coal gasification,2035,2.42047e-4
+EJ,GCAM,Africa_Southern,gas processing,coal gasification,coal gasification,2040,6.26368e-4
+EJ,GCAM,Africa_Southern,gas processing,coal gasification,coal gasification,2045,0.00130894
+EJ,GCAM,Africa_Southern,gas processing,coal gasification,coal gasification,2050,0.00250783
+EJ,GCAM,Africa_Southern,gas processing,coal gasification,coal gasification,2055,0.00523333
+EJ,GCAM,Africa_Southern,gas processing,coal gasification,coal gasification,2060,0.00963033
+EJ,GCAM,Africa_Southern,gas processing,coal gasification,coal gasification,2065,0.016054
+EJ,GCAM,Africa_Southern,gas processing,coal gasification,coal gasification,2070,0.0248037
+EJ,GCAM,Africa_Southern,gas processing,coal gasification,coal gasification,2075,0.0369295
+EJ,GCAM,Africa_Southern,gas processing,coal gasification,coal gasification,2080,0.052637
+EJ,GCAM,Africa_Southern,gas processing,coal gasification,coal gasification,2085,0.0683189
+EJ,GCAM,Africa_Southern,gas processing,coal gasification,coal gasification,2090,0.0836252
+EJ,GCAM,Africa_Southern,gas processing,coal gasification,coal gasification,2095,0.0979724
+EJ,GCAM,Africa_Southern,gas processing,coal gasification,coal gasification,2100,0.116476
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,1975,0.00230233
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,1990,0.0184604
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2005,0.0369634
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2010,0.0549644
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2015,0.0822541
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2021,0.143204
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2025,0.274885
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2030,0.313073
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2035,0.398725
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2040,0.505504
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2045,0.661571
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2050,0.859738
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2055,1.12142
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2060,1.46475
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2065,1.90244
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2070,2.39097
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2075,2.94662
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2080,3.52098
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2085,4.13419
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2090,4.70755
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2095,5.22649
+EJ,GCAM,Africa_Southern,gas processing,natural gas,natural gas,2100,5.67624
+EJ,GCAM,Africa_Western,gas processing,biomass gasification,biomass gasification,2010,5.02039e-5
+EJ,GCAM,Africa_Western,gas processing,biomass gasification,biomass gasification,2021,2.52015e-5
+EJ,GCAM,Africa_Western,gas processing,biomass gasification,biomass gasification,2025,4.7527e-5
+EJ,GCAM,Africa_Western,gas processing,biomass gasification,biomass gasification,2030,5.85418e-5
+EJ,GCAM,Africa_Western,gas processing,biomass gasification,biomass gasification,2035,8.74343e-5
+EJ,GCAM,Africa_Western,gas processing,biomass gasification,biomass gasification,2040,1.58238e-4
+EJ,GCAM,Africa_Western,gas processing,biomass gasification,biomass gasification,2045,2.51283e-4
+EJ,GCAM,Africa_Western,gas processing,biomass gasification,biomass gasification,2050,3.98767e-4
+EJ,GCAM,Africa_Western,gas processing,biomass gasification,biomass gasification,2055,6.48541e-4
+EJ,GCAM,Africa_Western,gas processing,biomass gasification,biomass gasification,2060,0.00105095
+EJ,GCAM,Africa_Western,gas processing,biomass gasification,biomass gasification,2065,0.0016242
+EJ,GCAM,Africa_Western,gas processing,biomass gasification,biomass gasification,2070,0.00246579
+EJ,GCAM,Africa_Western,gas processing,biomass gasification,biomass gasification,2075,0.0038177
+EJ,GCAM,Africa_Western,gas processing,biomass gasification,biomass gasification,2080,0.00639231
+EJ,GCAM,Africa_Western,gas processing,biomass gasification,biomass gasification,2085,0.00968202
+EJ,GCAM,Africa_Western,gas processing,biomass gasification,biomass gasification,2090,0.0135353
+EJ,GCAM,Africa_Western,gas processing,biomass gasification,biomass gasification,2095,0.0177266
+EJ,GCAM,Africa_Western,gas processing,biomass gasification,biomass gasification,2100,0.0227321
+EJ,GCAM,Africa_Western,gas processing,coal gasification,coal gasification,2025,4.87702e-5
+EJ,GCAM,Africa_Western,gas processing,coal gasification,coal gasification,2030,1.09754e-4
+EJ,GCAM,Africa_Western,gas processing,coal gasification,coal gasification,2035,2.27049e-4
+EJ,GCAM,Africa_Western,gas processing,coal gasification,coal gasification,2040,5.05661e-4
+EJ,GCAM,Africa_Western,gas processing,coal gasification,coal gasification,2045,9.56303e-4
+EJ,GCAM,Africa_Western,gas processing,coal gasification,coal gasification,2050,0.00182017
+EJ,GCAM,Africa_Western,gas processing,coal gasification,coal gasification,2055,0.00362594
+EJ,GCAM,Africa_Western,gas processing,coal gasification,coal gasification,2060,0.00701868
+EJ,GCAM,Africa_Western,gas processing,coal gasification,coal gasification,2065,0.0126422
+EJ,GCAM,Africa_Western,gas processing,coal gasification,coal gasification,2070,0.0221337
+EJ,GCAM,Africa_Western,gas processing,coal gasification,coal gasification,2075,0.0390834
+EJ,GCAM,Africa_Western,gas processing,coal gasification,coal gasification,2080,0.0744488
+EJ,GCAM,Africa_Western,gas processing,coal gasification,coal gasification,2085,0.127447
+EJ,GCAM,Africa_Western,gas processing,coal gasification,coal gasification,2090,0.198579
+EJ,GCAM,Africa_Western,gas processing,coal gasification,coal gasification,2095,0.286179
+EJ,GCAM,Africa_Western,gas processing,coal gasification,coal gasification,2100,0.399671
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,1975,0.0054
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,1990,0.140737
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2005,0.428296
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2010,0.468115
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2015,0.772283
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2021,0.922658
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2025,1.06469
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2030,1.17378
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2035,1.36472
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2040,1.63819
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2045,2.06016
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2050,2.67374
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2055,3.55022
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2060,4.74046
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2065,6.28768
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2070,8.19043
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2075,10.4516
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2080,12.8674
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2085,15.4965
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2090,18.35
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2095,21.3034
+EJ,GCAM,Africa_Western,gas processing,natural gas,natural gas,2100,24.2226
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2005,0.0010465
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2010,0.00230229
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2015,0.0010046
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2021,0.00452088
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2025,0.00680976
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2030,0.00599143
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2035,0.00548212
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2040,0.00573219
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2045,0.00582609
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2050,0.00665164
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2055,0.00755955
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2060,0.00752563
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2065,0.00689143
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2070,0.00638238
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2075,0.00604206
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2080,0.00573323
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2085,0.00458712
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2090,0.00304362
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2095,0.00165953
+EJ,GCAM,Argentina,gas processing,biomass gasification,biomass gasification,2100,4.93131e-4
+EJ,GCAM,Argentina,gas processing,coal gasification,coal gasification,2025,9.75609e-5
+EJ,GCAM,Argentina,gas processing,coal gasification,coal gasification,2030,2.06897e-4
+EJ,GCAM,Argentina,gas processing,coal gasification,coal gasification,2035,3.35546e-4
+EJ,GCAM,Argentina,gas processing,coal gasification,coal gasification,2040,5.29966e-4
+EJ,GCAM,Argentina,gas processing,coal gasification,coal gasification,2045,7.61495e-4
+EJ,GCAM,Argentina,gas processing,coal gasification,coal gasification,2050,0.00122402
+EJ,GCAM,Argentina,gas processing,coal gasification,coal gasification,2055,0.001959
+EJ,GCAM,Argentina,gas processing,coal gasification,coal gasification,2060,0.00266812
+EJ,GCAM,Argentina,gas processing,coal gasification,coal gasification,2065,0.00327609
+EJ,GCAM,Argentina,gas processing,coal gasification,coal gasification,2070,0.00407612
+EJ,GCAM,Argentina,gas processing,coal gasification,coal gasification,2075,0.00522998
+EJ,GCAM,Argentina,gas processing,coal gasification,coal gasification,2080,0.00691849
+EJ,GCAM,Argentina,gas processing,coal gasification,coal gasification,2085,0.00806077
+EJ,GCAM,Argentina,gas processing,coal gasification,coal gasification,2090,0.00838239
+EJ,GCAM,Argentina,gas processing,coal gasification,coal gasification,2095,0.00848728
+EJ,GCAM,Argentina,gas processing,coal gasification,coal gasification,2100,0.00881792
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,1975,0.14562
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,1990,0.720871
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2005,1.53153
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2010,1.56267
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2015,1.77787
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2021,1.70663
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2025,1.72335
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2030,1.76301
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2035,1.75513
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2040,1.77579
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2045,1.79317
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2050,1.83596
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2055,1.9018
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2060,1.98339
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2065,2.03596
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2070,2.06928
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2075,2.09992
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2080,2.12023
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2085,2.14195
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2090,2.16891
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2095,2.17644
+EJ,GCAM,Argentina,gas processing,natural gas,natural gas,2100,2.17886
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,1975,1.659e-4
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,1990,0.0015907
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2005,0.00996268
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2010,0.0157393
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2015,0.0200926
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2021,0.0213488
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2025,0.0376416
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2030,0.0327257
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2035,0.0403673
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2040,0.0468816
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2045,0.0465135
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2050,0.047198
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2055,0.04345
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2060,0.0398449
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2065,0.0362491
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2070,0.0332303
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2075,0.0302008
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2080,0.0260888
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2085,0.0204214
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2090,0.0143461
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2095,0.00770434
+EJ,GCAM,Australia_NZ,gas processing,biomass gasification,biomass gasification,2100,5.20777e-4
+EJ,GCAM,Australia_NZ,gas processing,coal gasification,coal gasification,1975,7.66291e-4
+EJ,GCAM,Australia_NZ,gas processing,coal gasification,coal gasification,2025,9.6749e-5
+EJ,GCAM,Australia_NZ,gas processing,coal gasification,coal gasification,2030,2.00047e-4
+EJ,GCAM,Australia_NZ,gas processing,coal gasification,coal gasification,2035,4.40408e-4
+EJ,GCAM,Australia_NZ,gas processing,coal gasification,coal gasification,2040,7.68156e-4
+EJ,GCAM,Australia_NZ,gas processing,coal gasification,coal gasification,2045,0.0010647
+EJ,GCAM,Australia_NZ,gas processing,coal gasification,coal gasification,2050,0.00150511
+EJ,GCAM,Australia_NZ,gas processing,coal gasification,coal gasification,2055,0.00193628
+EJ,GCAM,Australia_NZ,gas processing,coal gasification,coal gasification,2060,0.00239061
+EJ,GCAM,Australia_NZ,gas processing,coal gasification,coal gasification,2065,0.00289012
+EJ,GCAM,Australia_NZ,gas processing,coal gasification,coal gasification,2070,0.00355786
+EJ,GCAM,Australia_NZ,gas processing,coal gasification,coal gasification,2075,0.00439946
+EJ,GCAM,Australia_NZ,gas processing,coal gasification,coal gasification,2080,0.00536699
+EJ,GCAM,Australia_NZ,gas processing,coal gasification,coal gasification,2085,0.00627708
+EJ,GCAM,Australia_NZ,gas processing,coal gasification,coal gasification,2090,0.00726504
+EJ,GCAM,Australia_NZ,gas processing,coal gasification,coal gasification,2095,0.00828678
+EJ,GCAM,Australia_NZ,gas processing,coal gasification,coal gasification,2100,0.00961309
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,1975,0.0887107
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,1990,0.745282
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2005,1.03587
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2010,1.27777
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2015,1.43566
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2021,1.52639
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2025,1.45384
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2030,1.49216
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2035,1.4284
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2040,1.45202
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2045,1.48873
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2050,1.57231
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2055,1.68789
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2060,1.79703
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2065,1.87335
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2070,1.94416
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2075,1.9982
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2080,2.05435
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2085,2.09449
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2090,2.12097
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2095,2.11478
+EJ,GCAM,Australia_NZ,gas processing,natural gas,natural gas,2100,2.11098
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2010,0.00125584
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2015,0.0106319
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2021,0.0265365
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2025,0.0350998
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2030,0.0431705
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2035,0.0483345
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2040,0.0690221
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2045,0.0858373
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2050,0.108314
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2055,0.132054
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2060,0.152443
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2065,0.166185
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2070,0.172106
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2075,0.165458
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2080,0.162325
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2085,0.142805
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2090,0.113072
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2095,0.0661755
+EJ,GCAM,Brazil,gas processing,biomass gasification,biomass gasification,2100,0.00513509
+EJ,GCAM,Brazil,gas processing,coal gasification,coal gasification,2025,1.02125e-4
+EJ,GCAM,Brazil,gas processing,coal gasification,coal gasification,2030,2.49407e-4
+EJ,GCAM,Brazil,gas processing,coal gasification,coal gasification,2035,4.74071e-4
+EJ,GCAM,Brazil,gas processing,coal gasification,coal gasification,2040,9.41792e-4
+EJ,GCAM,Brazil,gas processing,coal gasification,coal gasification,2045,0.00158489
+EJ,GCAM,Brazil,gas processing,coal gasification,coal gasification,2050,0.00273881
+EJ,GCAM,Brazil,gas processing,coal gasification,coal gasification,2055,0.00463837
+EJ,GCAM,Brazil,gas processing,coal gasification,coal gasification,2060,0.00731358
+EJ,GCAM,Brazil,gas processing,coal gasification,coal gasification,2065,0.0107455
+EJ,GCAM,Brazil,gas processing,coal gasification,coal gasification,2070,0.0150923
+EJ,GCAM,Brazil,gas processing,coal gasification,coal gasification,2075,0.019954
+EJ,GCAM,Brazil,gas processing,coal gasification,coal gasification,2080,0.0278422
+EJ,GCAM,Brazil,gas processing,coal gasification,coal gasification,2085,0.0367677
+EJ,GCAM,Brazil,gas processing,coal gasification,coal gasification,2090,0.048114
+EJ,GCAM,Brazil,gas processing,coal gasification,coal gasification,2095,0.0598674
+EJ,GCAM,Brazil,gas processing,coal gasification,coal gasification,2100,0.0735265
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,1975,0.0109835
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,1990,0.13839
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2005,0.739866
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2010,1.0179
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2015,1.50785
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2021,1.54
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2025,1.51497
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2030,1.62334
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2035,1.72621
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2040,1.85471
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2045,2.0411
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2050,2.36698
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2055,2.64155
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2060,2.95264
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2065,3.26296
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2070,3.52425
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2075,3.76509
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2080,3.94683
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2085,4.03369
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2090,4.07927
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2095,4.06969
+EJ,GCAM,Brazil,gas processing,natural gas,natural gas,2100,4.12365
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,1990,0.0030976
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2005,0.00933479
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2010,0.0134371
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2015,0.0167859
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2021,0.0141905
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2025,0.0343195
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2030,0.0304025
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2035,0.0238545
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2040,0.0206868
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2045,0.0224591
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2050,0.0293403
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2055,0.0330382
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2060,0.0299307
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2065,0.024298
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2070,0.021365
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2075,0.0191671
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2080,0.0146186
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2085,0.0101159
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2090,0.00616841
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2095,0.00306801
+EJ,GCAM,Canada,gas processing,biomass gasification,biomass gasification,2100,6.44833e-4
+EJ,GCAM,Canada,gas processing,coal gasification,coal gasification,2025,3.56554e-4
+EJ,GCAM,Canada,gas processing,coal gasification,coal gasification,2030,7.82169e-4
+EJ,GCAM,Canada,gas processing,coal gasification,coal gasification,2035,0.00111312
+EJ,GCAM,Canada,gas processing,coal gasification,coal gasification,2040,0.00146841
+EJ,GCAM,Canada,gas processing,coal gasification,coal gasification,2045,0.00226194
+EJ,GCAM,Canada,gas processing,coal gasification,coal gasification,2050,0.004158
+EJ,GCAM,Canada,gas processing,coal gasification,coal gasification,2055,0.00646283
+EJ,GCAM,Canada,gas processing,coal gasification,coal gasification,2060,0.00784092
+EJ,GCAM,Canada,gas processing,coal gasification,coal gasification,2065,0.00835965
+EJ,GCAM,Canada,gas processing,coal gasification,coal gasification,2070,0.00970796
+EJ,GCAM,Canada,gas processing,coal gasification,coal gasification,2075,0.0116615
+EJ,GCAM,Canada,gas processing,coal gasification,coal gasification,2080,0.0123083
+EJ,GCAM,Canada,gas processing,coal gasification,coal gasification,2085,0.0124153
+EJ,GCAM,Canada,gas processing,coal gasification,coal gasification,2090,0.0119804
+EJ,GCAM,Canada,gas processing,coal gasification,coal gasification,2095,0.0114891
+EJ,GCAM,Canada,gas processing,coal gasification,coal gasification,2100,0.0113804
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,1975,0.821442
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,1990,2.19158
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2005,3.09552
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2010,2.98327
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2015,3.40155
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2021,3.9017
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2025,3.5405
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2030,3.50305
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2035,3.38799
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2040,3.30461
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2045,3.08947
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2050,2.85038
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2055,2.81576
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2060,2.8439
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2065,2.86151
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2070,2.84727
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2075,2.84814
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2080,2.87403
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2085,2.90854
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2090,2.91798
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2095,2.91041
+EJ,GCAM,Canada,gas processing,natural gas,natural gas,2100,2.90602
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2005,2.093e-4
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2015,7.53501e-4
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2021,9.20895e-4
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2025,0.0013075
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2030,0.0013198
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2035,0.00131369
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2040,0.00155718
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2045,0.00177264
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2050,0.00196383
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2055,0.00228554
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2060,0.00246426
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2065,0.00263644
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2070,0.00281406
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2075,0.00280358
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2080,0.00258324
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2085,0.00205181
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2090,0.00150258
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2095,9.75414e-4
+EJ,GCAM,Central America and Caribbean,gas processing,biomass gasification,biomass gasification,2100,4.96457e-4
+EJ,GCAM,Central America and Caribbean,gas processing,coal gasification,coal gasification,2025,4.98446e-5
+EJ,GCAM,Central America and Caribbean,gas processing,coal gasification,coal gasification,2030,1.10385e-4
+EJ,GCAM,Central America and Caribbean,gas processing,coal gasification,coal gasification,2035,1.84523e-4
+EJ,GCAM,Central America and Caribbean,gas processing,coal gasification,coal gasification,2040,3.18389e-4
+EJ,GCAM,Central America and Caribbean,gas processing,coal gasification,coal gasification,2045,4.96083e-4
+EJ,GCAM,Central America and Caribbean,gas processing,coal gasification,coal gasification,2050,7.52878e-4
+EJ,GCAM,Central America and Caribbean,gas processing,coal gasification,coal gasification,2055,0.00122809
+EJ,GCAM,Central America and Caribbean,gas processing,coal gasification,coal gasification,2060,0.00180438
+EJ,GCAM,Central America and Caribbean,gas processing,coal gasification,coal gasification,2065,0.00257805
+EJ,GCAM,Central America and Caribbean,gas processing,coal gasification,coal gasification,2070,0.00368144
+EJ,GCAM,Central America and Caribbean,gas processing,coal gasification,coal gasification,2075,0.00493728
+EJ,GCAM,Central America and Caribbean,gas processing,coal gasification,coal gasification,2080,0.00627467
+EJ,GCAM,Central America and Caribbean,gas processing,coal gasification,coal gasification,2085,0.00710499
+EJ,GCAM,Central America and Caribbean,gas processing,coal gasification,coal gasification,2090,0.00781949
+EJ,GCAM,Central America and Caribbean,gas processing,coal gasification,coal gasification,2095,0.00852645
+EJ,GCAM,Central America and Caribbean,gas processing,coal gasification,coal gasification,2100,0.00987311
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,1975,0.0227855
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,1990,0.197336
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2005,0.661334
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2010,0.83625
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2015,0.832009
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2021,0.727173
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2025,0.788655
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2030,0.845134
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2035,0.905536
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2040,0.96514
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2045,1.03065
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2050,1.12793
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2055,1.25208
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2060,1.37981
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2065,1.48612
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2070,1.56146
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2075,1.63675
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2080,1.6951
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2085,1.74723
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2090,1.7898
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2095,1.82289
+EJ,GCAM,Central America and Caribbean,gas processing,natural gas,natural gas,2100,1.83602
+EJ,GCAM,Central Asia,gas processing,biomass gasification,biomass gasification,2015,4.18995e-5
+EJ,GCAM,Central Asia,gas processing,biomass gasification,biomass gasification,2021,4.19003e-5
+EJ,GCAM,Central Asia,gas processing,biomass gasification,biomass gasification,2025,4.70744e-5
+EJ,GCAM,Central Asia,gas processing,biomass gasification,biomass gasification,2030,5.54666e-5
+EJ,GCAM,Central Asia,gas processing,biomass gasification,biomass gasification,2035,7.3874e-5
+EJ,GCAM,Central Asia,gas processing,biomass gasification,biomass gasification,2040,1.20115e-4
+EJ,GCAM,Central Asia,gas processing,biomass gasification,biomass gasification,2045,1.50387e-4
+EJ,GCAM,Central Asia,gas processing,biomass gasification,biomass gasification,2050,1.78139e-4
+EJ,GCAM,Central Asia,gas processing,biomass gasification,biomass gasification,2055,2.01877e-4
+EJ,GCAM,Central Asia,gas processing,biomass gasification,biomass gasification,2060,2.78122e-4
+EJ,GCAM,Central Asia,gas processing,biomass gasification,biomass gasification,2065,4.26608e-4
+EJ,GCAM,Central Asia,gas processing,biomass gasification,biomass gasification,2070,6.2569e-4
+EJ,GCAM,Central Asia,gas processing,biomass gasification,biomass gasification,2075,7.63779e-4
+EJ,GCAM,Central Asia,gas processing,biomass gasification,biomass gasification,2080,9.15007e-4
+EJ,GCAM,Central Asia,gas processing,biomass gasification,biomass gasification,2085,0.00107601
+EJ,GCAM,Central Asia,gas processing,biomass gasification,biomass gasification,2090,0.0012516
+EJ,GCAM,Central Asia,gas processing,biomass gasification,biomass gasification,2095,0.001673
+EJ,GCAM,Central Asia,gas processing,biomass gasification,biomass gasification,2100,0.0019622
+EJ,GCAM,Central Asia,gas processing,coal gasification,coal gasification,2025,1.20069e-4
+EJ,GCAM,Central Asia,gas processing,coal gasification,coal gasification,2030,2.65985e-4
+EJ,GCAM,Central Asia,gas processing,coal gasification,coal gasification,2035,4.93268e-4
+EJ,GCAM,Central Asia,gas processing,coal gasification,coal gasification,2040,9.79105e-4
+EJ,GCAM,Central Asia,gas processing,coal gasification,coal gasification,2045,0.0014449
+EJ,GCAM,Central Asia,gas processing,coal gasification,coal gasification,2050,0.00202243
+EJ,GCAM,Central Asia,gas processing,coal gasification,coal gasification,2055,0.00267791
+EJ,GCAM,Central Asia,gas processing,coal gasification,coal gasification,2060,0.00415189
+EJ,GCAM,Central Asia,gas processing,coal gasification,coal gasification,2065,0.00692153
+EJ,GCAM,Central Asia,gas processing,coal gasification,coal gasification,2070,0.0109418
+EJ,GCAM,Central Asia,gas processing,coal gasification,coal gasification,2075,0.0142718
+EJ,GCAM,Central Asia,gas processing,coal gasification,coal gasification,2080,0.0181837
+EJ,GCAM,Central Asia,gas processing,coal gasification,coal gasification,2085,0.0225926
+EJ,GCAM,Central Asia,gas processing,coal gasification,coal gasification,2090,0.0273906
+EJ,GCAM,Central Asia,gas processing,coal gasification,coal gasification,2095,0.0378283
+EJ,GCAM,Central Asia,gas processing,coal gasification,coal gasification,2100,0.0455277
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,1975,0.671586
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,1990,3.39049
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2005,3.34138
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2010,4.09954
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2015,3.22833
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2021,3.97561
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2025,4.19799
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2030,4.50184
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2035,4.7014
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2040,4.84639
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2045,4.98258
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2050,5.1023
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2055,5.34912
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2060,5.561
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2065,5.67744
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2070,5.73858
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2075,5.79633
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2080,5.7899
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2085,5.75582
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2090,5.68427
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2095,5.54214
+EJ,GCAM,Central Asia,gas processing,natural gas,natural gas,2100,5.46549
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2005,0.144376
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2010,0.295239
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2015,0.314326
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2021,0.306122
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2025,0.3802
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2030,0.384851
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2035,0.393691
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2040,0.455245
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2045,0.487288
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2050,0.490986
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2055,0.449674
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2060,0.406587
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2065,0.364741
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2070,0.333473
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2075,0.28888200000000003
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2080,0.240282
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2085,0.200624
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2090,0.155372
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2095,0.0941847
+EJ,GCAM,China,gas processing,biomass gasification,biomass gasification,2100,0.00664103
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,1990,0.0779435
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2005,0.240271
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2010,0.19178
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2015,0.306625
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2021,0.996843
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2025,1.17036
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2030,1.23323
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2035,1.3987
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2040,1.74618
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2045,1.94525
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2050,2.09416
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2055,2.09246
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2060,1.97255
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2065,1.79827
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2070,1.68046
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2075,1.48676
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2080,1.27923
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2085,1.11291
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2090,0.888143
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2095,0.574332
+EJ,GCAM,China,gas processing,coal gasification,coal gasification,2100,0.127361
+EJ,GCAM,China,gas processing,natural gas,natural gas,1975,0.30389
+EJ,GCAM,China,gas processing,natural gas,natural gas,1990,0.475393
+EJ,GCAM,China,gas processing,natural gas,natural gas,2005,1.49772
+EJ,GCAM,China,gas processing,natural gas,natural gas,2010,4.31078
+EJ,GCAM,China,gas processing,natural gas,natural gas,2015,6.4683
+EJ,GCAM,China,gas processing,natural gas,natural gas,2021,11.7681
+EJ,GCAM,China,gas processing,natural gas,natural gas,2025,11.5057
+EJ,GCAM,China,gas processing,natural gas,natural gas,2030,11.529
+EJ,GCAM,China,gas processing,natural gas,natural gas,2035,10.8758
+EJ,GCAM,China,gas processing,natural gas,natural gas,2040,9.94537
+EJ,GCAM,China,gas processing,natural gas,natural gas,2045,9.10593
+EJ,GCAM,China,gas processing,natural gas,natural gas,2050,8.48624
+EJ,GCAM,China,gas processing,natural gas,natural gas,2055,8.5671
+EJ,GCAM,China,gas processing,natural gas,natural gas,2060,8.64795
+EJ,GCAM,China,gas processing,natural gas,natural gas,2065,8.63451
+EJ,GCAM,China,gas processing,natural gas,natural gas,2070,8.34678
+EJ,GCAM,China,gas processing,natural gas,natural gas,2075,8.21875
+EJ,GCAM,China,gas processing,natural gas,natural gas,2080,8.20192
+EJ,GCAM,China,gas processing,natural gas,natural gas,2085,8.20735
+EJ,GCAM,China,gas processing,natural gas,natural gas,2090,8.24958
+EJ,GCAM,China,gas processing,natural gas,natural gas,2095,8.41351
+EJ,GCAM,China,gas processing,natural gas,natural gas,2100,8.90059
+EJ,GCAM,Colombia,gas processing,biomass gasification,biomass gasification,2025,2.08436e-6
+EJ,GCAM,Colombia,gas processing,biomass gasification,biomass gasification,2030,5.87723e-6
+EJ,GCAM,Colombia,gas processing,biomass gasification,biomass gasification,2035,1.25171e-5
+EJ,GCAM,Colombia,gas processing,biomass gasification,biomass gasification,2040,2.78864e-5
+EJ,GCAM,Colombia,gas processing,biomass gasification,biomass gasification,2045,4.85991e-5
+EJ,GCAM,Colombia,gas processing,biomass gasification,biomass gasification,2050,8.04861e-5
+EJ,GCAM,Colombia,gas processing,biomass gasification,biomass gasification,2055,1.33029e-4
+EJ,GCAM,Colombia,gas processing,biomass gasification,biomass gasification,2060,2.06855e-4
+EJ,GCAM,Colombia,gas processing,biomass gasification,biomass gasification,2065,2.8309e-4
+EJ,GCAM,Colombia,gas processing,biomass gasification,biomass gasification,2070,3.56389e-4
+EJ,GCAM,Colombia,gas processing,biomass gasification,biomass gasification,2075,4.21609e-4
+EJ,GCAM,Colombia,gas processing,biomass gasification,biomass gasification,2080,5.01739e-4
+EJ,GCAM,Colombia,gas processing,biomass gasification,biomass gasification,2085,6.65032e-4
+EJ,GCAM,Colombia,gas processing,biomass gasification,biomass gasification,2090,8.34542e-4
+EJ,GCAM,Colombia,gas processing,biomass gasification,biomass gasification,2095,9.95834e-4
+EJ,GCAM,Colombia,gas processing,biomass gasification,biomass gasification,2100,0.00114723
+EJ,GCAM,Colombia,gas processing,coal gasification,coal gasification,2025,2.51297e-5
+EJ,GCAM,Colombia,gas processing,coal gasification,coal gasification,2030,6.76502e-5
+EJ,GCAM,Colombia,gas processing,coal gasification,coal gasification,2035,1.41659e-4
+EJ,GCAM,Colombia,gas processing,coal gasification,coal gasification,2040,3.06797e-4
+EJ,GCAM,Colombia,gas processing,coal gasification,coal gasification,2045,5.31837e-4
+EJ,GCAM,Colombia,gas processing,coal gasification,coal gasification,2050,9.24004e-4
+EJ,GCAM,Colombia,gas processing,coal gasification,coal gasification,2055,0.00166939
+EJ,GCAM,Colombia,gas processing,coal gasification,coal gasification,2060,0.00279202
+EJ,GCAM,Colombia,gas processing,coal gasification,coal gasification,2065,0.00400696
+EJ,GCAM,Colombia,gas processing,coal gasification,coal gasification,2070,0.00527048
+EJ,GCAM,Colombia,gas processing,coal gasification,coal gasification,2075,0.00647426
+EJ,GCAM,Colombia,gas processing,coal gasification,coal gasification,2080,0.0080221
+EJ,GCAM,Colombia,gas processing,coal gasification,coal gasification,2085,0.0110751
+EJ,GCAM,Colombia,gas processing,coal gasification,coal gasification,2090,0.0143553
+EJ,GCAM,Colombia,gas processing,coal gasification,coal gasification,2095,0.0175803
+EJ,GCAM,Colombia,gas processing,coal gasification,coal gasification,2100,0.0206282
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,1975,0.0224369
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,1990,0.134662
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2005,0.256224
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2010,0.309971
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2015,0.372928
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2021,0.335589
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2025,0.378808
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2030,0.418272
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2035,0.455787
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2040,0.508684
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2045,0.568715
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2050,0.623238
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2055,0.68585
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2060,0.746187
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2065,0.802342
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2070,0.838595
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2075,0.874201
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2080,0.895346
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2085,0.891336
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2090,0.878048
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2095,0.855398
+EJ,GCAM,Colombia,gas processing,natural gas,natural gas,2100,0.831527
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,1990,3.76702e-4
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2005,0.00581851
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2010,0.01733
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2015,0.0533295
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2021,0.0581854
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2025,0.0736123
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2030,0.0741231
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2035,0.0738924
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2040,0.0812497
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2045,0.0786777
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2050,0.0756764
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2055,0.0719542
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2060,0.0626612
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2065,0.0557125
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2070,0.0540557
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2075,0.0469627
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2080,0.0405133
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2085,0.0320209
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2090,0.0223605
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2095,0.0123272
+EJ,GCAM,EU-12,gas processing,biomass gasification,biomass gasification,2100,8.94765e-4
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,1975,0.0497498
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,1990,0.03763
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2005,0.0194147
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2010,0.0256652
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2015,0.0267702
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2021,0.00956531
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2025,0.0150037
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2030,0.0141643
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2035,0.015621
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2040,0.0186753
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2045,0.0190151
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2050,0.0200278
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2055,0.0216154
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2060,0.0211656
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2065,0.0209215
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2070,0.0227218
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2075,0.02228
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2080,0.0224063
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2085,0.0217146
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2090,0.0204023
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2095,0.0193496
+EJ,GCAM,EU-12,gas processing,coal gasification,coal gasification,2100,0.0183183
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,1975,0.948724
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,1990,2.95437
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2005,2.49905
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2010,2.22891
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2015,1.97359
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2021,2.35134
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2025,2.4553
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2030,2.53958
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2035,2.45954
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2040,2.30847
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2045,2.14442
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2050,2.00418
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2055,1.97494
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2060,1.97596
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2065,1.92581
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2070,1.81581
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2075,1.74463
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2080,1.67251
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2085,1.64394
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2090,1.62072
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2095,1.59411
+EJ,GCAM,EU-12,gas processing,natural gas,natural gas,2100,1.5912
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,1975,0.00119174
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,1990,0.0274602
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2005,0.167606
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2010,0.352874
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2015,0.593818
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2021,0.659455
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2025,0.635782
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2030,0.704621
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2035,0.765387
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2040,0.806934
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2045,0.716881
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2050,0.648276
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2055,0.594215
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2060,0.540671
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2065,0.482348
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2070,0.43432
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2075,0.361549
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2080,0.30046
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2085,0.245488
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2090,0.178951
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2095,0.0932788
+EJ,GCAM,EU-15,gas processing,biomass gasification,biomass gasification,2100,0.00306796
+EJ,GCAM,EU-15,gas processing,coal gasification,coal gasification,1975,0.0230749
+EJ,GCAM,EU-15,gas processing,coal gasification,coal gasification,1990,0.0327051
+EJ,GCAM,EU-15,gas processing,coal gasification,coal gasification,2025,0.001176
+EJ,GCAM,EU-15,gas processing,coal gasification,coal gasification,2030,0.00269208
+EJ,GCAM,EU-15,gas processing,coal gasification,coal gasification,2035,0.0050075
+EJ,GCAM,EU-15,gas processing,coal gasification,coal gasification,2040,0.00772735
+EJ,GCAM,EU-15,gas processing,coal gasification,coal gasification,2045,0.00957069
+EJ,GCAM,EU-15,gas processing,coal gasification,coal gasification,2050,0.0122963
+EJ,GCAM,EU-15,gas processing,coal gasification,coal gasification,2055,0.0159835
+EJ,GCAM,EU-15,gas processing,coal gasification,coal gasification,2060,0.0201415
+EJ,GCAM,EU-15,gas processing,coal gasification,coal gasification,2065,0.0244738
+EJ,GCAM,EU-15,gas processing,coal gasification,coal gasification,2070,0.0302228
+EJ,GCAM,EU-15,gas processing,coal gasification,coal gasification,2075,0.0349068
+EJ,GCAM,EU-15,gas processing,coal gasification,coal gasification,2080,0.0416665
+EJ,GCAM,EU-15,gas processing,coal gasification,coal gasification,2085,0.0515281
+EJ,GCAM,EU-15,gas processing,coal gasification,coal gasification,2090,0.0627435
+EJ,GCAM,EU-15,gas processing,coal gasification,coal gasification,2095,0.0711217
+EJ,GCAM,EU-15,gas processing,coal gasification,coal gasification,2100,0.0761371
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,1975,2.1272
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,1990,9.24537
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2005,15.84
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2010,16.3954
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2015,13.0346
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2021,14.6245
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2025,14.2026
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2030,13.54
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2035,12.4272
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2040,11.698
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2045,11.2471
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2050,11.0231
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2055,11.2227
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2060,11.4282
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2065,11.3096
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2070,11.226
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2075,11.3312
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2080,11.4645
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2085,11.5379
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2090,11.563
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2095,11.5098
+EJ,GCAM,EU-15,gas processing,natural gas,natural gas,2100,11.62
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2005,4.18599e-4
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2010,0.00322319
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2015,0.0139393
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2021,0.0472599
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2025,0.0574468
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2030,0.0477865
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2035,0.0496397
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2040,0.0643655
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2045,0.0618206
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2050,0.058547
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2055,0.0511162
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2060,0.0449624
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2065,0.0412075
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2070,0.0421375
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2075,0.0376201
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2080,0.0331918
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2085,0.0267932
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2090,0.0197159
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2095,0.0114296
+EJ,GCAM,Europe_Non_EU,gas processing,biomass gasification,biomass gasification,2100,0.00175688
+EJ,GCAM,Europe_Non_EU,gas processing,coal gasification,coal gasification,1975,0.00644061
+EJ,GCAM,Europe_Non_EU,gas processing,coal gasification,coal gasification,1990,0.0012312
+EJ,GCAM,Europe_Non_EU,gas processing,coal gasification,coal gasification,2025,3.65379e-4
+EJ,GCAM,Europe_Non_EU,gas processing,coal gasification,coal gasification,2030,7.63712e-4
+EJ,GCAM,Europe_Non_EU,gas processing,coal gasification,coal gasification,2035,0.00148014
+EJ,GCAM,Europe_Non_EU,gas processing,coal gasification,coal gasification,2040,0.0030444
+EJ,GCAM,Europe_Non_EU,gas processing,coal gasification,coal gasification,2045,0.00424715
+EJ,GCAM,Europe_Non_EU,gas processing,coal gasification,coal gasification,2050,0.00582795
+EJ,GCAM,Europe_Non_EU,gas processing,coal gasification,coal gasification,2055,0.0073332
+EJ,GCAM,Europe_Non_EU,gas processing,coal gasification,coal gasification,2060,0.00894747
+EJ,GCAM,Europe_Non_EU,gas processing,coal gasification,coal gasification,2065,0.0110809
+EJ,GCAM,Europe_Non_EU,gas processing,coal gasification,coal gasification,2070,0.0153212
+EJ,GCAM,Europe_Non_EU,gas processing,coal gasification,coal gasification,2075,0.0186362
+EJ,GCAM,Europe_Non_EU,gas processing,coal gasification,coal gasification,2080,0.0231014
+EJ,GCAM,Europe_Non_EU,gas processing,coal gasification,coal gasification,2085,0.0276423
+EJ,GCAM,Europe_Non_EU,gas processing,coal gasification,coal gasification,2090,0.0329333
+EJ,GCAM,Europe_Non_EU,gas processing,coal gasification,coal gasification,2095,0.0386015
+EJ,GCAM,Europe_Non_EU,gas processing,coal gasification,coal gasification,2100,0.0432722
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,1975,0.454054
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,1990,1.00429
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2005,1.95879
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2010,2.36956
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2015,2.58195
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2021,3.02484
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2025,3.28738
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2030,3.56612
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2035,3.66858
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2040,3.67231
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2045,3.70628
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2050,3.75643
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2055,3.87635
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2060,3.96768
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2065,3.94141
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2070,3.77627
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2075,3.60315
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2080,3.39295
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2085,3.2354
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2090,3.09589
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2095,2.94518
+EJ,GCAM,Europe_Non_EU,gas processing,natural gas,natural gas,2100,2.85084
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,1990,0.00159071
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2005,0.0034325
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2010,0.0039764
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2015,0.00590236
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2021,0.00862192
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2025,0.0140864
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2030,0.0207267
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2035,0.0287466
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2040,0.0306398
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2045,0.0256924
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2050,0.024355
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2055,0.0252234
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2060,0.0241295
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2065,0.0222661
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2070,0.0198447
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2075,0.0166732
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2080,0.0143593
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2085,0.0129748
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2090,0.00990782
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2095,0.00553086
+EJ,GCAM,European Free Trade Association,gas processing,biomass gasification,biomass gasification,2100,2.42619e-4
+EJ,GCAM,European Free Trade Association,gas processing,coal gasification,coal gasification,2025,2.91129e-5
+EJ,GCAM,European Free Trade Association,gas processing,coal gasification,coal gasification,2030,6.78306e-5
+EJ,GCAM,European Free Trade Association,gas processing,coal gasification,coal gasification,2035,1.69266e-4
+EJ,GCAM,European Free Trade Association,gas processing,coal gasification,coal gasification,2040,2.58978e-4
+EJ,GCAM,European Free Trade Association,gas processing,coal gasification,coal gasification,2045,2.98949e-4
+EJ,GCAM,European Free Trade Association,gas processing,coal gasification,coal gasification,2050,3.99226e-4
+EJ,GCAM,European Free Trade Association,gas processing,coal gasification,coal gasification,2055,5.71928e-4
+EJ,GCAM,European Free Trade Association,gas processing,coal gasification,coal gasification,2060,7.39719e-4
+EJ,GCAM,European Free Trade Association,gas processing,coal gasification,coal gasification,2065,9.11301e-4
+EJ,GCAM,European Free Trade Association,gas processing,coal gasification,coal gasification,2070,0.00109333
+EJ,GCAM,European Free Trade Association,gas processing,coal gasification,coal gasification,2075,0.00125856
+EJ,GCAM,European Free Trade Association,gas processing,coal gasification,coal gasification,2080,0.00154236
+EJ,GCAM,European Free Trade Association,gas processing,coal gasification,coal gasification,2085,0.00209587
+EJ,GCAM,European Free Trade Association,gas processing,coal gasification,coal gasification,2090,0.00264797
+EJ,GCAM,European Free Trade Association,gas processing,coal gasification,coal gasification,2095,0.00317724
+EJ,GCAM,European Free Trade Association,gas processing,coal gasification,coal gasification,2100,0.00370214
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,1975,0.00712986
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,1990,0.151031
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2005,0.303109
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2010,0.368716
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2015,0.368749
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2021,0.33889
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2025,0.298261
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2030,0.286639
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2035,0.261741
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2040,0.227547
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2045,0.1959
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2050,0.180559
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2055,0.179513
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2060,0.18359
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2065,0.190774
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2070,0.200813
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2075,0.216367
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2080,0.233959
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2085,0.25198
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2090,0.268495
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2095,0.28684
+EJ,GCAM,European Free Trade Association,gas processing,natural gas,natural gas,2100,0.309233
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2005,0.0319812
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2010,0.049269
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2015,0.0588553
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2021,0.136547
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2025,0.143446
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2030,0.162915
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2035,0.18670900000000001
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2040,0.244217
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2045,0.300038
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2050,0.317082
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2055,0.317125
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2060,0.320919
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2065,0.348591
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2070,0.378607
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2075,0.375245
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2080,0.337588
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2085,0.285308
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2090,0.194223
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2095,0.0909739
+EJ,GCAM,India,gas processing,biomass gasification,biomass gasification,2100,0.002389
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2005,8.20806e-4
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2010,0.0010418
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2015,0.0012943
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2021,0.0013575
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2025,0.00152072
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2030,0.00182471
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2035,0.0025251
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2040,0.00390378
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2045,0.0056235
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2050,0.00722591
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2055,0.00907349
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2060,0.0114233
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2065,0.0153945
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2070,0.0211347
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2075,0.027062
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2080,0.0328573
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2085,0.0399616
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2090,0.0436389
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2095,0.0428818
+EJ,GCAM,India,gas processing,coal gasification,coal gasification,2100,0.042228
+EJ,GCAM,India,gas processing,natural gas,natural gas,1975,0.0257861
+EJ,GCAM,India,gas processing,natural gas,natural gas,1990,0.461469
+EJ,GCAM,India,gas processing,natural gas,natural gas,2005,1.35369
+EJ,GCAM,India,gas processing,natural gas,natural gas,2010,1.90203
+EJ,GCAM,India,gas processing,natural gas,natural gas,2015,1.9794
+EJ,GCAM,India,gas processing,natural gas,natural gas,2021,2.35461
+EJ,GCAM,India,gas processing,natural gas,natural gas,2025,2.65338
+EJ,GCAM,India,gas processing,natural gas,natural gas,2030,3.22836
+EJ,GCAM,India,gas processing,natural gas,natural gas,2035,3.76272
+EJ,GCAM,India,gas processing,natural gas,natural gas,2040,4.48011
+EJ,GCAM,India,gas processing,natural gas,natural gas,2045,5.13975
+EJ,GCAM,India,gas processing,natural gas,natural gas,2050,5.80101
+EJ,GCAM,India,gas processing,natural gas,natural gas,2055,6.51134
+EJ,GCAM,India,gas processing,natural gas,natural gas,2060,7.10185
+EJ,GCAM,India,gas processing,natural gas,natural gas,2065,7.4489
+EJ,GCAM,India,gas processing,natural gas,natural gas,2070,7.60473
+EJ,GCAM,India,gas processing,natural gas,natural gas,2075,7.73377
+EJ,GCAM,India,gas processing,natural gas,natural gas,2080,7.85947
+EJ,GCAM,India,gas processing,natural gas,natural gas,2085,7.9971
+EJ,GCAM,India,gas processing,natural gas,natural gas,2090,8.24643
+EJ,GCAM,India,gas processing,natural gas,natural gas,2095,8.57824
+EJ,GCAM,India,gas processing,natural gas,natural gas,2100,8.91503
+EJ,GCAM,Indonesia,gas processing,biomass gasification,biomass gasification,2015,4.60502e-4
+EJ,GCAM,Indonesia,gas processing,biomass gasification,biomass gasification,2021,0.0175812
+EJ,GCAM,Indonesia,gas processing,biomass gasification,biomass gasification,2025,0.0187546
+EJ,GCAM,Indonesia,gas processing,biomass gasification,biomass gasification,2030,0.0187348
+EJ,GCAM,Indonesia,gas processing,biomass gasification,biomass gasification,2035,0.0211382
+EJ,GCAM,Indonesia,gas processing,biomass gasification,biomass gasification,2040,0.0308717
+EJ,GCAM,Indonesia,gas processing,biomass gasification,biomass gasification,2045,0.0468412
+EJ,GCAM,Indonesia,gas processing,biomass gasification,biomass gasification,2050,0.0476116
+EJ,GCAM,Indonesia,gas processing,biomass gasification,biomass gasification,2055,0.051903
+EJ,GCAM,Indonesia,gas processing,biomass gasification,biomass gasification,2060,0.0587844
+EJ,GCAM,Indonesia,gas processing,biomass gasification,biomass gasification,2065,0.0722015
+EJ,GCAM,Indonesia,gas processing,biomass gasification,biomass gasification,2070,0.0775853
+EJ,GCAM,Indonesia,gas processing,biomass gasification,biomass gasification,2075,0.0624315
+EJ,GCAM,Indonesia,gas processing,biomass gasification,biomass gasification,2080,0.0460991
+EJ,GCAM,Indonesia,gas processing,biomass gasification,biomass gasification,2085,0.0325638
+EJ,GCAM,Indonesia,gas processing,biomass gasification,biomass gasification,2090,0.021214
+EJ,GCAM,Indonesia,gas processing,biomass gasification,biomass gasification,2095,0.0108261
+EJ,GCAM,Indonesia,gas processing,biomass gasification,biomass gasification,2100,9.4722e-4
+EJ,GCAM,Indonesia,gas processing,coal gasification,coal gasification,1975,9.01466e-5
+EJ,GCAM,Indonesia,gas processing,coal gasification,coal gasification,2025,5.36694e-5
+EJ,GCAM,Indonesia,gas processing,coal gasification,coal gasification,2030,1.27293e-4
+EJ,GCAM,Indonesia,gas processing,coal gasification,coal gasification,2035,2.53825e-4
+EJ,GCAM,Indonesia,gas processing,coal gasification,coal gasification,2040,5.67383e-4
+EJ,GCAM,Indonesia,gas processing,coal gasification,coal gasification,2045,0.00121769
+EJ,GCAM,Indonesia,gas processing,coal gasification,coal gasification,2050,0.00173036
+EJ,GCAM,Indonesia,gas processing,coal gasification,coal gasification,2055,0.00261514
+EJ,GCAM,Indonesia,gas processing,coal gasification,coal gasification,2060,0.00399194
+EJ,GCAM,Indonesia,gas processing,coal gasification,coal gasification,2065,0.00649627
+EJ,GCAM,Indonesia,gas processing,coal gasification,coal gasification,2070,0.00930244
+EJ,GCAM,Indonesia,gas processing,coal gasification,coal gasification,2075,0.0100915
+EJ,GCAM,Indonesia,gas processing,coal gasification,coal gasification,2080,0.0104005
+EJ,GCAM,Indonesia,gas processing,coal gasification,coal gasification,2085,0.010834
+EJ,GCAM,Indonesia,gas processing,coal gasification,coal gasification,2090,0.0114723
+EJ,GCAM,Indonesia,gas processing,coal gasification,coal gasification,2095,0.0122107
+EJ,GCAM,Indonesia,gas processing,coal gasification,coal gasification,2100,0.0136295
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,1975,0.0159243
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,1990,0.617642
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2005,1.22299
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2010,1.59023
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2015,1.57708
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2021,1.41537
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2025,1.57528
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2030,1.75968
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2035,1.9266
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2040,2.05529
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2045,2.10675
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2050,2.24379
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2055,2.39705
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2060,2.52193
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2065,2.55185
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2070,2.55882
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2075,2.63636
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2080,2.71432
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2085,2.80084
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2090,2.88115
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2095,2.94696
+EJ,GCAM,Indonesia,gas processing,natural gas,natural gas,2100,2.98932
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,1990,5.02301e-4
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2005,4.19e-5
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2010,8.37e-5
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2015,2.512e-4
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2021,4.19001e-5
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2025,9.56602e-5
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2030,1.9276e-4
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2035,2.84189e-4
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2040,4.11491e-4
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2045,5.53648e-4
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2050,6.80136e-4
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2055,8.04548e-4
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2060,9.15951e-4
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2065,9.73801e-4
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2070,0.00106823
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2075,0.0011263
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2080,0.00114973
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2085,0.00109823
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2090,9.99616e-4
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2095,8.67554e-4
+EJ,GCAM,Japan,gas processing,biomass gasification,biomass gasification,2100,7.83392e-4
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,1975,0.0059346
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,1990,0.0130063
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,2005,0.0013575
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,2025,6.73503e-4
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,2030,0.00168584
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,2035,0.00290882
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,2040,0.00435022
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,2045,0.00591754
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,2050,0.00761316
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,2055,0.00978297
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,2060,0.0118682
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,2065,0.0132243
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,2070,0.0152247
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,2075,0.0168196
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,2080,0.0180716
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,2085,0.0183286
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,2090,0.0176608
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,2095,0.0162017
+EJ,GCAM,Japan,gas processing,coal gasification,coal gasification,2100,0.0154613
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,1975,0.0414309
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,1990,1.9676
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2005,3.00858
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2010,3.64927
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2015,4.23118
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2021,3.67883
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2025,3.46883
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2030,3.32378
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2035,3.09321
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2040,2.92331
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2045,2.68978
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2050,2.49026
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2055,2.40841
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2060,2.34082
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2065,2.11317
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2070,1.94968
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2075,1.81321
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2080,1.73279
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2085,1.62782
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2090,1.54162
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2095,1.43418
+EJ,GCAM,Japan,gas processing,natural gas,natural gas,2100,1.39038
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2005,6.2789e-4
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2010,0.00129767
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2015,0.00196734
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2021,0.00175807
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2025,0.00274807
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2030,0.00244727
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2035,0.00211118
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2040,0.00211636
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2045,0.00226981
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2050,0.00257308
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2055,0.00284644
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2060,0.00290105
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2065,0.00284111
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2070,0.00293055
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2075,0.00298465
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2080,0.00290344
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2085,0.00261599
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2090,0.00194948
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2095,0.00136398
+EJ,GCAM,Mexico,gas processing,biomass gasification,biomass gasification,2100,8.82624e-4
+EJ,GCAM,Mexico,gas processing,coal gasification,coal gasification,2025,1.65813e-4
+EJ,GCAM,Mexico,gas processing,coal gasification,coal gasification,2030,3.556e-4
+EJ,GCAM,Mexico,gas processing,coal gasification,coal gasification,2035,5.43378e-4
+EJ,GCAM,Mexico,gas processing,coal gasification,coal gasification,2040,8.17252e-4
+EJ,GCAM,Mexico,gas processing,coal gasification,coal gasification,2045,0.00122276
+EJ,GCAM,Mexico,gas processing,coal gasification,coal gasification,2050,0.00192819
+EJ,GCAM,Mexico,gas processing,coal gasification,coal gasification,2055,0.00295931
+EJ,GCAM,Mexico,gas processing,coal gasification,coal gasification,2060,0.00405942
+EJ,GCAM,Mexico,gas processing,coal gasification,coal gasification,2065,0.00522064
+EJ,GCAM,Mexico,gas processing,coal gasification,coal gasification,2070,0.00704445
+EJ,GCAM,Mexico,gas processing,coal gasification,coal gasification,2075,0.00937827
+EJ,GCAM,Mexico,gas processing,coal gasification,coal gasification,2080,0.0121093
+EJ,GCAM,Mexico,gas processing,coal gasification,coal gasification,2085,0.0147531
+EJ,GCAM,Mexico,gas processing,coal gasification,coal gasification,2090,0.0152232
+EJ,GCAM,Mexico,gas processing,coal gasification,coal gasification,2095,0.0154752
+EJ,GCAM,Mexico,gas processing,coal gasification,coal gasification,2100,0.0160312
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,1975,0.36466
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,1990,0.957506
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2005,1.93428
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2010,2.3999
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2015,2.57055
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2021,2.68908
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2025,2.66693
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2030,2.76207
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2035,2.81519
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2040,2.87683
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2045,2.90229
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2050,3.00028
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2055,3.13901
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2060,3.35168
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2065,3.50915
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2070,3.66576
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2075,3.78776
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2080,3.89761
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2085,3.96857
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2090,4.06162
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2095,4.11669
+EJ,GCAM,Mexico,gas processing,natural gas,natural gas,2100,4.15511
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2005,4.19e-5
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2010,5.86e-4
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2015,7.535e-4
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2021,0.0011721
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2025,0.00167416
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2030,0.00212232
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2035,0.00259568
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2040,0.00348158
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2045,0.00401152
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2050,0.0043453
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2055,0.00441973
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2060,0.00457489
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2065,0.00470881
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2070,0.00487133
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2075,0.00479594
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2080,0.00460352
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2085,0.00428735
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2090,0.00400777
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2095,0.00374369
+EJ,GCAM,Middle East,gas processing,biomass gasification,biomass gasification,2100,0.00406504
+EJ,GCAM,Middle East,gas processing,coal gasification,coal gasification,2025,7.85495e-4
+EJ,GCAM,Middle East,gas processing,coal gasification,coal gasification,2030,0.00214245
+EJ,GCAM,Middle East,gas processing,coal gasification,coal gasification,2035,0.00430173
+EJ,GCAM,Middle East,gas processing,coal gasification,coal gasification,2040,0.00804598
+EJ,GCAM,Middle East,gas processing,coal gasification,coal gasification,2045,0.0120619
+EJ,GCAM,Middle East,gas processing,coal gasification,coal gasification,2050,0.0170454
+EJ,GCAM,Middle East,gas processing,coal gasification,coal gasification,2055,0.0228927
+EJ,GCAM,Middle East,gas processing,coal gasification,coal gasification,2060,0.0298116
+EJ,GCAM,Middle East,gas processing,coal gasification,coal gasification,2065,0.0371707
+EJ,GCAM,Middle East,gas processing,coal gasification,coal gasification,2070,0.0458298
+EJ,GCAM,Middle East,gas processing,coal gasification,coal gasification,2075,0.0529455
+EJ,GCAM,Middle East,gas processing,coal gasification,coal gasification,2080,0.0594962
+EJ,GCAM,Middle East,gas processing,coal gasification,coal gasification,2085,0.0643388
+EJ,GCAM,Middle East,gas processing,coal gasification,coal gasification,2090,0.068804100000000007
+EJ,GCAM,Middle East,gas processing,coal gasification,coal gasification,2095,0.0725433
+EJ,GCAM,Middle East,gas processing,coal gasification,coal gasification,2100,0.0879986
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,1975,0.279366
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,1990,3.01081
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2005,8.91594
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2010,12.9424
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2015,16.3663
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2021,19.7937
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2025,20.5138
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2030,21.9575
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2035,22.7371
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2040,23.5966
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2045,24.4423
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2050,25.4239
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2055,26.8999
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2060,28.4475
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2065,29.4859
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2070,30.3615
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2075,30.9583
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2080,31.3608
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2085,31.6806
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2090,32.0047
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2095,32.2344
+EJ,GCAM,Middle East,gas processing,natural gas,natural gas,2100,32.0332
+EJ,GCAM,Pakistan,gas processing,biomass gasification,biomass gasification,2025,9.80923e-6
+EJ,GCAM,Pakistan,gas processing,biomass gasification,biomass gasification,2030,1.83336e-5
+EJ,GCAM,Pakistan,gas processing,biomass gasification,biomass gasification,2035,3.14081e-5
+EJ,GCAM,Pakistan,gas processing,biomass gasification,biomass gasification,2040,5.03777e-5
+EJ,GCAM,Pakistan,gas processing,biomass gasification,biomass gasification,2045,9.49893e-5
+EJ,GCAM,Pakistan,gas processing,biomass gasification,biomass gasification,2050,2.03854e-4
+EJ,GCAM,Pakistan,gas processing,biomass gasification,biomass gasification,2055,4.98143e-4
+EJ,GCAM,Pakistan,gas processing,biomass gasification,biomass gasification,2060,9.56582e-4
+EJ,GCAM,Pakistan,gas processing,biomass gasification,biomass gasification,2065,0.00162832
+EJ,GCAM,Pakistan,gas processing,biomass gasification,biomass gasification,2070,0.00246883
+EJ,GCAM,Pakistan,gas processing,biomass gasification,biomass gasification,2075,0.00350262
+EJ,GCAM,Pakistan,gas processing,biomass gasification,biomass gasification,2080,0.00529025
+EJ,GCAM,Pakistan,gas processing,biomass gasification,biomass gasification,2085,0.00790127
+EJ,GCAM,Pakistan,gas processing,biomass gasification,biomass gasification,2090,0.0105213
+EJ,GCAM,Pakistan,gas processing,biomass gasification,biomass gasification,2095,0.0123197
+EJ,GCAM,Pakistan,gas processing,biomass gasification,biomass gasification,2100,0.0140983
+EJ,GCAM,Pakistan,gas processing,coal gasification,coal gasification,2025,1.01621e-4
+EJ,GCAM,Pakistan,gas processing,coal gasification,coal gasification,2030,1.68769e-4
+EJ,GCAM,Pakistan,gas processing,coal gasification,coal gasification,2035,2.83349e-4
+EJ,GCAM,Pakistan,gas processing,coal gasification,coal gasification,2040,4.4663e-4
+EJ,GCAM,Pakistan,gas processing,coal gasification,coal gasification,2045,8.59101e-4
+EJ,GCAM,Pakistan,gas processing,coal gasification,coal gasification,2050,0.00200315
+EJ,GCAM,Pakistan,gas processing,coal gasification,coal gasification,2055,0.005662
+EJ,GCAM,Pakistan,gas processing,coal gasification,coal gasification,2060,0.0125765
+EJ,GCAM,Pakistan,gas processing,coal gasification,coal gasification,2065,0.0242726
+EJ,GCAM,Pakistan,gas processing,coal gasification,coal gasification,2070,0.0410746
+EJ,GCAM,Pakistan,gas processing,coal gasification,coal gasification,2075,0.0634426
+EJ,GCAM,Pakistan,gas processing,coal gasification,coal gasification,2080,0.103255
+EJ,GCAM,Pakistan,gas processing,coal gasification,coal gasification,2085,0.164484
+EJ,GCAM,Pakistan,gas processing,coal gasification,coal gasification,2090,0.229739
+EJ,GCAM,Pakistan,gas processing,coal gasification,coal gasification,2095,0.278451
+EJ,GCAM,Pakistan,gas processing,coal gasification,coal gasification,2100,0.32643
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,1975,0.0905963
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,1990,0.404064
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2005,1.07817
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2010,1.13098
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2015,1.17463
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2021,1.34219
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2025,1.41611
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2030,1.6317
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2035,1.89312
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2040,2.3722
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2045,2.89596
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2050,3.28979
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2055,3.69347
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2060,4.23222
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2065,4.82819
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2070,5.36818
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2075,5.8227
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2080,6.03174
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2085,5.99707
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2090,5.88033
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2095,5.81642
+EJ,GCAM,Pakistan,gas processing,natural gas,natural gas,2100,5.7717
+EJ,GCAM,Russia,gas processing,biomass gasification,biomass gasification,2025,7.02358e-5
+EJ,GCAM,Russia,gas processing,biomass gasification,biomass gasification,2030,1.39609e-4
+EJ,GCAM,Russia,gas processing,biomass gasification,biomass gasification,2035,1.85452e-4
+EJ,GCAM,Russia,gas processing,biomass gasification,biomass gasification,2040,2.808e-4
+EJ,GCAM,Russia,gas processing,biomass gasification,biomass gasification,2045,3.30022e-4
+EJ,GCAM,Russia,gas processing,biomass gasification,biomass gasification,2050,3.90934e-4
+EJ,GCAM,Russia,gas processing,biomass gasification,biomass gasification,2055,4.35958e-4
+EJ,GCAM,Russia,gas processing,biomass gasification,biomass gasification,2060,4.75596e-4
+EJ,GCAM,Russia,gas processing,biomass gasification,biomass gasification,2065,5.49902e-4
+EJ,GCAM,Russia,gas processing,biomass gasification,biomass gasification,2070,7.25987e-4
+EJ,GCAM,Russia,gas processing,biomass gasification,biomass gasification,2075,8.89987e-4
+EJ,GCAM,Russia,gas processing,biomass gasification,biomass gasification,2080,0.00110285
+EJ,GCAM,Russia,gas processing,biomass gasification,biomass gasification,2085,0.00129049
+EJ,GCAM,Russia,gas processing,biomass gasification,biomass gasification,2090,0.00149548
+EJ,GCAM,Russia,gas processing,biomass gasification,biomass gasification,2095,0.00175917
+EJ,GCAM,Russia,gas processing,biomass gasification,biomass gasification,2100,0.00198625
+EJ,GCAM,Russia,gas processing,coal gasification,coal gasification,2025,7.87016e-4
+EJ,GCAM,Russia,gas processing,coal gasification,coal gasification,2030,0.00159883
+EJ,GCAM,Russia,gas processing,coal gasification,coal gasification,2035,0.00227567
+EJ,GCAM,Russia,gas processing,coal gasification,coal gasification,2040,0.00349343
+EJ,GCAM,Russia,gas processing,coal gasification,coal gasification,2045,0.00421289
+EJ,GCAM,Russia,gas processing,coal gasification,coal gasification,2050,0.0053009
+EJ,GCAM,Russia,gas processing,coal gasification,coal gasification,2055,0.00627521
+EJ,GCAM,Russia,gas processing,coal gasification,coal gasification,2060,0.00712328
+EJ,GCAM,Russia,gas processing,coal gasification,coal gasification,2065,0.00841869
+EJ,GCAM,Russia,gas processing,coal gasification,coal gasification,2070,0.0113575
+EJ,GCAM,Russia,gas processing,coal gasification,coal gasification,2075,0.0142697
+EJ,GCAM,Russia,gas processing,coal gasification,coal gasification,2080,0.0181746
+EJ,GCAM,Russia,gas processing,coal gasification,coal gasification,2085,0.0218692
+EJ,GCAM,Russia,gas processing,coal gasification,coal gasification,2090,0.025852
+EJ,GCAM,Russia,gas processing,coal gasification,coal gasification,2095,0.0308346
+EJ,GCAM,Russia,gas processing,coal gasification,coal gasification,2100,0.0352176
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,1975,3.76047
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,1990,16.2217
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2005,14.6371
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2010,16.0226
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2015,15.3233
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2021,18.4309
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2025,19.1328
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2030,18.845
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2035,18.3319
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2040,17.6204
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2045,17.2822
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2050,16.9749
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2055,17.2235
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2060,17.4325
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2065,17.3415
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2070,16.7731
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2075,16.7056
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2080,16.413
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2085,16.0199
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2090,15.3529
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2095,14.7821
+EJ,GCAM,Russia,gas processing,natural gas,natural gas,2100,14.4111
+EJ,GCAM,South Africa,gas processing,biomass gasification,biomass gasification,2025,1.16142e-6
+EJ,GCAM,South Africa,gas processing,biomass gasification,biomass gasification,2030,2.38753e-6
+EJ,GCAM,South Africa,gas processing,biomass gasification,biomass gasification,2035,3.28652e-6
+EJ,GCAM,South Africa,gas processing,biomass gasification,biomass gasification,2040,4.50018e-6
+EJ,GCAM,South Africa,gas processing,biomass gasification,biomass gasification,2045,7.87168e-6
+EJ,GCAM,South Africa,gas processing,biomass gasification,biomass gasification,2050,1.45935e-5
+EJ,GCAM,South Africa,gas processing,biomass gasification,biomass gasification,2055,2.50176e-5
+EJ,GCAM,South Africa,gas processing,biomass gasification,biomass gasification,2060,3.93487e-5
+EJ,GCAM,South Africa,gas processing,biomass gasification,biomass gasification,2065,5.88868e-5
+EJ,GCAM,South Africa,gas processing,biomass gasification,biomass gasification,2070,8.42795e-5
+EJ,GCAM,South Africa,gas processing,biomass gasification,biomass gasification,2075,1.13443e-4
+EJ,GCAM,South Africa,gas processing,biomass gasification,biomass gasification,2080,1.48605e-4
+EJ,GCAM,South Africa,gas processing,biomass gasification,biomass gasification,2085,1.86184e-4
+EJ,GCAM,South Africa,gas processing,biomass gasification,biomass gasification,2090,2.2484e-4
+EJ,GCAM,South Africa,gas processing,biomass gasification,biomass gasification,2095,2.68493e-4
+EJ,GCAM,South Africa,gas processing,biomass gasification,biomass gasification,2100,3.3072e-4
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,1975,0.0133285
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,1990,0.0203966
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2005,0.0766615
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2010,0.0150204
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2015,0.0216277
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2021,0.015636
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2025,0.0143108
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2030,0.0111308
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2035,0.00862591
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2040,0.00764221
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2045,0.00957925
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2050,0.0146546
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2055,0.0217191
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2060,0.0294007
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2065,0.0372617
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2070,0.0447135
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2075,0.0492007
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2080,0.051169
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2085,0.0479309
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2090,0.0388529
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2095,0.0250813
+EJ,GCAM,South Africa,gas processing,coal gasification,coal gasification,2100,0.00687807
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,1975,2.66598e-4
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,1990,0.00293642
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2005,0.0151782
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2010,0.0497911
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2015,0.0848876
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2021,0.0872968
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2025,0.0956229
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2030,0.105625
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2035,0.121946
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2040,0.15267
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2045,0.190668
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2050,0.227783
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2055,0.25886
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2060,0.280851
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2065,0.294626
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2070,0.302693
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2075,0.311337
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2080,0.322526
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2085,0.336249
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2090,0.357372
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2095,0.386517
+EJ,GCAM,South Africa,gas processing,natural gas,natural gas,2100,0.424144
+EJ,GCAM,South America_Northern,gas processing,biomass gasification,biomass gasification,2025,1.5003e-6
+EJ,GCAM,South America_Northern,gas processing,biomass gasification,biomass gasification,2030,3.27157e-6
+EJ,GCAM,South America_Northern,gas processing,biomass gasification,biomass gasification,2035,2.77761e-6
+EJ,GCAM,South America_Northern,gas processing,biomass gasification,biomass gasification,2040,4.36023e-6
+EJ,GCAM,South America_Northern,gas processing,biomass gasification,biomass gasification,2045,8.74861e-6
+EJ,GCAM,South America_Northern,gas processing,biomass gasification,biomass gasification,2050,1.72817e-5
+EJ,GCAM,South America_Northern,gas processing,biomass gasification,biomass gasification,2055,3.07304e-5
+EJ,GCAM,South America_Northern,gas processing,biomass gasification,biomass gasification,2060,3.24314e-5
+EJ,GCAM,South America_Northern,gas processing,biomass gasification,biomass gasification,2065,3.44297e-5
+EJ,GCAM,South America_Northern,gas processing,biomass gasification,biomass gasification,2070,3.53671e-5
+EJ,GCAM,South America_Northern,gas processing,biomass gasification,biomass gasification,2075,3.85592e-5
+EJ,GCAM,South America_Northern,gas processing,biomass gasification,biomass gasification,2080,4.15946e-5
+EJ,GCAM,South America_Northern,gas processing,biomass gasification,biomass gasification,2085,4.60358e-5
+EJ,GCAM,South America_Northern,gas processing,biomass gasification,biomass gasification,2090,5.13875e-5
+EJ,GCAM,South America_Northern,gas processing,biomass gasification,biomass gasification,2095,5.44542e-5
+EJ,GCAM,South America_Northern,gas processing,biomass gasification,biomass gasification,2100,5.69455e-5
+EJ,GCAM,South America_Northern,gas processing,coal gasification,coal gasification,2025,1.61548e-5
+EJ,GCAM,South America_Northern,gas processing,coal gasification,coal gasification,2030,2.98858e-5
+EJ,GCAM,South America_Northern,gas processing,coal gasification,coal gasification,2035,2.44719e-5
+EJ,GCAM,South America_Northern,gas processing,coal gasification,coal gasification,2040,3.80436e-5
+EJ,GCAM,South America_Northern,gas processing,coal gasification,coal gasification,2045,7.63284e-5
+EJ,GCAM,South America_Northern,gas processing,coal gasification,coal gasification,2050,1.54335e-4
+EJ,GCAM,South America_Northern,gas processing,coal gasification,coal gasification,2055,2.85724e-4
+EJ,GCAM,South America_Northern,gas processing,coal gasification,coal gasification,2060,3.10889e-4
+EJ,GCAM,South America_Northern,gas processing,coal gasification,coal gasification,2065,3.38014e-4
+EJ,GCAM,South America_Northern,gas processing,coal gasification,coal gasification,2070,3.5418e-4
+EJ,GCAM,South America_Northern,gas processing,coal gasification,coal gasification,2075,3.90313e-4
+EJ,GCAM,South America_Northern,gas processing,coal gasification,coal gasification,2080,4.25806e-4
+EJ,GCAM,South America_Northern,gas processing,coal gasification,coal gasification,2085,4.75727e-4
+EJ,GCAM,South America_Northern,gas processing,coal gasification,coal gasification,2090,5.33712e-4
+EJ,GCAM,South America_Northern,gas processing,coal gasification,coal gasification,2095,5.67622e-4
+EJ,GCAM,South America_Northern,gas processing,coal gasification,coal gasification,2100,5.95604e-4
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,1975,0.205637
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,1990,0.670077
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2005,0.796266
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2010,0.760964
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2015,0.75369
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2021,0.352661
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2025,0.485818
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2030,0.576344
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2035,0.69512
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2040,0.788713
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2045,0.831826
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2050,0.848149
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2055,0.88376999999999994
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2060,0.945748
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2065,0.998469
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2070,0.996078
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2075,1.01101
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2080,0.99733
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2085,0.97694
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2090,0.962107
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2095,0.963304
+EJ,GCAM,South America_Northern,gas processing,natural gas,natural gas,2100,0.983336
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,1990,7.53503e-4
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2010,3.76706e-4
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2015,0.00452091
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2021,0.00443717
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2025,0.0061508
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2030,0.0064431
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2035,0.00737919
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2040,0.0109888
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2045,0.0132007
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2050,0.0147878
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2055,0.0166997
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2060,0.0189191
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2065,0.020306
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2070,0.0196172
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2075,0.017326
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2080,0.0143777
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2085,0.0117471
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2090,0.00983027
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2095,0.00625549
+EJ,GCAM,South America_Southern,gas processing,biomass gasification,biomass gasification,2100,0.00131744
+EJ,GCAM,South America_Southern,gas processing,coal gasification,coal gasification,1975,9.77711e-4
+EJ,GCAM,South America_Southern,gas processing,coal gasification,coal gasification,2025,4.69947e-5
+EJ,GCAM,South America_Southern,gas processing,coal gasification,coal gasification,2030,1.18373e-4
+EJ,GCAM,South America_Southern,gas processing,coal gasification,coal gasification,2035,2.38396e-4
+EJ,GCAM,South America_Southern,gas processing,coal gasification,coal gasification,2040,5.3281e-4
+EJ,GCAM,South America_Southern,gas processing,coal gasification,coal gasification,2045,8.99352e-4
+EJ,GCAM,South America_Southern,gas processing,coal gasification,coal gasification,2050,0.00141799
+EJ,GCAM,South America_Southern,gas processing,coal gasification,coal gasification,2055,0.00225347
+EJ,GCAM,South America_Southern,gas processing,coal gasification,coal gasification,2060,0.00349285
+EJ,GCAM,South America_Southern,gas processing,coal gasification,coal gasification,2065,0.00502496
+EJ,GCAM,South America_Southern,gas processing,coal gasification,coal gasification,2070,0.00653076
+EJ,GCAM,South America_Southern,gas processing,coal gasification,coal gasification,2075,0.00785027
+EJ,GCAM,South America_Southern,gas processing,coal gasification,coal gasification,2080,0.00916007
+EJ,GCAM,South America_Southern,gas processing,coal gasification,coal gasification,2085,0.0110641
+EJ,GCAM,South America_Southern,gas processing,coal gasification,coal gasification,2090,0.0149331
+EJ,GCAM,South America_Southern,gas processing,coal gasification,coal gasification,2095,0.0189472
+EJ,GCAM,South America_Southern,gas processing,coal gasification,coal gasification,2100,0.0231527
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,1975,0.0322047
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,1990,0.0928459
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2005,0.430324
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2010,0.538454
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2015,0.638575
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2021,0.683779
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2025,0.725768
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2030,0.755723
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2035,0.75585
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2040,0.765154
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2045,0.797599
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2050,0.87499
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2055,0.964677
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2060,1.05331
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2065,1.12613
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2070,1.19207
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2075,1.25651
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2080,1.32732
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2085,1.36977
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2090,1.37794
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2095,1.3585
+EJ,GCAM,South America_Southern,gas processing,natural gas,natural gas,2100,1.34416
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,1990,1.25606e-4
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2005,0.00209298
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2010,0.00297199
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2015,0.0116785
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2021,0.00996268
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2025,0.0292215
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2030,0.035438
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2035,0.0543105
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2040,0.0958818
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2045,0.114182
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2050,0.121912
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2055,0.136014
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2060,0.145525
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2065,0.170887
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2070,0.186739
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2075,0.188581
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2080,0.178511
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2085,0.157255
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2090,0.11622
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2095,0.0643681
+EJ,GCAM,South Asia,gas processing,biomass gasification,biomass gasification,2100,0.00646854
+EJ,GCAM,South Asia,gas processing,coal gasification,coal gasification,2025,9.73552e-5
+EJ,GCAM,South Asia,gas processing,coal gasification,coal gasification,2030,2.88292e-4
+EJ,GCAM,South Asia,gas processing,coal gasification,coal gasification,2035,7.96638e-4
+EJ,GCAM,South Asia,gas processing,coal gasification,coal gasification,2040,0.00220309
+EJ,GCAM,South Asia,gas processing,coal gasification,coal gasification,2045,0.00377012
+EJ,GCAM,South Asia,gas processing,coal gasification,coal gasification,2050,0.00572002
+EJ,GCAM,South Asia,gas processing,coal gasification,coal gasification,2055,0.00916412
+EJ,GCAM,South Asia,gas processing,coal gasification,coal gasification,2060,0.0135586
+EJ,GCAM,South Asia,gas processing,coal gasification,coal gasification,2065,0.0215882
+EJ,GCAM,South Asia,gas processing,coal gasification,coal gasification,2070,0.032078
+EJ,GCAM,South Asia,gas processing,coal gasification,coal gasification,2075,0.0444625
+EJ,GCAM,South Asia,gas processing,coal gasification,coal gasification,2080,0.0596703
+EJ,GCAM,South Asia,gas processing,coal gasification,coal gasification,2085,0.0784988
+EJ,GCAM,South Asia,gas processing,coal gasification,coal gasification,2090,0.094892
+EJ,GCAM,South Asia,gas processing,coal gasification,coal gasification,2095,0.109387
+EJ,GCAM,South Asia,gas processing,coal gasification,coal gasification,2100,0.126791
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,1975,0.00971156
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,1990,0.16241
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2005,0.447191
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2010,0.729977
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2015,0.914964
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2021,1.06441
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2025,1.21255
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2030,1.31218
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2035,1.36234
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2040,1.31583
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2045,1.40134
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2050,1.56425
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2055,1.80306
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2060,2.07244
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2065,2.2359
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2070,2.37026
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2075,2.5424
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2080,2.70318
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2085,2.86502
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2090,3.062
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2095,3.26266
+EJ,GCAM,South Asia,gas processing,natural gas,natural gas,2100,3.45194
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,1990,7.53521e-4
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2005,0.00339074
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2010,0.00845571
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2015,0.00774398
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2021,0.00803717
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2025,0.00960088
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2030,0.00977025
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2035,0.0103242
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2040,0.0102239
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2045,0.0104922
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2050,0.00934703
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2055,0.00795831
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2060,0.00682008
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2065,0.0054297
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2070,0.00455288
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2075,0.00365995
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2080,0.00276632
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2085,0.00200401
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2090,0.0012955
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2095,7.37402e-4
+EJ,GCAM,South Korea,gas processing,biomass gasification,biomass gasification,2100,3.25137e-4
+EJ,GCAM,South Korea,gas processing,coal gasification,coal gasification,2025,3.86543e-4
+EJ,GCAM,South Korea,gas processing,coal gasification,coal gasification,2030,8.4784e-4
+EJ,GCAM,South Korea,gas processing,coal gasification,coal gasification,2035,0.00157394
+EJ,GCAM,South Korea,gas processing,coal gasification,coal gasification,2040,0.00225506
+EJ,GCAM,South Korea,gas processing,coal gasification,coal gasification,2045,0.0031405
+EJ,GCAM,South Korea,gas processing,coal gasification,coal gasification,2050,0.00397207
+EJ,GCAM,South Korea,gas processing,coal gasification,coal gasification,2055,0.00486728
+EJ,GCAM,South Korea,gas processing,coal gasification,coal gasification,2060,0.00567964
+EJ,GCAM,South Korea,gas processing,coal gasification,coal gasification,2065,0.00590531
+EJ,GCAM,South Korea,gas processing,coal gasification,coal gasification,2070,0.00645161
+EJ,GCAM,South Korea,gas processing,coal gasification,coal gasification,2075,0.00678405
+EJ,GCAM,South Korea,gas processing,coal gasification,coal gasification,2080,0.00684482
+EJ,GCAM,South Korea,gas processing,coal gasification,coal gasification,2085,0.00683609
+EJ,GCAM,South Korea,gas processing,coal gasification,coal gasification,2090,0.00640759
+EJ,GCAM,South Korea,gas processing,coal gasification,coal gasification,2095,0.00588075
+EJ,GCAM,South Korea,gas processing,coal gasification,coal gasification,2100,0.00559493
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,1990,0.114114
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2005,1.14313
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2010,1.61538
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2015,1.66077
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2021,2.23664
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2025,2.14386
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2030,2.07092
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2035,1.99356
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2040,1.94162
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2045,1.78592
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2050,1.64597
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2055,1.56773
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2060,1.49262
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2065,1.33311
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2070,1.24763
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2075,1.15435
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2080,1.07873
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2085,0.994961
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2090,0.914675
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2095,0.849756
+EJ,GCAM,South Korea,gas processing,natural gas,natural gas,2100,0.808926
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2005,4.19e-5
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2010,0.0026791
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2015,0.0305161
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2021,0.0591061
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2025,0.10789
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2030,0.103963
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2035,0.119503
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2040,0.159115
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2045,0.180273
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2050,0.215209
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2055,0.264486
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2060,0.279039
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2065,0.260583
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2070,0.224351
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2075,0.184874
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2080,0.148727
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2085,0.112362
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2090,0.0739293
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2095,0.0430945
+EJ,GCAM,Southeast Asia,gas processing,biomass gasification,biomass gasification,2100,0.00354957
+EJ,GCAM,Southeast Asia,gas processing,coal gasification,coal gasification,2025,2.86834e-4
+EJ,GCAM,Southeast Asia,gas processing,coal gasification,coal gasification,2030,6.65659e-4
+EJ,GCAM,Southeast Asia,gas processing,coal gasification,coal gasification,2035,0.00136386
+EJ,GCAM,Southeast Asia,gas processing,coal gasification,coal gasification,2040,0.00282629
+EJ,GCAM,Southeast Asia,gas processing,coal gasification,coal gasification,2045,0.0046212
+EJ,GCAM,Southeast Asia,gas processing,coal gasification,coal gasification,2050,0.0078934
+EJ,GCAM,Southeast Asia,gas processing,coal gasification,coal gasification,2055,0.0138834
+EJ,GCAM,Southeast Asia,gas processing,coal gasification,coal gasification,2060,0.0201001
+EJ,GCAM,Southeast Asia,gas processing,coal gasification,coal gasification,2065,0.0250361
+EJ,GCAM,Southeast Asia,gas processing,coal gasification,coal gasification,2070,0.0287805
+EJ,GCAM,Southeast Asia,gas processing,coal gasification,coal gasification,2075,0.0320088
+EJ,GCAM,Southeast Asia,gas processing,coal gasification,coal gasification,2080,0.0360117
+EJ,GCAM,Southeast Asia,gas processing,coal gasification,coal gasification,2085,0.0402373
+EJ,GCAM,Southeast Asia,gas processing,coal gasification,coal gasification,2090,0.0431424
+EJ,GCAM,Southeast Asia,gas processing,coal gasification,coal gasification,2095,0.0526865
+EJ,GCAM,Southeast Asia,gas processing,coal gasification,coal gasification,2100,0.0640432
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,1975,0.0272665
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,1990,0.595991
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2005,3.00986
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2010,3.54645
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2015,4.15406
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2021,4.15047
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2025,4.25509
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2030,4.58512
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2035,4.76101
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2040,4.84144
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2045,4.91611
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2050,4.88328
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2055,4.90288
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2060,5.03239
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2065,5.16123
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2070,5.39705
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2075,5.66336
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2080,5.90649
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2085,6.17058
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2090,6.4589
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2095,6.63368
+EJ,GCAM,Southeast Asia,gas processing,natural gas,natural gas,2100,6.80354
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2005,8.37291e-4
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2010,4.18602e-4
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2015,2.92976e-4
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2021,5.02352e-4
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2025,6.08885e-4
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2030,6.73407e-4
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2035,7.6617e-4
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2040,9.62577e-4
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2045,0.00108909
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2050,0.00112318
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2055,0.0011423
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2060,0.00109882
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2065,9.95574e-4
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2070,9.27116e-4
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2075,8.55538e-4
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2080,0.00078539600000000005
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2085,6.99254e-4
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2090,5.99448e-4
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2095,5.18259e-4
+EJ,GCAM,Taiwan,gas processing,biomass gasification,biomass gasification,2100,4.73899e-4
+EJ,GCAM,Taiwan,gas processing,coal gasification,coal gasification,2025,1.99526e-4
+EJ,GCAM,Taiwan,gas processing,coal gasification,coal gasification,2030,5.27188e-4
+EJ,GCAM,Taiwan,gas processing,coal gasification,coal gasification,2035,0.00101938
+EJ,GCAM,Taiwan,gas processing,coal gasification,coal gasification,2040,0.00189082
+EJ,GCAM,Taiwan,gas processing,coal gasification,coal gasification,2045,0.00286231
+EJ,GCAM,Taiwan,gas processing,coal gasification,coal gasification,2050,0.00381635
+EJ,GCAM,Taiwan,gas processing,coal gasification,coal gasification,2055,0.00492028
+EJ,GCAM,Taiwan,gas processing,coal gasification,coal gasification,2060,0.00577422
+EJ,GCAM,Taiwan,gas processing,coal gasification,coal gasification,2065,0.00620195
+EJ,GCAM,Taiwan,gas processing,coal gasification,coal gasification,2070,0.00673634
+EJ,GCAM,Taiwan,gas processing,coal gasification,coal gasification,2075,0.00714701
+EJ,GCAM,Taiwan,gas processing,coal gasification,coal gasification,2080,0.00749275
+EJ,GCAM,Taiwan,gas processing,coal gasification,coal gasification,2085,0.00757567
+EJ,GCAM,Taiwan,gas processing,coal gasification,coal gasification,2090,0.00730312
+EJ,GCAM,Taiwan,gas processing,coal gasification,coal gasification,2095,0.00703609
+EJ,GCAM,Taiwan,gas processing,coal gasification,coal gasification,2100,0.00711696
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,1975,0.037783
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,1990,0.0698233
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2005,0.418938
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2010,0.613964
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2015,0.805154
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2021,1.08688
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2025,1.00186
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2030,0.916334
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2035,0.815195
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2040,0.817053
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2045,0.797699
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2050,0.751403
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2055,0.731462
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2060,0.702516
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2065,0.633134
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2070,0.576883
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2075,0.532415
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2080,0.493855
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2085,0.454787
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2090,0.417769
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2095,0.39266
+EJ,GCAM,Taiwan,gas processing,natural gas,natural gas,2100,0.380061
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,1990,0.0306836
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2005,0.159821
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2010,0.116161
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2015,0.177777
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2021,0.130309
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2025,0.280729
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2030,0.234032
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2035,0.209398
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2040,0.204892
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2045,0.236783
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2050,0.30025
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2055,0.302443
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2060,0.263037
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2065,0.215596
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2070,0.196834
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2075,0.189602
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2080,0.171776
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2085,0.126397
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2090,0.0807571
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2095,0.0439414
+EJ,GCAM,USA,gas processing,biomass gasification,biomass gasification,2100,0.00966013
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,1990,0.0581813
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2005,0.0572653
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2010,0.0605798
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2015,0.0629156
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2021,0.0556236
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2025,0.132918
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2030,0.120911
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2035,0.125054
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2040,0.135652
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2045,0.171744
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2050,0.24614
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2055,0.288092
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2060,0.286467
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2065,0.263499
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2070,0.271439
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2075,0.298873
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2080,0.32114
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2085,0.295245
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2090,0.257828
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2095,0.236418
+EJ,GCAM,USA,gas processing,coal gasification,coal gasification,2100,0.247642
+EJ,GCAM,USA,gas processing,natural gas,natural gas,1975,7.39836
+EJ,GCAM,USA,gas processing,natural gas,natural gas,1990,18.2067
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2005,21.3949
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2010,23.3188
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2015,26.7217
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2021,30.0991
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2025,29.6208
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2030,29.2323
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2035,27.9051
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2040,26.7701
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2045,25.184
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2050,23.8756
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2055,23.4391
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2060,23.445
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2065,23.4261
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2070,23.5008
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2075,23.5391
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2080,23.7879
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2085,23.7773
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2090,23.9022
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2095,23.8285
+EJ,GCAM,USA,gas processing,natural gas,natural gas,2100,23.8258
+EJ,GCAM,Ukraine,gas processing,biomass gasification,biomass gasification,2015,5.85998e-4
+EJ,GCAM,Ukraine,gas processing,biomass gasification,biomass gasification,2021,0.00389324
+EJ,GCAM,Ukraine,gas processing,biomass gasification,biomass gasification,2025,0.0109343
+EJ,GCAM,Ukraine,gas processing,biomass gasification,biomass gasification,2030,0.00368415
+EJ,GCAM,Ukraine,gas processing,biomass gasification,biomass gasification,2035,0.0023703
+EJ,GCAM,Ukraine,gas processing,biomass gasification,biomass gasification,2040,0.00151741
+EJ,GCAM,Ukraine,gas processing,biomass gasification,biomass gasification,2045,0.00107023
+EJ,GCAM,Ukraine,gas processing,biomass gasification,biomass gasification,2050,8.56337e-4
+EJ,GCAM,Ukraine,gas processing,biomass gasification,biomass gasification,2055,7.70357e-4
+EJ,GCAM,Ukraine,gas processing,biomass gasification,biomass gasification,2060,6.62278e-4
+EJ,GCAM,Ukraine,gas processing,biomass gasification,biomass gasification,2065,5.76779e-4
+EJ,GCAM,Ukraine,gas processing,biomass gasification,biomass gasification,2070,5.47082e-4
+EJ,GCAM,Ukraine,gas processing,biomass gasification,biomass gasification,2075,4.95253e-4
+EJ,GCAM,Ukraine,gas processing,biomass gasification,biomass gasification,2080,4.45604e-4
+EJ,GCAM,Ukraine,gas processing,biomass gasification,biomass gasification,2085,4.10558e-4
+EJ,GCAM,Ukraine,gas processing,biomass gasification,biomass gasification,2090,3.10183e-4
+EJ,GCAM,Ukraine,gas processing,biomass gasification,biomass gasification,2095,1.92391e-4
+EJ,GCAM,Ukraine,gas processing,biomass gasification,biomass gasification,2100,5.08834e-5
+EJ,GCAM,Ukraine,gas processing,coal gasification,coal gasification,2025,1.3047e-4
+EJ,GCAM,Ukraine,gas processing,coal gasification,coal gasification,2030,1.16583e-4
+EJ,GCAM,Ukraine,gas processing,coal gasification,coal gasification,2035,1.32568e-4
+EJ,GCAM,Ukraine,gas processing,coal gasification,coal gasification,2040,1.20726e-4
+EJ,GCAM,Ukraine,gas processing,coal gasification,coal gasification,2045,1.13255e-4
+EJ,GCAM,Ukraine,gas processing,coal gasification,coal gasification,2050,1.14562e-4
+EJ,GCAM,Ukraine,gas processing,coal gasification,coal gasification,2055,1.29704e-4
+EJ,GCAM,Ukraine,gas processing,coal gasification,coal gasification,2060,1.34395e-4
+EJ,GCAM,Ukraine,gas processing,coal gasification,coal gasification,2065,1.46602e-4
+EJ,GCAM,Ukraine,gas processing,coal gasification,coal gasification,2070,1.87339e-4
+EJ,GCAM,Ukraine,gas processing,coal gasification,coal gasification,2075,2.32877e-4
+EJ,GCAM,Ukraine,gas processing,coal gasification,coal gasification,2080,2.97751e-4
+EJ,GCAM,Ukraine,gas processing,coal gasification,coal gasification,2085,4.11273e-4
+EJ,GCAM,Ukraine,gas processing,coal gasification,coal gasification,2090,5.09377e-4
+EJ,GCAM,Ukraine,gas processing,coal gasification,coal gasification,2095,6.35507e-4
+EJ,GCAM,Ukraine,gas processing,coal gasification,coal gasification,2100,8.34437e-4
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,1975,1.08467
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,1990,3.84506
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2005,2.72512
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2010,1.91168
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2015,1.08923
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2021,1.00273
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2025,1.2155
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2030,0.999127
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2035,0.851691
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2040,0.839505
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2045,0.825379
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2050,0.824899
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2055,0.847714
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2060,0.878171
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2065,0.890117
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2070,0.903064
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2075,0.917095
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2080,0.927213
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2085,0.929806
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2090,0.912284
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2095,0.88556
+EJ,GCAM,Ukraine,gas processing,natural gas,natural gas,2100,0.856849

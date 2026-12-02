@@ -1,0 +1,705 @@
+Units,scenario,region,year,account,value
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,1975,gdp-per-capita-ppp,0.907204
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,1990,gdp-per-capita-ppp,0.938237
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2005,gdp-per-capita-ppp,1.14938
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2010,gdp-per-capita-ppp,1.37963
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2015,gdp-per-capita-ppp,1.54505
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2021,gdp-per-capita-ppp,1.66034
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2025,gdp-per-capita-ppp,1.76214
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2030,gdp-per-capita-ppp,2.1392
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2035,gdp-per-capita-ppp,2.71852
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2040,gdp-per-capita-ppp,3.55837
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2045,gdp-per-capita-ppp,4.68809
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2050,gdp-per-capita-ppp,6.05086
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2055,gdp-per-capita-ppp,7.69646
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2060,gdp-per-capita-ppp,9.71613
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2065,gdp-per-capita-ppp,12.1994
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2070,gdp-per-capita-ppp,15.1697
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2075,gdp-per-capita-ppp,18.6976
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2080,gdp-per-capita-ppp,22.8117
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2085,gdp-per-capita-ppp,27.5618
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2090,gdp-per-capita-ppp,33.0353
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2095,gdp-per-capita-ppp,39.3439
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Eastern,2100,gdp-per-capita-ppp,46.5952
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,1975,gdp-per-capita-ppp,2.92742
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,1990,gdp-per-capita-ppp,3.97577
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2005,gdp-per-capita-ppp,5.22023
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2010,gdp-per-capita-ppp,6.07494
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2015,gdp-per-capita-ppp,6.194
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2021,gdp-per-capita-ppp,6.88343
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2025,gdp-per-capita-ppp,7.55888
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2030,gdp-per-capita-ppp,8.92877
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2035,gdp-per-capita-ppp,11.1843
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2040,gdp-per-capita-ppp,14.610900000000001
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2045,gdp-per-capita-ppp,19.092
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2050,gdp-per-capita-ppp,24.2304
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2055,gdp-per-capita-ppp,30.105
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2060,gdp-per-capita-ppp,36.9238
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2065,gdp-per-capita-ppp,44.7653
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2070,gdp-per-capita-ppp,53.436
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2075,gdp-per-capita-ppp,63.0064
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2080,gdp-per-capita-ppp,73.5374
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2085,gdp-per-capita-ppp,85.1399
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2090,gdp-per-capita-ppp,97.9524
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2095,gdp-per-capita-ppp,112.142
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Northern,2100,gdp-per-capita-ppp,127.801
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,1975,gdp-per-capita-ppp,1.43693
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,1990,gdp-per-capita-ppp,1.2866
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2005,gdp-per-capita-ppp,1.48995
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2010,gdp-per-capita-ppp,1.83626
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2015,gdp-per-capita-ppp,2.07003
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2021,gdp-per-capita-ppp,1.94228
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2025,gdp-per-capita-ppp,2.03759
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2030,gdp-per-capita-ppp,2.37512
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2035,gdp-per-capita-ppp,2.93962
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2040,gdp-per-capita-ppp,3.77236
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2045,gdp-per-capita-ppp,4.90576
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2050,gdp-per-capita-ppp,6.28091
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2055,gdp-per-capita-ppp,7.94808
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2060,gdp-per-capita-ppp,10.0045
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2065,gdp-per-capita-ppp,12.5309
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2070,gdp-per-capita-ppp,15.5712
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2075,gdp-per-capita-ppp,19.1988
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2080,gdp-per-capita-ppp,23.4751
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2085,gdp-per-capita-ppp,28.4951
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2090,gdp-per-capita-ppp,34.3813
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2095,gdp-per-capita-ppp,41.2372
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Southern,2100,gdp-per-capita-ppp,49.1704
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,1975,gdp-per-capita-ppp,1.87564
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,1990,gdp-per-capita-ppp,1.55266
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2005,gdp-per-capita-ppp,1.68279
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2010,gdp-per-capita-ppp,1.95452
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2015,gdp-per-capita-ppp,2.22377
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2021,gdp-per-capita-ppp,2.15837
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2025,gdp-per-capita-ppp,2.26693
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2030,gdp-per-capita-ppp,2.53964
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2035,gdp-per-capita-ppp,3.08675
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2040,gdp-per-capita-ppp,3.86979
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2045,gdp-per-capita-ppp,4.92272
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2050,gdp-per-capita-ppp,6.2146
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2055,gdp-per-capita-ppp,7.79227
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2060,gdp-per-capita-ppp,9.74145
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2065,gdp-per-capita-ppp,12.1217
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2070,gdp-per-capita-ppp,14.9711
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2075,gdp-per-capita-ppp,18.3394
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2080,gdp-per-capita-ppp,22.2848
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2085,gdp-per-capita-ppp,26.8952
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2090,gdp-per-capita-ppp,32.2935
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2095,gdp-per-capita-ppp,38.6202
+thous 1990$ percap,GCAM_SSP5_2p6,Africa_Western,2100,gdp-per-capita-ppp,46.0193
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,1975,gdp-per-capita-ppp,9.95453
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,1990,gdp-per-capita-ppp,7.88938
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2005,gdp-per-capita-ppp,10.965
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2010,gdp-per-capita-ppp,13.235900000000001
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2015,gdp-per-capita-ppp,13.5318
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2021,gdp-per-capita-ppp,12.3914
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2025,gdp-per-capita-ppp,13.4692
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2030,gdp-per-capita-ppp,14.9844
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2035,gdp-per-capita-ppp,16.9265
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2040,gdp-per-capita-ppp,19.7007
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2045,gdp-per-capita-ppp,23.2338
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2050,gdp-per-capita-ppp,27.2486
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2055,gdp-per-capita-ppp,31.7877
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2060,gdp-per-capita-ppp,36.9662
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2065,gdp-per-capita-ppp,42.881100000000004
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2070,gdp-per-capita-ppp,49.5121
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2075,gdp-per-capita-ppp,56.7805
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2080,gdp-per-capita-ppp,64.6738
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2085,gdp-per-capita-ppp,73.2271
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2090,gdp-per-capita-ppp,82.4785
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2095,gdp-per-capita-ppp,92.435
+thous 1990$ percap,GCAM_SSP5_2p6,Argentina,2100,gdp-per-capita-ppp,103.098
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,1975,gdp-per-capita-ppp,14.3605
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,1990,gdp-per-capita-ppp,17.861
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2005,gdp-per-capita-ppp,25.1914
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2010,gdp-per-capita-ppp,26.426
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2015,gdp-per-capita-ppp,28.2192
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2021,gdp-per-capita-ppp,29.6795
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2025,gdp-per-capita-ppp,31.7662
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2030,gdp-per-capita-ppp,34.6011
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2035,gdp-per-capita-ppp,38.9179
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2040,gdp-per-capita-ppp,44.8558
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2045,gdp-per-capita-ppp,51.8865
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2050,gdp-per-capita-ppp,58.9064
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2055,gdp-per-capita-ppp,66.0298
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2060,gdp-per-capita-ppp,73.6707
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2065,gdp-per-capita-ppp,82.0319
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2070,gdp-per-capita-ppp,90.938
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2075,gdp-per-capita-ppp,100.262
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2080,gdp-per-capita-ppp,109.987
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2085,gdp-per-capita-ppp,120.193
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2090,gdp-per-capita-ppp,130.974
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2095,gdp-per-capita-ppp,142.282
+thous 1990$ percap,GCAM_SSP5_2p6,Australia_NZ,2100,gdp-per-capita-ppp,153.935
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,1975,gdp-per-capita-ppp,5.26338
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,1990,gdp-per-capita-ppp,6.28552
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2005,gdp-per-capita-ppp,7.47931
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2010,gdp-per-capita-ppp,8.85555
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2015,gdp-per-capita-ppp,8.96714
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2021,gdp-per-capita-ppp,8.80227
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2025,gdp-per-capita-ppp,9.5014
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2030,gdp-per-capita-ppp,10.1714
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2035,gdp-per-capita-ppp,11.7547
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2040,gdp-per-capita-ppp,14.3199
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2045,gdp-per-capita-ppp,17.883
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2050,gdp-per-capita-ppp,22.1766
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2055,gdp-per-capita-ppp,27.1735
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2060,gdp-per-capita-ppp,32.9071
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2065,gdp-per-capita-ppp,39.4829
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2070,gdp-per-capita-ppp,46.7996
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2075,gdp-per-capita-ppp,54.8705
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2080,gdp-per-capita-ppp,63.5878
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2085,gdp-per-capita-ppp,72.9227
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2090,gdp-per-capita-ppp,82.864
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2095,gdp-per-capita-ppp,93.4022
+thous 1990$ percap,GCAM_SSP5_2p6,Brazil,2100,gdp-per-capita-ppp,104.561
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,1975,gdp-per-capita-ppp,15.7943
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,1990,gdp-per-capita-ppp,20.6147
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2005,gdp-per-capita-ppp,26.6396
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2010,gdp-per-capita-ppp,26.7578
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2015,gdp-per-capita-ppp,28.2862
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2021,gdp-per-capita-ppp,28.7777
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2025,gdp-per-capita-ppp,31.0696
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2030,gdp-per-capita-ppp,33.4344
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2035,gdp-per-capita-ppp,37.2174
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2040,gdp-per-capita-ppp,42.4953
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2045,gdp-per-capita-ppp,48.5546
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2050,gdp-per-capita-ppp,54.5108
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2055,gdp-per-capita-ppp,60.6398
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2060,gdp-per-capita-ppp,67.1311
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2065,gdp-per-capita-ppp,74.2139
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2070,gdp-per-capita-ppp,81.7441
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2075,gdp-per-capita-ppp,89.5546
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2080,gdp-per-capita-ppp,97.639
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2085,gdp-per-capita-ppp,106.106
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2090,gdp-per-capita-ppp,115.117
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2095,gdp-per-capita-ppp,124.67
+thous 1990$ percap,GCAM_SSP5_2p6,Canada,2100,gdp-per-capita-ppp,134.669
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,1975,gdp-per-capita-ppp,3.35654
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,1990,gdp-per-capita-ppp,3.84187
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2005,gdp-per-capita-ppp,4.73424
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2010,gdp-per-capita-ppp,5.43505
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2015,gdp-per-capita-ppp,6.01532
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2021,gdp-per-capita-ppp,6.13255
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2025,gdp-per-capita-ppp,6.9758
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2030,gdp-per-capita-ppp,8.15833
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2035,gdp-per-capita-ppp,9.91032
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2040,gdp-per-capita-ppp,12.365
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2045,gdp-per-capita-ppp,15.4735
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2050,gdp-per-capita-ppp,19.0431
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2055,gdp-per-capita-ppp,23.1297
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2060,gdp-per-capita-ppp,27.8782
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2065,gdp-per-capita-ppp,33.3792
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2070,gdp-per-capita-ppp,39.5881
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2075,gdp-per-capita-ppp,46.5303
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2080,gdp-per-capita-ppp,54.1652
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2085,gdp-per-capita-ppp,62.5175
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2090,gdp-per-capita-ppp,71.6723
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2095,gdp-per-capita-ppp,81.6896
+thous 1990$ percap,GCAM_SSP5_2p6,Central America and Caribbean,2100,gdp-per-capita-ppp,92.6059
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,1975,gdp-per-capita-ppp,2.87051
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,1990,gdp-per-capita-ppp,8.65916
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2005,gdp-per-capita-ppp,4.23675
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2010,gdp-per-capita-ppp,6.01371
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2015,gdp-per-capita-ppp,7.14358
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2021,gdp-per-capita-ppp,7.71317
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2025,gdp-per-capita-ppp,8.68546
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2030,gdp-per-capita-ppp,10.0476
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2035,gdp-per-capita-ppp,12.0404
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2040,gdp-per-capita-ppp,14.5144
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2045,gdp-per-capita-ppp,17.1886
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2050,gdp-per-capita-ppp,19.8676
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2055,gdp-per-capita-ppp,22.7515
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2060,gdp-per-capita-ppp,26.0771
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2065,gdp-per-capita-ppp,29.9045
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2070,gdp-per-capita-ppp,34.1818
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2075,gdp-per-capita-ppp,38.8746
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2080,gdp-per-capita-ppp,44.0617
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2085,gdp-per-capita-ppp,49.851
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2090,gdp-per-capita-ppp,56.3334
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2095,gdp-per-capita-ppp,63.552
+thous 1990$ percap,GCAM_SSP5_2p6,Central Asia,2100,gdp-per-capita-ppp,71.5636
+thous 1990$ percap,GCAM_SSP5_2p6,China,1975,gdp-per-capita-ppp,0.352694
+thous 1990$ percap,GCAM_SSP5_2p6,China,1990,gdp-per-capita-ppp,0.930968
+thous 1990$ percap,GCAM_SSP5_2p6,China,2005,gdp-per-capita-ppp,3.31137
+thous 1990$ percap,GCAM_SSP5_2p6,China,2010,gdp-per-capita-ppp,5.40177
+thous 1990$ percap,GCAM_SSP5_2p6,China,2015,gdp-per-capita-ppp,7.58822
+thous 1990$ percap,GCAM_SSP5_2p6,China,2021,gdp-per-capita-ppp,10.533
+thous 1990$ percap,GCAM_SSP5_2p6,China,2025,gdp-per-capita-ppp,12.4801
+thous 1990$ percap,GCAM_SSP5_2p6,China,2030,gdp-per-capita-ppp,15.1651
+thous 1990$ percap,GCAM_SSP5_2p6,China,2035,gdp-per-capita-ppp,18.3994
+thous 1990$ percap,GCAM_SSP5_2p6,China,2040,gdp-per-capita-ppp,22.0282
+thous 1990$ percap,GCAM_SSP5_2p6,China,2045,gdp-per-capita-ppp,26.2188
+thous 1990$ percap,GCAM_SSP5_2p6,China,2050,gdp-per-capita-ppp,30.5903
+thous 1990$ percap,GCAM_SSP5_2p6,China,2055,gdp-per-capita-ppp,35.1202
+thous 1990$ percap,GCAM_SSP5_2p6,China,2060,gdp-per-capita-ppp,40.1931
+thous 1990$ percap,GCAM_SSP5_2p6,China,2065,gdp-per-capita-ppp,45.8473
+thous 1990$ percap,GCAM_SSP5_2p6,China,2070,gdp-per-capita-ppp,51.7
+thous 1990$ percap,GCAM_SSP5_2p6,China,2075,gdp-per-capita-ppp,57.5995
+thous 1990$ percap,GCAM_SSP5_2p6,China,2080,gdp-per-capita-ppp,63.6485
+thous 1990$ percap,GCAM_SSP5_2p6,China,2085,gdp-per-capita-ppp,69.9436
+thous 1990$ percap,GCAM_SSP5_2p6,China,2090,gdp-per-capita-ppp,76.5063
+thous 1990$ percap,GCAM_SSP5_2p6,China,2095,gdp-per-capita-ppp,83.2353
+thous 1990$ percap,GCAM_SSP5_2p6,China,2100,gdp-per-capita-ppp,90.0277
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,1975,gdp-per-capita-ppp,3.75627
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,1990,gdp-per-capita-ppp,4.89422
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2005,gdp-per-capita-ppp,5.86373
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2010,gdp-per-capita-ppp,6.86864
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2015,gdp-per-capita-ppp,8.21196
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2021,gdp-per-capita-ppp,8.46926
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2025,gdp-per-capita-ppp,9.71749
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2030,gdp-per-capita-ppp,10.9797
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2035,gdp-per-capita-ppp,13.2966
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2040,gdp-per-capita-ppp,16.8736
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2045,gdp-per-capita-ppp,21.5256
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2050,gdp-per-capita-ppp,26.7366
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2055,gdp-per-capita-ppp,32.4267
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2060,gdp-per-capita-ppp,38.6692
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2065,gdp-per-capita-ppp,45.5319
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2070,gdp-per-capita-ppp,52.9709
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2075,gdp-per-capita-ppp,60.9201
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2080,gdp-per-capita-ppp,69.2549
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2085,gdp-per-capita-ppp,77.9498
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2090,gdp-per-capita-ppp,87.0227
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2095,gdp-per-capita-ppp,96.4561
+thous 1990$ percap,GCAM_SSP5_2p6,Colombia,2100,gdp-per-capita-ppp,106.182
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,1975,gdp-per-capita-ppp,6.95452
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,1990,gdp-per-capita-ppp,9.57766
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2005,gdp-per-capita-ppp,12.1926
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2010,gdp-per-capita-ppp,14.2575
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2015,gdp-per-capita-ppp,16.2752
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2021,gdp-per-capita-ppp,20.0338
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2025,gdp-per-capita-ppp,22.3661
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2030,gdp-per-capita-ppp,26.3521
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2035,gdp-per-capita-ppp,30.9335
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2040,gdp-per-capita-ppp,35.9591
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2045,gdp-per-capita-ppp,40.689
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2050,gdp-per-capita-ppp,44.9324
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2055,gdp-per-capita-ppp,49.0784
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2060,gdp-per-capita-ppp,53.4669
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2065,gdp-per-capita-ppp,58.2339
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2070,gdp-per-capita-ppp,63.2502
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2075,gdp-per-capita-ppp,68.4031
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2080,gdp-per-capita-ppp,73.6266
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2085,gdp-per-capita-ppp,78.9393
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2090,gdp-per-capita-ppp,84.4033
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2095,gdp-per-capita-ppp,90.0566
+thous 1990$ percap,GCAM_SSP5_2p6,EU-12,2100,gdp-per-capita-ppp,95.8789
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,1975,gdp-per-capita-ppp,13.7028
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,1990,gdp-per-capita-ppp,19.6155
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2005,gdp-per-capita-ppp,25.2441
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2010,gdp-per-capita-ppp,25.5012
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2015,gdp-per-capita-ppp,26.4466
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2021,gdp-per-capita-ppp,27.9253
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2025,gdp-per-capita-ppp,30.3751
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2030,gdp-per-capita-ppp,32.3876
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2035,gdp-per-capita-ppp,35.3142
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2040,gdp-per-capita-ppp,39.4851
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2045,gdp-per-capita-ppp,44.5164
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2050,gdp-per-capita-ppp,49.7066
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2055,gdp-per-capita-ppp,55.174
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2060,gdp-per-capita-ppp,61.098
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2065,gdp-per-capita-ppp,67.5313
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2070,gdp-per-capita-ppp,74.2289
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2075,gdp-per-capita-ppp,81.0646
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2080,gdp-per-capita-ppp,88.0123
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2085,gdp-per-capita-ppp,95.1437
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2090,gdp-per-capita-ppp,102.53
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2095,gdp-per-capita-ppp,110.154
+thous 1990$ percap,GCAM_SSP5_2p6,EU-15,2100,gdp-per-capita-ppp,117.932
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,1975,gdp-per-capita-ppp,5.11456
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,1990,gdp-per-capita-ppp,8.24163
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2005,gdp-per-capita-ppp,9.41561
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2010,gdp-per-capita-ppp,10.7429
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2015,gdp-per-capita-ppp,13.1784
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2021,gdp-per-capita-ppp,16.148
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2025,gdp-per-capita-ppp,18.6335
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2030,gdp-per-capita-ppp,22.1264
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2035,gdp-per-capita-ppp,26.4334
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2040,gdp-per-capita-ppp,31.1077
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2045,gdp-per-capita-ppp,35.769
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2050,gdp-per-capita-ppp,40.124
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2055,gdp-per-capita-ppp,44.5216
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2060,gdp-per-capita-ppp,49.2447
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2065,gdp-per-capita-ppp,54.3
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2070,gdp-per-capita-ppp,59.5627
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2075,gdp-per-capita-ppp,65.0388
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2080,gdp-per-capita-ppp,70.7351
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2085,gdp-per-capita-ppp,76.7369
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2090,gdp-per-capita-ppp,83.1351
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2095,gdp-per-capita-ppp,89.978
+thous 1990$ percap,GCAM_SSP5_2p6,Europe_Non_EU,2100,gdp-per-capita-ppp,97.2884
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,1975,gdp-per-capita-ppp,22.0945
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,1990,gdp-per-capita-ppp,29.8858
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2005,gdp-per-capita-ppp,36.4393
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2010,gdp-per-capita-ppp,37.6956
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2015,gdp-per-capita-ppp,38.8368
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2021,gdp-per-capita-ppp,40.7987
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2025,gdp-per-capita-ppp,43.4732
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2030,gdp-per-capita-ppp,45.1007
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2035,gdp-per-capita-ppp,47.8497
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2040,gdp-per-capita-ppp,51.7167
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2045,gdp-per-capita-ppp,56.2463
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2050,gdp-per-capita-ppp,60.7764
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2055,gdp-per-capita-ppp,65.5728
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2060,gdp-per-capita-ppp,70.9341
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2065,gdp-per-capita-ppp,76.9982
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2070,gdp-per-capita-ppp,83.4615
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2075,gdp-per-capita-ppp,90.1614
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2080,gdp-per-capita-ppp,97.095
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2085,gdp-per-capita-ppp,104.302
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2090,gdp-per-capita-ppp,111.832
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2095,gdp-per-capita-ppp,119.561
+thous 1990$ percap,GCAM_SSP5_2p6,European Free Trade Association,2100,gdp-per-capita-ppp,127.405
+thous 1990$ percap,GCAM_SSP5_2p6,India,1975,gdp-per-capita-ppp,0.752553
+thous 1990$ percap,GCAM_SSP5_2p6,India,1990,gdp-per-capita-ppp,1.07919
+thous 1990$ percap,GCAM_SSP5_2p6,India,2005,gdp-per-capita-ppp,1.91364
+thous 1990$ percap,GCAM_SSP5_2p6,India,2010,gdp-per-capita-ppp,2.49969
+thous 1990$ percap,GCAM_SSP5_2p6,India,2015,gdp-per-capita-ppp,3.21075
+thous 1990$ percap,GCAM_SSP5_2p6,India,2021,gdp-per-capita-ppp,3.96142
+thous 1990$ percap,GCAM_SSP5_2p6,India,2025,gdp-per-capita-ppp,4.91581
+thous 1990$ percap,GCAM_SSP5_2p6,India,2030,gdp-per-capita-ppp,6.35654
+thous 1990$ percap,GCAM_SSP5_2p6,India,2035,gdp-per-capita-ppp,8.24851
+thous 1990$ percap,GCAM_SSP5_2p6,India,2040,gdp-per-capita-ppp,10.7447
+thous 1990$ percap,GCAM_SSP5_2p6,India,2045,gdp-per-capita-ppp,13.7405
+thous 1990$ percap,GCAM_SSP5_2p6,India,2050,gdp-per-capita-ppp,16.9999
+thous 1990$ percap,GCAM_SSP5_2p6,India,2055,gdp-per-capita-ppp,20.5784
+thous 1990$ percap,GCAM_SSP5_2p6,India,2060,gdp-per-capita-ppp,24.612
+thous 1990$ percap,GCAM_SSP5_2p6,India,2065,gdp-per-capita-ppp,29.1679
+thous 1990$ percap,GCAM_SSP5_2p6,India,2070,gdp-per-capita-ppp,34.1524
+thous 1990$ percap,GCAM_SSP5_2p6,India,2075,gdp-per-capita-ppp,39.5795
+thous 1990$ percap,GCAM_SSP5_2p6,India,2080,gdp-per-capita-ppp,45.3752
+thous 1990$ percap,GCAM_SSP5_2p6,India,2085,gdp-per-capita-ppp,51.5361
+thous 1990$ percap,GCAM_SSP5_2p6,India,2090,gdp-per-capita-ppp,58.0879
+thous 1990$ percap,GCAM_SSP5_2p6,India,2095,gdp-per-capita-ppp,65.0513
+thous 1990$ percap,GCAM_SSP5_2p6,India,2100,gdp-per-capita-ppp,72.4404
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,1975,gdp-per-capita-ppp,1.39652
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,1990,gdp-per-capita-ppp,2.70662
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2005,gdp-per-capita-ppp,4.10417
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2010,gdp-per-capita-ppp,5.08724
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2015,gdp-per-capita-ppp,6.26987
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2021,gdp-per-capita-ppp,7.34621
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2025,gdp-per-capita-ppp,8.61802
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2030,gdp-per-capita-ppp,10.4832
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2035,gdp-per-capita-ppp,12.8873
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2040,gdp-per-capita-ppp,16.0022
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2045,gdp-per-capita-ppp,19.5189
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2050,gdp-per-capita-ppp,23.035
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2055,gdp-per-capita-ppp,26.7187
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2060,gdp-per-capita-ppp,30.7007
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2065,gdp-per-capita-ppp,34.9984
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2070,gdp-per-capita-ppp,39.5948
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2075,gdp-per-capita-ppp,44.4667
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2080,gdp-per-capita-ppp,49.5781
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2085,gdp-per-capita-ppp,54.9335
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2090,gdp-per-capita-ppp,60.5347
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2095,gdp-per-capita-ppp,66.3822
+thous 1990$ percap,GCAM_SSP5_2p6,Indonesia,2100,gdp-per-capita-ppp,72.4632
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,1975,gdp-per-capita-ppp,11.3597
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,1990,gdp-per-capita-ppp,19.9311
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2005,gdp-per-capita-ppp,23.1747
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2010,gdp-per-capita-ppp,23.0635
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2015,gdp-per-capita-ppp,24.4621
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2021,gdp-per-capita-ppp,25.0796
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2025,gdp-per-capita-ppp,26.9177
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2030,gdp-per-capita-ppp,28.7123
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2035,gdp-per-capita-ppp,31.8851
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2040,gdp-per-capita-ppp,36.2605
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2045,gdp-per-capita-ppp,41.5363
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2050,gdp-per-capita-ppp,46.9111
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2055,gdp-per-capita-ppp,52.272
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2060,gdp-per-capita-ppp,57.7472
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2065,gdp-per-capita-ppp,63.5349
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2070,gdp-per-capita-ppp,69.666
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2075,gdp-per-capita-ppp,76.1265
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2080,gdp-per-capita-ppp,82.8634
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2085,gdp-per-capita-ppp,89.8192
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2090,gdp-per-capita-ppp,96.948
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2095,gdp-per-capita-ppp,104.231
+thous 1990$ percap,GCAM_SSP5_2p6,Japan,2100,gdp-per-capita-ppp,111.72
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,1975,gdp-per-capita-ppp,8.20125
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,1990,gdp-per-capita-ppp,9.7234
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2005,gdp-per-capita-ppp,11.4526
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2010,gdp-per-capita-ppp,11.399
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2015,gdp-per-capita-ppp,12.1421
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2021,gdp-per-capita-ppp,11.7317
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2025,gdp-per-capita-ppp,12.8717
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2030,gdp-per-capita-ppp,14.3556
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2035,gdp-per-capita-ppp,16.6647
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2040,gdp-per-capita-ppp,19.9329
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2045,gdp-per-capita-ppp,23.9966
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2050,gdp-per-capita-ppp,28.3949
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2055,gdp-per-capita-ppp,33.0641
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2060,gdp-per-capita-ppp,38.041
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2065,gdp-per-capita-ppp,43.3629
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2070,gdp-per-capita-ppp,48.9809
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2075,gdp-per-capita-ppp,54.7666
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2080,gdp-per-capita-ppp,60.5886
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2085,gdp-per-capita-ppp,66.4037
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2090,gdp-per-capita-ppp,72.1866
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2095,gdp-per-capita-ppp,77.8827
+thous 1990$ percap,GCAM_SSP5_2p6,Mexico,2100,gdp-per-capita-ppp,83.4824
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,1975,gdp-per-capita-ppp,10.9086
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,1990,gdp-per-capita-ppp,8.05941
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2005,gdp-per-capita-ppp,10.4396
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2010,gdp-per-capita-ppp,11.235900000000001
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2015,gdp-per-capita-ppp,12.2974
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2021,gdp-per-capita-ppp,12.0632
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2025,gdp-per-capita-ppp,13.3191
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2030,gdp-per-capita-ppp,14.8546
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2035,gdp-per-capita-ppp,16.9286
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2040,gdp-per-capita-ppp,19.6015
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2045,gdp-per-capita-ppp,22.5744
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2050,gdp-per-capita-ppp,25.6326
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2055,gdp-per-capita-ppp,28.9223
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2060,gdp-per-capita-ppp,32.6373
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2065,gdp-per-capita-ppp,36.8488
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2070,gdp-per-capita-ppp,41.4489
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2075,gdp-per-capita-ppp,46.3994
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2080,gdp-per-capita-ppp,51.7056
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2085,gdp-per-capita-ppp,57.4063
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2090,gdp-per-capita-ppp,63.5703
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2095,gdp-per-capita-ppp,70.2516
+thous 1990$ percap,GCAM_SSP5_2p6,Middle East,2100,gdp-per-capita-ppp,77.5345
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,1975,gdp-per-capita-ppp,1.14066
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,1990,gdp-per-capita-ppp,1.63914
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2005,gdp-per-capita-ppp,2.03723
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2010,gdp-per-capita-ppp,2.26542
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2015,gdp-per-capita-ppp,2.69631
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2021,gdp-per-capita-ppp,3.13563
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2025,gdp-per-capita-ppp,3.29799
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2030,gdp-per-capita-ppp,3.88814
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2035,gdp-per-capita-ppp,4.789
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2040,gdp-per-capita-ppp,6.26052
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2045,gdp-per-capita-ppp,8.3994
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2050,gdp-per-capita-ppp,11.097
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2055,gdp-per-capita-ppp,14.3893
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2060,gdp-per-capita-ppp,18.4061
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2065,gdp-per-capita-ppp,23.2821
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2070,gdp-per-capita-ppp,28.9879
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2075,gdp-per-capita-ppp,35.5895
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2080,gdp-per-capita-ppp,43.0973
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2085,gdp-per-capita-ppp,51.5453
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2090,gdp-per-capita-ppp,61.039
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2095,gdp-per-capita-ppp,71.6616
+thous 1990$ percap,GCAM_SSP5_2p6,Pakistan,2100,gdp-per-capita-ppp,83.5183
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,1975,gdp-per-capita-ppp,7.08082
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,1990,gdp-per-capita-ppp,12.8733
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2005,gdp-per-capita-ppp,11.7343
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2010,gdp-per-capita-ppp,14.0194
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2015,gdp-per-capita-ppp,15.086
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2021,gdp-per-capita-ppp,16.5759
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2025,gdp-per-capita-ppp,16.8218
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2030,gdp-per-capita-ppp,18.1906
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2035,gdp-per-capita-ppp,20.4903
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2040,gdp-per-capita-ppp,23.4652
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2045,gdp-per-capita-ppp,26.9984
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2050,gdp-per-capita-ppp,30.7537
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2055,gdp-per-capita-ppp,35.0062
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2060,gdp-per-capita-ppp,40.0403
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2065,gdp-per-capita-ppp,45.8156
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2070,gdp-per-capita-ppp,52.2926
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2075,gdp-per-capita-ppp,59.3916
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2080,gdp-per-capita-ppp,67.1467
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2085,gdp-per-capita-ppp,75.6888
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2090,gdp-per-capita-ppp,85.1716
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2095,gdp-per-capita-ppp,95.6662
+thous 1990$ percap,GCAM_SSP5_2p6,Russia,2100,gdp-per-capita-ppp,107.182
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,1975,gdp-per-capita-ppp,6.51488
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,1990,gdp-per-capita-ppp,5.69728
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2005,gdp-per-capita-ppp,7.25612
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2010,gdp-per-capita-ppp,8.00056
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2015,gdp-per-capita-ppp,8.24868
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2021,gdp-per-capita-ppp,7.92244
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2025,gdp-per-capita-ppp,8.12317
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2030,gdp-per-capita-ppp,8.46752
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2035,gdp-per-capita-ppp,9.57269
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2040,gdp-per-capita-ppp,11.4624
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2045,gdp-per-capita-ppp,14.1068
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2050,gdp-per-capita-ppp,17.3372
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2055,gdp-per-capita-ppp,21.1782
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2060,gdp-per-capita-ppp,25.7456
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2065,gdp-per-capita-ppp,31.0993
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2070,gdp-per-capita-ppp,37.2478
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2075,gdp-per-capita-ppp,44.1974
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2080,gdp-per-capita-ppp,52.0288
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2085,gdp-per-capita-ppp,60.8211
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2090,gdp-per-capita-ppp,70.6332
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2095,gdp-per-capita-ppp,81.5065
+thous 1990$ percap,GCAM_SSP5_2p6,South Africa,2100,gdp-per-capita-ppp,93.4946
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,1975,gdp-per-capita-ppp,12.0272
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,1990,gdp-per-capita-ppp,10.2615
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2005,gdp-per-capita-ppp,10.7287
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2010,gdp-per-capita-ppp,11.9977
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2015,gdp-per-capita-ppp,11.3813
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2021,gdp-per-capita-ppp,3.79174
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2025,gdp-per-capita-ppp,5.89638
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2030,gdp-per-capita-ppp,8.08702
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2035,gdp-per-capita-ppp,11.0158
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2040,gdp-per-capita-ppp,14.0434
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2045,gdp-per-capita-ppp,16.3552
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2050,gdp-per-capita-ppp,18.1791
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2055,gdp-per-capita-ppp,20.0154
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2060,gdp-per-capita-ppp,22.1533
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2065,gdp-per-capita-ppp,24.7147
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2070,gdp-per-capita-ppp,27.6749
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2075,gdp-per-capita-ppp,30.9906
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2080,gdp-per-capita-ppp,34.618
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2085,gdp-per-capita-ppp,38.5519
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2090,gdp-per-capita-ppp,42.8032
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2095,gdp-per-capita-ppp,47.3744
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Northern,2100,gdp-per-capita-ppp,52.2718
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,1975,gdp-per-capita-ppp,3.98071
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,1990,gdp-per-capita-ppp,4.12039
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2005,gdp-per-capita-ppp,6.05469
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2010,gdp-per-capita-ppp,7.24126
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2015,gdp-per-capita-ppp,8.45678
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2021,gdp-per-capita-ppp,8.57022
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2025,gdp-per-capita-ppp,9.21476
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2030,gdp-per-capita-ppp,10.0805
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2035,gdp-per-capita-ppp,11.5839
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2040,gdp-per-capita-ppp,13.8919
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2045,gdp-per-capita-ppp,16.9159
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2050,gdp-per-capita-ppp,20.3393
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2055,gdp-per-capita-ppp,24.1382
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2060,gdp-per-capita-ppp,28.4127
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2065,gdp-per-capita-ppp,33.2483
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2070,gdp-per-capita-ppp,38.613
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2075,gdp-per-capita-ppp,44.4678
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2080,gdp-per-capita-ppp,50.7806
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2085,gdp-per-capita-ppp,57.572
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2090,gdp-per-capita-ppp,64.8685
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2095,gdp-per-capita-ppp,72.6902
+thous 1990$ percap,GCAM_SSP5_2p6,South America_Southern,2100,gdp-per-capita-ppp,81.0678
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,1975,gdp-per-capita-ppp,0.872056
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,1990,gdp-per-capita-ppp,1.09594
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2005,gdp-per-capita-ppp,1.59594
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2010,gdp-per-capita-ppp,2.14691
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2015,gdp-per-capita-ppp,2.86199
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2021,gdp-per-capita-ppp,3.62897
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2025,gdp-per-capita-ppp,4.08201
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2030,gdp-per-capita-ppp,5.36605
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2035,gdp-per-capita-ppp,7.25343
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2040,gdp-per-capita-ppp,9.80711
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2045,gdp-per-capita-ppp,12.9012
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2050,gdp-per-capita-ppp,16.2285
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2055,gdp-per-capita-ppp,19.8391
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2060,gdp-per-capita-ppp,23.9151
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2065,gdp-per-capita-ppp,28.5877
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2070,gdp-per-capita-ppp,33.8143
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2075,gdp-per-capita-ppp,39.6695
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2080,gdp-per-capita-ppp,46.1025
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2085,gdp-per-capita-ppp,53.1217
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2090,gdp-per-capita-ppp,60.8196
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2095,gdp-per-capita-ppp,69.2968
+thous 1990$ percap,GCAM_SSP5_2p6,South Asia,2100,gdp-per-capita-ppp,78.6139
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,1975,gdp-per-capita-ppp,2.31423
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,1990,gdp-per-capita-ppp,7.3814
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2005,gdp-per-capita-ppp,17.2967
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2010,gdp-per-capita-ppp,20.958
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2015,gdp-per-capita-ppp,23.3157
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2021,gdp-per-capita-ppp,26.5464
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2025,gdp-per-capita-ppp,29.1678
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2030,gdp-per-capita-ppp,32.4845
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2035,gdp-per-capita-ppp,36.3099
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2040,gdp-per-capita-ppp,40.892
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2045,gdp-per-capita-ppp,45.8434
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2050,gdp-per-capita-ppp,50.4279
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2055,gdp-per-capita-ppp,54.9086
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2060,gdp-per-capita-ppp,59.5167
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2065,gdp-per-capita-ppp,64.4239
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2070,gdp-per-capita-ppp,69.413
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2075,gdp-per-capita-ppp,74.3466
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2080,gdp-per-capita-ppp,79.12
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2085,gdp-per-capita-ppp,83.7162
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2090,gdp-per-capita-ppp,88.226
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2095,gdp-per-capita-ppp,92.7437
+thous 1990$ percap,GCAM_SSP5_2p6,South Korea,2100,gdp-per-capita-ppp,97.2372
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,1975,gdp-per-capita-ppp,1.65486
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,1990,gdp-per-capita-ppp,2.68033
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2005,gdp-per-capita-ppp,4.40444
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2010,gdp-per-capita-ppp,5.43449
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2015,gdp-per-capita-ppp,6.45698
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2021,gdp-per-capita-ppp,7.25397
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2025,gdp-per-capita-ppp,8.31814
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2030,gdp-per-capita-ppp,10.2136
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2035,gdp-per-capita-ppp,12.801
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2040,gdp-per-capita-ppp,15.8316
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2045,gdp-per-capita-ppp,19.0759
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2050,gdp-per-capita-ppp,22.3216
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2055,gdp-per-capita-ppp,25.7168
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2060,gdp-per-capita-ppp,29.4669
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2065,gdp-per-capita-ppp,33.6827
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2070,gdp-per-capita-ppp,38.3223
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2075,gdp-per-capita-ppp,43.3516
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2080,gdp-per-capita-ppp,48.7724
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2085,gdp-per-capita-ppp,54.657
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2090,gdp-per-capita-ppp,61.0811
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2095,gdp-per-capita-ppp,68.1227
+thous 1990$ percap,GCAM_SSP5_2p6,Southeast Asia,2100,gdp-per-capita-ppp,75.8239
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,1975,gdp-per-capita-ppp,1.15019
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,1990,gdp-per-capita-ppp,9.67747
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2005,gdp-per-capita-ppp,19.8367
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2010,gdp-per-capita-ppp,22.8837
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2015,gdp-per-capita-ppp,27.2513
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2021,gdp-per-capita-ppp,33.0488
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2025,gdp-per-capita-ppp,38.463
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2030,gdp-per-capita-ppp,44.2749
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2035,gdp-per-capita-ppp,49.3632
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2040,gdp-per-capita-ppp,52.4909
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2045,gdp-per-capita-ppp,54.7227
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2050,gdp-per-capita-ppp,57.2106
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2055,gdp-per-capita-ppp,60.0916
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2060,gdp-per-capita-ppp,63.296
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2065,gdp-per-capita-ppp,66.7113
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2070,gdp-per-capita-ppp,70.3933
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2075,gdp-per-capita-ppp,74.4367
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2080,gdp-per-capita-ppp,78.7582
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2085,gdp-per-capita-ppp,83.2552
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2090,gdp-per-capita-ppp,87.8029
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2095,gdp-per-capita-ppp,92.3599
+thous 1990$ percap,GCAM_SSP5_2p6,Taiwan,2100,gdp-per-capita-ppp,96.9811
+thous 1990$ percap,GCAM_SSP5_2p6,USA,1975,gdp-per-capita-ppp,16.8827
+thous 1990$ percap,GCAM_SSP5_2p6,USA,1990,gdp-per-capita-ppp,23.8646
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2005,gdp-per-capita-ppp,31.7662
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2010,gdp-per-capita-ppp,31.8249
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2015,gdp-per-capita-ppp,34.1639
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2021,gdp-per-capita-ppp,37.4699
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2025,gdp-per-capita-ppp,40.193600000000004
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2030,gdp-per-capita-ppp,42.8847
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2035,gdp-per-capita-ppp,46.439
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2040,gdp-per-capita-ppp,50.8666
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2045,gdp-per-capita-ppp,55.7055
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2050,gdp-per-capita-ppp,60.4128
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2055,gdp-per-capita-ppp,65.3458
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2060,gdp-per-capita-ppp,70.7147
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2065,gdp-per-capita-ppp,76.637200000000007
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2070,gdp-per-capita-ppp,82.9618
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2075,gdp-per-capita-ppp,89.6685
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2080,gdp-per-capita-ppp,96.8317
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2085,gdp-per-capita-ppp,104.553
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2090,gdp-per-capita-ppp,112.903
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2095,gdp-per-capita-ppp,121.856
+thous 1990$ percap,GCAM_SSP5_2p6,USA,2100,gdp-per-capita-ppp,131.413
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,1975,gdp-per-capita-ppp,4.53492
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,1990,gdp-per-capita-ppp,18.0031
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2005,gdp-per-capita-ppp,6.45721
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2010,gdp-per-capita-ppp,6.71592
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2015,gdp-per-capita-ppp,6.07784
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2021,gdp-per-capita-ppp,7.00279
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2025,gdp-per-capita-ppp,5.18512
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2030,gdp-per-capita-ppp,6.37833
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2035,gdp-per-capita-ppp,8.31841
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2040,gdp-per-capita-ppp,11.0108
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2045,gdp-per-capita-ppp,14.0599
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2050,gdp-per-capita-ppp,17.0802
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2055,gdp-per-capita-ppp,20.1965
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2060,gdp-per-capita-ppp,23.5861
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2065,gdp-per-capita-ppp,27.3052
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2070,gdp-per-capita-ppp,31.3801
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2075,gdp-per-capita-ppp,35.8069
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2080,gdp-per-capita-ppp,40.6274
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2085,gdp-per-capita-ppp,45.9379
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2090,gdp-per-capita-ppp,51.8241
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2095,gdp-per-capita-ppp,58.3412
+thous 1990$ percap,GCAM_SSP5_2p6,Ukraine,2100,gdp-per-capita-ppp,65.5543

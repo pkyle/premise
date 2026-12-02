@@ -1,0 +1,705 @@
+Units,scenario,region,sector,subsector,technology,year,value
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,1975,1.41354
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,1990,2.20774
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2005,4.86341
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2010,8.65202
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2015,18.0697
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2021,22.409300000000002
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2025,25.18737
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2030,33.97213
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2035,46.16136
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2040,62.34713000000001
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2045,85.19630000000001
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2050,112.86664399999998
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2055,139.439651
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2060,163.5018891
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2065,185.87760799999998
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2070,205.456572
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2075,221.969852
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2080,235.802911
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2085,246.772532
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2090,254.972723
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2095,260.766239
+Mt,GCAM_SSP1,Africa_Eastern,cement,cement,cement,2100,264.30240499999996
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,1975,7.8708
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,1990,32.7027
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2005,66.6668
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2010,97.67
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2015,102.817
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2021,103.262
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2025,103.147929
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2030,113.51270500000001
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2035,122.336946
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2040,129.417047
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2045,138.298161
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2050,146.562408
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2055,153.17359150000001
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2060,158.50848127
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2065,162.32367100000002
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2070,164.523905
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2075,165.570984
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2080,165.452164
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2085,164.62767000000002
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2090,163.61016700000002
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2095,162.12224700000002
+Mt,GCAM_SSP1,Africa_Northern,cement,cement,cement,2100,159.98931400000004
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,1975,2.41942
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,1990,2.115
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2005,4.23877
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2010,6.93535
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2015,14.0811
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2021,17.6523
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2025,19.43255
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2030,25.780489999999997
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2035,34.78446
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2040,46.4838
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2045,61.558964
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2050,76.653184
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2055,90.55681859999999
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2060,103.9497595
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2065,116.2839464
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2070,127.26565299999999
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2075,137.109674
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2080,145.478669
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2085,152.230741
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2090,157.42106399999997
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2095,161.09329200000002
+Mt,GCAM_SSP1,Africa_Southern,cement,cement,cement,2100,163.0855
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,1975,2.7425
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,1990,6.37187
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2005,9.35017
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2010,18.5099
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2015,33.5368
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2021,53.1918
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2025,57.70327
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2030,72.41106
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2035,95.38275
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2040,125.58617
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2045,167.18035
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2050,212.061889
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2055,255.412211
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2060,298.9052644
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2065,341.16410099999996
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2070,380.04954
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2075,415.663233
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2080,447.21146799999997
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2085,474.132397
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2090,496.408097
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2095,514.094029
+Mt,GCAM_SSP1,Africa_Western,cement,cement,cement,2100,526.97401
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,1975,5.46295
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,1990,3.61526
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2005,7.59451
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2010,10.4231
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2015,12.1926
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2021,12.1169
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2025,12.40931
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2030,13.670683
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2035,14.890576
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2040,15.909217000000002
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2045,16.944644
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2050,17.8402491
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2055,18.6030416
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2060,19.35812258
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2065,20.0211057
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2070,20.4884669
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2075,20.7760743
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2080,20.873305499999997
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2085,20.863120000000002
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2090,20.784324400000003
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2095,20.6094801
+Mt,GCAM_SSP1,Argentina,cement,cement,cement,2100,20.2758238
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,1975,6.09883
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,1990,7.9412
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2005,9.59453
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2010,9.4
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2015,10.7052
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2021,10.572
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2025,10.4526
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2030,11.53658
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2035,12.38249
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2040,13.09147
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2045,13.91449
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2050,14.707160000000002
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2055,15.493772
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2060,16.2346716
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2065,16.916933699999998
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2070,17.490782099999997
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2075,17.9644585
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2080,18.3557456
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2085,18.613404799999998
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2090,18.7016165
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2095,18.6352806
+Mt,GCAM_SSP1,Australia_NZ,cement,cement,cement,2100,18.4459115
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,1975,16.7375
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,1990,25.8484
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2005,38.705
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2010,59.117
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2015,66.4886
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2021,65.8835
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2025,61.3905
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2030,66.08823
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2035,70.47813
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2040,74.03188
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2045,77.73003
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2050,81.09285
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2055,84.03278399999999
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2060,86.406624
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2065,88.0149174
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2070,88.68312800000001
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2075,88.545856
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2080,87.641969
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2085,86.12202300000001
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2090,84.17041
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2095,81.911855
+Mt,GCAM_SSP1,Brazil,cement,cement,cement,2100,79.268617
+Mt,GCAM_SSP1,Canada,cement,cement,cement,1975,9.96281
+Mt,GCAM_SSP1,Canada,cement,cement,cement,1990,11.7
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2005,14.7833
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2010,12.431
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2015,12.167
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2021,14.3271
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2025,14.515238
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2030,15.568764999999999
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2035,16.732819999999997
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2040,17.489582000000002
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2045,18.260021000000002
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2050,18.8857741
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2055,19.485017
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2060,20.13903239
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2065,20.8011079
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2070,21.3567847
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2075,21.7538907
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2080,22.1268536
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2085,22.3959868
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2090,22.471721300000002
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2095,22.334572200000004
+Mt,GCAM_SSP1,Canada,cement,cement,cement,2100,21.9921595
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,1975,5.66848
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,1990,9.4524
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2005,15.1314
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2010,17.0005
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2015,19.381
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2021,18.2297
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2025,20.30293
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2030,23.79238
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2035,27.04305
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2040,29.94661
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2045,32.71458
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2050,35.06349
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2055,37.061335
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2060,38.7584905
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2065,40.1808058
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2070,41.218257200000004
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2075,41.92023450000001
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2080,42.235964
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2085,42.1984097
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2090,41.848886500000006
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2095,41.2772621
+Mt,GCAM_SSP1,Central America and Caribbean,cement,cement,cement,2100,40.474758
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,1975,21.3804
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,1990,18.5711
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2005,10.8893
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2010,15.4821
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2015,28.6123
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2021,43.0221
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2025,41.7192
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2030,45.63202
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2035,49.00614
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2040,51.48489
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2045,54.5771
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2050,57.40356
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2055,59.52753399999999
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2060,60.883759
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2065,61.564837499999996
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2070,61.8454216
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2075,62.001069
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2080,61.800225
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2085,61.311598000000004
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2090,60.60766
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2095,59.73230699999999
+Mt,GCAM_SSP1,Central Asia,cement,cement,cement,2100,58.74821
+Mt,GCAM_SSP1,China,cement,cement,cement,1975,46.8337
+Mt,GCAM_SSP1,China,cement,cement,cement,1990,211.52
+Mt,GCAM_SSP1,China,cement,cement,cement,2005,1068.85
+Mt,GCAM_SSP1,China,cement,cement,cement,2010,1883.37
+Mt,GCAM_SSP1,China,cement,cement,cement,2015,2333.2
+Mt,GCAM_SSP1,China,cement,cement,cement,2021,2378.74
+Mt,GCAM_SSP1,China,cement,cement,cement,2025,2117.49
+Mt,GCAM_SSP1,China,cement,cement,cement,2030,2029.76
+Mt,GCAM_SSP1,China,cement,cement,cement,2035,1946.29
+Mt,GCAM_SSP1,China,cement,cement,cement,2040,1844.281
+Mt,GCAM_SSP1,China,cement,cement,cement,2045,1742.684
+Mt,GCAM_SSP1,China,cement,cement,cement,2050,1641.965
+Mt,GCAM_SSP1,China,cement,cement,cement,2055,1542.5295
+Mt,GCAM_SSP1,China,cement,cement,cement,2060,1442.879
+Mt,GCAM_SSP1,China,cement,cement,cement,2065,1347.7879
+Mt,GCAM_SSP1,China,cement,cement,cement,2070,1257.4462
+Mt,GCAM_SSP1,China,cement,cement,cement,2075,1175.6302799999999
+Mt,GCAM_SSP1,China,cement,cement,cement,2080,1099.06074
+Mt,GCAM_SSP1,China,cement,cement,cement,2085,1024.49966
+Mt,GCAM_SSP1,China,cement,cement,cement,2090,955.3195400000001
+Mt,GCAM_SSP1,China,cement,cement,cement,2095,894.2987800000001
+Mt,GCAM_SSP1,China,cement,cement,cement,2100,840.4303
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,1975,3.08807
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,1990,6.25
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2005,9.95922
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2010,9.50478
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2015,13.0467
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2021,13.7971
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2025,14.443496
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2030,15.970672
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2035,17.532580000000003
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2040,18.779516
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2045,20.031488000000003
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2050,21.160891
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2055,22.029239
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2060,22.65193628
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2065,23.033885599999998
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2070,23.1971502
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2075,23.161534200000002
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2080,22.9309078
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2085,22.5197176
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2090,21.920271399999997
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2095,21.215350200000003
+Mt,GCAM_SSP1,Colombia,cement,cement,cement,2100,20.4251487
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,1975,52.5308
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,1990,49.2105
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2005,38.9768
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2010,36.946
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2015,39.2296
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2021,48.6574
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2025,47.3135
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2030,48.138099999999994
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2035,48.61289
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2040,48.352090000000004
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2045,48.065151
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2050,47.678278999999996
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2055,47.014027999999996
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2060,46.372618200000005
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2065,45.6514951
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2070,44.681158200000006
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2075,43.642465
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2080,42.542236
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2085,41.438410000000005
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2090,40.4183267
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2095,39.3805988
+Mt,GCAM_SSP1,EU-12,cement,cement,cement,2100,38.438525
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,1975,185.933
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,1990,202.356
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2005,204.173
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2010,151.505
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2015,130.499
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2021,133.558
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2025,130.349
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2030,137.98606999999998
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2035,143.95741
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2040,149.1506
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2045,155.13693999999998
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2050,160.49434
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2055,165.12283
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2060,169.40338300000002
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2065,173.2797251
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2070,176.440951
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2075,179.327373
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2080,181.43772
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2085,182.21456799999999
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2090,181.869815
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2095,180.753495
+Mt,GCAM_SSP1,EU-15,cement,cement,cement,2100,178.8092
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,1975,21.2242
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,1990,36.4973
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2005,54.421
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2010,75.7429
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2015,84.5751
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2021,102.257
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2025,95.3005
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2030,95.6152
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2035,95.42908
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2040,94.52024
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2045,94.37917
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2050,94.27033999999999
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2055,93.79384999999999
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2060,92.99695
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2065,91.76755
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2070,90.0414892
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2075,88.192807
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2080,86.063004
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2085,83.84251199999999
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2090,81.56439300000001
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2095,79.22460000000001
+Mt,GCAM_SSP1,Europe_Non_EU,cement,cement,cement,2100,76.979536
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,1975,6.63936
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,1990,6.584
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2005,5.76744
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2010,6.02372
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2015,6.03
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2021,5.7
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2025,5.59883
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2030,6.049929
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2035,6.333443
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2040,6.609872
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2045,6.885137
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2050,7.14271
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2055,7.3659216999999995
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2060,7.5683618
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2065,7.74993269
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2070,7.90798216
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2075,8.0434561
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2080,8.1211284
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2085,8.1299264
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2090,8.0687336
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2095,7.9645394
+Mt,GCAM_SSP1,European Free Trade Association,cement,cement,cement,2100,7.840321100000001
+Mt,GCAM_SSP1,India,cement,cement,cement,1975,16.2347
+Mt,GCAM_SSP1,India,cement,cement,cement,1990,49
+Mt,GCAM_SSP1,India,cement,cement,cement,2005,142.086
+Mt,GCAM_SSP1,India,cement,cement,cement,2010,213.19
+Mt,GCAM_SSP1,India,cement,cement,cement,2015,275.154
+Mt,GCAM_SSP1,India,cement,cement,cement,2021,351.59
+Mt,GCAM_SSP1,India,cement,cement,cement,2025,367.10409999999996
+Mt,GCAM_SSP1,India,cement,cement,cement,2030,427.70730000000003
+Mt,GCAM_SSP1,India,cement,cement,cement,2035,481.5283
+Mt,GCAM_SSP1,India,cement,cement,cement,2040,523.177
+Mt,GCAM_SSP1,India,cement,cement,cement,2045,559.509
+Mt,GCAM_SSP1,India,cement,cement,cement,2050,587.91924
+Mt,GCAM_SSP1,India,cement,cement,cement,2055,606.80452
+Mt,GCAM_SSP1,India,cement,cement,cement,2060,619.248926
+Mt,GCAM_SSP1,India,cement,cement,cement,2065,625.684264
+Mt,GCAM_SSP1,India,cement,cement,cement,2070,625.18974
+Mt,GCAM_SSP1,India,cement,cement,cement,2075,619.24303
+Mt,GCAM_SSP1,India,cement,cement,cement,2080,607.90507
+Mt,GCAM_SSP1,India,cement,cement,cement,2085,592.0068699999999
+Mt,GCAM_SSP1,India,cement,cement,cement,2090,573.06871
+Mt,GCAM_SSP1,India,cement,cement,cement,2095,552.43496
+Mt,GCAM_SSP1,India,cement,cement,cement,2100,530.06957
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,1975,1.07347
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,1990,14.8105
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2005,35.473
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2010,39.48
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2015,59.85
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2021,65
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2025,69.36659
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2030,78.59555
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2035,87.40575999999999
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2040,93.93888
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2045,99.33845999999998
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2050,103.58055700000001
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2055,106.730003
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2060,108.7224457
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2065,109.713105
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2070,109.665436
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2075,108.867225
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2080,107.385528
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2085,105.33982
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2090,102.85618399999998
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2095,100.04891
+Mt,GCAM_SSP1,Indonesia,cement,cement,cement,2100,96.801271
+Mt,GCAM_SSP1,Japan,cement,cement,cement,1975,65.5116
+Mt,GCAM_SSP1,Japan,cement,cement,cement,1990,84.446
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2005,69.629
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2010,51.526
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2015,54.8269
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2021,50.0833
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2025,45.2204
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2030,45.7777
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2035,46.19231
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2040,45.9546
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2045,45.73207
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2050,45.52817
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2055,45.065737
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2060,44.575822
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2065,43.99631099999999
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2070,43.1776409
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2075,42.133734
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2080,40.917716000000006
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2085,39.540316000000004
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2090,38.129455899999996
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2095,36.6959508
+Mt,GCAM_SSP1,Japan,cement,cement,cement,2100,35.094553
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,1975,11.6099
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,1990,24.289
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2005,37.4516
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2010,39.0647
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2015,44.381100000000004
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2021,48.6358
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2025,47.374
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2030,51.11612
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2035,54.47628
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2040,56.726789999999994
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2045,59.10339
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2050,61.23272
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2055,63.146734
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2060,64.853497
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2065,65.8965273
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2070,65.9839295
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2075,66.011532
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2080,65.770511
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2085,65.22124199999999
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2090,64.453589
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2095,63.445798999999994
+Mt,GCAM_SSP1,Mexico,cement,cement,cement,2100,61.986917000000005
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,1975,14.7929
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,1990,51.4905
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2005,98.6782
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2010,162.746
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2015,190.244
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2021,203.957
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2025,202.366
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2030,220.05220000000003
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2035,233.2645
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2040,242.79159999999996
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2045,252.1932
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2050,260.3678
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2055,266.52378
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2060,271.31619
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2065,274.53409999999997
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2070,275.599517
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2075,275.053488
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2080,272.841611
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2085,269.390957
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2090,265.2072
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2095,260.555855
+Mt,GCAM_SSP1,Middle East,cement,cement,cement,2100,254.739215
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,1975,3.11748
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,1990,7.49
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2005,16.837
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2010,29.38
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2015,33.29
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2021,48.795
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2025,50.63865
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2030,60.01895999999999
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2035,70.81756999999999
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2040,82.09984
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2045,96.10412000000001
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2050,112.008617
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2055,127.66967500000001
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2060,141.0638282
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2065,151.631357
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2070,159.551129
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2075,165.125338
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2080,168.594257
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2085,170.357051
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2090,170.839171
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2095,170.33237
+Mt,GCAM_SSP1,Pakistan,cement,cement,cement,2100,168.90532799999997
+Mt,GCAM_SSP1,Russia,cement,cement,cement,1975,114.633
+Mt,GCAM_SSP1,Russia,cement,cement,cement,1990,114.237
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2005,48.5341
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2010,50.3923
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2015,62.1026
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2021,59.8221
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2025,56.1296
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2030,57.5926
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2035,58.91417
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2040,59.44422
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2045,60.92185
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2050,62.383370000000006
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2055,63.682013
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2060,64.85656
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2065,65.557438
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2070,65.7504474
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2075,65.83161199999999
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2080,65.506879
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2085,65.060125
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2090,64.444944
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2095,63.697534000000005
+Mt,GCAM_SSP1,Russia,cement,cement,cement,2100,63.003928
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,1975,7.17595
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,1990,7.81
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2005,11.4635
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2010,10.87
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2015,12.992
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2021,12.5
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2025,12.3273
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2030,13.264380000000001
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2035,14.807229999999999
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2040,16.2747
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2045,18.024442999999998
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2050,19.8759
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2055,21.511334
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2060,22.9181968
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2065,24.1039676
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2070,24.9489706
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2075,25.491596299999998
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2080,25.6895734
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2085,25.637415100000002
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2090,25.3819337
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2095,24.9773667
+Mt,GCAM_SSP1,South Africa,cement,cement,cement,2100,24.414883900000003
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,1975,3.52923
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,1990,5.28
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2005,5.865
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2010,7.165
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2015,8.28
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2021,2.55
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2025,3.62572
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2030,4.8693100000000005
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2035,6.03155
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2040,7.013342
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2045,7.871162999999999
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2050,8.493728
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2055,8.9672496
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2060,9.352449
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2065,9.6496346
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2070,9.8654671
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2075,10.027899699999999
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2080,10.1392616
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2085,10.1918764
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2090,10.2044599
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2095,10.1786829
+Mt,GCAM_SSP1,South America_Northern,cement,cement,cement,2100,10.075499500000001
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,1975,4.55818
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,1990,7.946
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2005,15.2096
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2010,21.0339
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2015,25.1862
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2021,26.8781
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2025,27.197
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2030,29.587425999999997
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2035,32.086061
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2040,34.231333
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2045,36.344577
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2050,38.059110600000004
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2055,39.6379802
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2060,40.9704948
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2065,41.9728824
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2070,42.5875651
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2075,42.885839
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2080,42.862568
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2085,42.4903968
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2090,41.8652813
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2095,41.00596250000001
+Mt,GCAM_SSP1,South America_Southern,cement,cement,cement,2100,39.91498300000001
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,1975,0.712945
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,1990,1.06418
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2005,4.45269
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2010,5.57706
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2015,10.5941
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2021,19.0949
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2025,21.83941
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2030,30.48549
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2035,42.1836
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2040,56.42098
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2045,69.78961
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2050,80.31059300000001
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2055,89.016467
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2060,96.0435949
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2065,101.588402
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2070,105.51488
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2075,108.320875
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2080,109.94745699999999
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2085,110.447214
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2090,110.00159000000001
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2095,108.821994
+Mt,GCAM_SSP1,South Asia,cement,cement,cement,2100,106.921991
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,1975,10.1318
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,1990,33.6
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2005,47.197
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2010,47.4201
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2015,52.0437
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2021,50.4499
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2025,46.2472
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2030,45.665
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2035,44.694829999999996
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2040,42.77647
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2045,41.0919
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2050,39.45853
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2055,37.53846
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2060,35.595126
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2065,33.6064312
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2070,31.6557096
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2075,29.81039
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2080,28.028888000000002
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2085,26.3467854
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2090,24.728615700000002
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2095,23.1579801
+Mt,GCAM_SSP1,South Korea,cement,cement,cement,2100,21.5930414
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,1975,17.6898
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,1990,39.9047
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2005,110.302
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2010,136.325
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2015,165.51
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2021,249.11
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2025,222.28
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2030,230.173
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2035,237.8882
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2040,242.0428
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2045,245.7283
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2050,248.003
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2055,248.07861
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2060,246.46640999999997
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2065,243.55745000000002
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2070,239.390983
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2075,234.339915
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2080,228.51434
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2085,221.838109
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2090,214.614572
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2095,207.110079
+Mt,GCAM_SSP1,Southeast Asia,cement,cement,cement,2100,199.19245700000002
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,1975,6.79376
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,1990,18.4584
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2005,19.891
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2010,16.301
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2015,13.4451
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2021,11.9703
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2025,11.6517
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2030,11.811060999999999
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2035,11.803032000000002
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2040,11.483594
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2045,11.102110999999999
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2050,10.706469
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2055,10.2632793
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2060,9.8126387
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2065,9.37529429
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2070,8.926224600000001
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2075,8.4712479
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2080,8.0105357
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2085,7.5684965
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2090,7.1647987
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2095,6.8124082999999995
+Mt,GCAM_SSP1,Taiwan,cement,cement,cement,2100,6.4938768
+Mt,GCAM_SSP1,USA,cement,cement,cement,1975,61.815
+Mt,GCAM_SSP1,USA,cement,cement,cement,1990,71.4
+Mt,GCAM_SSP1,USA,cement,cement,cement,2005,100.903
+Mt,GCAM_SSP1,USA,cement,cement,cement,2010,67.202
+Mt,GCAM_SSP1,USA,cement,cement,cement,2015,84.94
+Mt,GCAM_SSP1,USA,cement,cement,cement,2021,91.3
+Mt,GCAM_SSP1,USA,cement,cement,cement,2025,94.52523000000001
+Mt,GCAM_SSP1,USA,cement,cement,cement,2030,103.42371
+Mt,GCAM_SSP1,USA,cement,cement,cement,2035,111.89919
+Mt,GCAM_SSP1,USA,cement,cement,cement,2040,117.06738999999999
+Mt,GCAM_SSP1,USA,cement,cement,cement,2045,122.24683999999999
+Mt,GCAM_SSP1,USA,cement,cement,cement,2050,126.37069900000002
+Mt,GCAM_SSP1,USA,cement,cement,cement,2055,130.519638
+Mt,GCAM_SSP1,USA,cement,cement,cement,2060,135.0189735
+Mt,GCAM_SSP1,USA,cement,cement,cement,2065,139.626522
+Mt,GCAM_SSP1,USA,cement,cement,cement,2070,143.471405
+Mt,GCAM_SSP1,USA,cement,cement,cement,2075,146.58340099999998
+Mt,GCAM_SSP1,USA,cement,cement,cement,2080,149.387114
+Mt,GCAM_SSP1,USA,cement,cement,cement,2085,152.127051
+Mt,GCAM_SSP1,USA,cement,cement,cement,2090,154.558124
+Mt,GCAM_SSP1,USA,cement,cement,cement,2095,156.28839299999999
+Mt,GCAM_SSP1,USA,cement,cement,cement,2100,156.56761899999998
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,1975,20.0843
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,1990,22.7291
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2005,12.183
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2010,9.457
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2015,8.511
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2021,10.7805
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2025,6.56012
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2030,7.96146
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2035,8.94661
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2040,9.40191
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2045,9.6565
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2050,9.820497
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2055,9.940644
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2060,10.09369
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2065,10.248533
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2070,10.369902999999999
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2075,10.4342887
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2080,10.425048399999998
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2085,10.370405900000002
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2090,10.2368941
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2095,10.0763148
+Mt,GCAM_SSP1,Ukraine,cement,cement,cement,2100,9.898792400000001
